@@ -1,0 +1,215 @@
+{
+ "que": "la simulacion acotada del conjunto y lo que cuesta cada pieza nueva (texto 24, punto 6)",
+ "commit": "c5d78b8e5c3a19ea3bc913d7eaaed65fe3fccb29",
+ "maquina": {
+  "nproc": "2",
+  "cpu_count_os": 2,
+  "cpu_modelo": "AMD EPYC 7763 64-Core Processor",
+  "avx2": "si",
+  "memoria_total_GiB": 7.76,
+  "python": "3.12.1",
+  "numpy": "2.4.6",
+  "plataforma": "Linux-6.8.0-1064-azure-x86_64-with-glibc2.39",
+  "paralelizado": false
+ },
+ "corpus": {
+  "de_donde": "intento5",
+  "n_textos": 40,
+  "N_nodos": 20,
+  "n_runs": 200
+ },
+ "sesgos": [
+  "no es un vivo: sin devices, sin red, sin cuota, sin reloj de canal; los tiempos son solo computo",
+  "el corpus es fijo y chico; el presente vertical crece con |corpus| y la evaluacion con n_runs y N",
+  "las repeticiones son de la misma maquina y la misma corrida"
+ ],
+ "verificacion_del_conjunto": {
+  "claves_que_faltan": [],
+  "monitor_N_eff": 6.068,
+  "monitor_N_eff_estimador": "plugin",
+  "monitor_N_eff_simpson": 6.2265,
+  "monitor_N_eff_simpson_causa": null,
+  "coco_N_eff": 6.068,
+  "coco_N_eff_simpson": 6.2265,
+  "contexto_calibrate_hay": true,
+  "contexto_calibrate_causa": null,
+  "contexto_calibrate_estado": "calibrado",
+  "presente_vertical_n": 40,
+  "presente_vertical_n_eff_W": 6.557377049180327,
+  "presente_vertical_n_eff_W_coco": 6.557377049180327,
+  "D_vertical": 0.0,
+  "presente_vertical_usado_para_regular": false
+ },
+ "rebuild": {
+  "con_reuso_s": 0.02791530700005751,
+  "sin_reuso_s": 0.05544910299977346,
+  "ahorro_s": 0.02753379599971595,
+  "ahorro_fraccion": 0.49655980908885833,
+  "extracciones_con_reuso": 1,
+  "extracciones_sin_reuso": 2,
+  "nota": "con reuso candidate_W() y _rebuild() hacen UNA extraccion; sin reuso, dos"
+ },
+ "segmento": {
+  "registrar_y_escribir_s": 0.00025674966658092063,
+  "entradas": 4,
+  "bytes_del_archivo": 5471
+ },
+ "tiempos": {
+  "total_del_driver_s": 0.317202826999619,
+  "suma_de_los_tramos_s": 0.22081774599928394,
+  "fuera_de_los_tramos_s": 0.09638508100033505,
+  "por_nombre": {
+   "armar": {
+    "n": 1,
+    "segundos": 0.030596908000006806,
+    "fraccion_del_total": 0.0964584972001008
+   },
+   "calibrate_y_registrar": {
+    "n": 1,
+    "segundos": 0.04697995500009711,
+    "fraccion_del_total": 0.14810698707976375
+   },
+   "evaluacion": {
+    "n": 3,
+    "segundos": 0.12415015799979301,
+    "fraccion_del_total": 0.39139045251933435
+   },
+   "solo_contexto_calibrate": {
+    "n": 3,
+    "segundos": 2.4744999791437294e-05,
+    "fraccion_del_total": 7.801002287872743e-05
+   },
+   "presente_vertical_frio": {
+    "n": 3,
+    "segundos": 0.014518987000428751,
+    "fraccion_del_total": 0.0457719344362785
+   },
+   "presente_vertical_delta_movido": {
+    "n": 3,
+    "segundos": 0.004214992999095557,
+    "fraccion_del_total": 0.01328800578155194
+   },
+   "presente_vertical_caliente": {
+    "n": 3,
+    "segundos": 0.0003320000000712753,
+    "fraccion_del_total": 0.0010466489318888513
+   }
+  },
+  "tramos": [
+   {
+    "tramo": "armar",
+    "segundos": 0.030596908000006806,
+    "fraccion_del_total": 0.0964584972001008
+   },
+   {
+    "tramo": "calibrate_y_registrar",
+    "segundos": 0.04697995500009711,
+    "fraccion_del_total": 0.14810698707976375
+   },
+   {
+    "tramo": "evaluacion",
+    "segundos": 0.05103046099975472,
+    "i": 0,
+    "fraccion_del_total": 0.16087643821603148
+   },
+   {
+    "tramo": "evaluacion",
+    "segundos": 0.03550433200007319,
+    "i": 1,
+    "fraccion_del_total": 0.11192943119676496
+   },
+   {
+    "tramo": "evaluacion",
+    "segundos": 0.037615364999965095,
+    "i": 2,
+    "fraccion_del_total": 0.11858458310653794
+   },
+   {
+    "tramo": "solo_contexto_calibrate",
+    "segundos": 1.3644999853568152e-05,
+    "i": 0,
+    "fraccion_del_total": 4.301664011835727e-05
+   },
+   {
+    "tramo": "solo_contexto_calibrate",
+    "segundos": 6.581999969057506e-06,
+    "i": 1,
+    "fraccion_del_total": 2.075013022839614e-05
+   },
+   {
+    "tramo": "solo_contexto_calibrate",
+    "segundos": 4.517999968811637e-06,
+    "i": 2,
+    "fraccion_del_total": 1.424325253197401e-05
+   },
+   {
+    "tramo": "presente_vertical_frio",
+    "segundos": 0.00479414400024325,
+    "i": 0,
+    "fraccion_del_total": 0.01511381233764669
+   },
+   {
+    "tramo": "presente_vertical_frio",
+    "segundos": 0.004597486999955436,
+    "i": 1,
+    "fraccion_del_total": 0.014493839930250552
+   },
+   {
+    "tramo": "presente_vertical_frio",
+    "segundos": 0.0051273560002300655,
+    "i": 2,
+    "fraccion_del_total": 0.016164282168381255
+   },
+   {
+    "tramo": "presente_vertical_delta_movido",
+    "segundos": 0.0014329769996948016,
+    "i": 0,
+    "fraccion_del_total": 0.004517541704306825
+   },
+   {
+    "tramo": "presente_vertical_delta_movido",
+    "segundos": 0.00138484699982655,
+    "i": 1,
+    "fraccion_del_total": 0.004365809135201098
+   },
+   {
+    "tramo": "presente_vertical_delta_movido",
+    "segundos": 0.0013971689995742054,
+    "i": 2,
+    "fraccion_del_total": 0.0044046549420440175
+   },
+   {
+    "tramo": "presente_vertical_caliente",
+    "segundos": 0.00011539500019353,
+    "i": 0,
+    "fraccion_del_total": 0.00036378931828898425
+   },
+   {
+    "tramo": "presente_vertical_caliente",
+    "segundos": 0.00010998600009770598,
+    "i": 1,
+    "fraccion_del_total": 0.0003467371370490279
+   },
+   {
+    "tramo": "presente_vertical_caliente",
+    "segundos": 0.0001066189997800393,
+    "i": 2,
+    "fraccion_del_total": 0.0003361224765508391
+   }
+  ]
+ },
+ "lo_que_agrega_cada_punto": {
+  "evaluacion_s": 0.041383385999931,
+  "punto_3d_contexto_calibrate_s": 8.248333263812432e-06,
+  "punto_3d_fraccion_de_la_evaluacion": 0.0001993150890027748,
+  "punto_5d_presente_vertical_frio_s": 0.004839662333476251,
+  "punto_5d_presente_vertical_delta_movido_s": 0.0014049976663651857,
+  "punto_5d_presente_vertical_caliente_s": 0.00011066666669042509,
+  "punto_5d_fraccion_frio": 0.11694698769898432,
+  "punto_5d_fraccion_delta_movido": 0.03395076628982289,
+  "punto_5d_fraccion_caliente": 0.002674181051560392,
+  "punto_5d_el_caso_de_un_vivo": "delta_movido: Delta_r se mueve en cada evaluacion, asi que el lado de W_COCO esta frio siempre y el de W cacheado",
+  "punto_4a_ahorro_en_un_rebuild_s": 0.02753379599971595,
+  "punto_3_segmento_por_calibracion_s": 0.00025674966658092063
+ }
+}

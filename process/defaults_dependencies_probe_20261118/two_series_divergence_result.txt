@@ -1,0 +1,15 @@
+=== serie2_caso0_20261116T034400Z
+    con compresion: 6  |  sin comprimir: 36
+    sin comprimir -> D_ckm distinto: 25  baseline distinto: 20  los dos: 20
+    D_ckm distinto con baseline IGUAL: 5  (despues de alguna compresion: 5)
+    baseline distinto con D_ckm igual: 0
+=== serie2_caso0_20261117T230350Z
+    con compresion: 0  |  sin comprimir: 106
+    sin comprimir -> D_ckm distinto: 86  baseline distinto: 86  los dos: 86
+    D_ckm distinto con baseline IGUAL: 0  (despues de alguna compresion: 0)
+    baseline distinto con D_ckm igual: 0
+=== serie2_caso0_20261118T061730Z
+    con compresion: 0  |  sin comprimir: 61
+    sin comprimir -> D_ckm distinto: 58  baseline distinto: 58  los dos: 58
+    D_ckm distinto con baseline IGUAL: 0  (despues de alguna compresion: 0)
+    baseline distinto con D_ckm igual: 0

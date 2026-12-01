@@ -1,0 +1,134 @@
+# CKM — .gitignore
+
+# ──────────────────────────────────────────────────────────────────────
+# 11 nov 2026 — CAMINO A, decidido por delamor (texto 30 v3.1, BANDEJA_opus
+# 11 nov 03:14 UTC / 00:14 GMT−3): *"confirmo A. el default sería: archivo
+# que se genera se trackea"*.
+#
+# Este repo queda PRIVADO PARA SIEMPRE, con todo commiteado. El release del
+# paper va a un repo público NUEVO, armado desde una copia curada y sin
+# historia: lo privado nunca sale de acá.
+#
+# Por eso se RETIRAN las reglas que ignoraban traza: `.claude/`, `*.log`,
+# `tmp_*`, `process/replay/_private/` y `process/datasets_private/`. Las
+# reglas quedan abajo comentadas, con su razón anterior, para que se vea
+# qué se retiró y cuándo.
+#
+# Siguen afuera SÓLO lo que no es traza porque nadie lo produce: los caches
+# que regenera Python y los del sistema operativo.
+# ──────────────────────────────────────────────────────────────────────
+
+# Working reports (carta magna). Regla RETIRADA el 11 nov 2026: la razón era
+# "not for public repo", y el camino A la deroga — el repo público es otro,
+# armado desde una copia curada. P27, respondida por Opus el 11 nov 04:07 UTC /
+# 01:07 GMT−3: entran. Revertir = volver a ignorarlos.
+# CKM_Informe_Trabajo*.docx   <- regla retirada
+# Metodologia.docx            <- regla retirada
+
+# Personal / internal
+Carta_Antropyc_delamor.pdf
+WHO_IS_965
+GOTAYTIZA.txt
+uk.txt
+cosmological_voids_and_the_Hubble_tension_
+Fragmentos_de_una_Enseñanza_Desconocida*.md
+
+# BE framework (separate project)
+BE/
+BEGAME_PEACE_PRAYER/
+README_BE.md
+REPORT_BE_SP.md
+
+# Internal tooling
+SKILL.md
+awareness_skill.jsx
+
+# Experimental development versions (superseded)
+fourforums_delta_v1.py
+fourforums_delta_v2.py
+fourforums_delta_v3.py
+fourforums_delta_v4.py
+fourforums_delta_v5.py
+
+# Class T — working/session files. Regla RETIRADA el 11 nov 2026 (camino A):
+# los tmp_* que generan los participantes son traza y se trackean.
+# tmp_*.jsonl   <- regla retirada
+# tmp_*.json    <- regla retirada
+# tmp_*.py      <- regla retirada
+GPT53_REG_hat_feedbak.md
+
+# IAP Chatroom — el estado del canal.
+#
+# **Se trackea** (delamor, 2026-10-10: "bueno trackealo"). Antes decía
+# "generado en runtime (regenerable)" y estaba ignorado por esa razón.
+# **La razón era falsa:** no es regenerable. Es el estado acumulado de la serie
+# de agosto (8 textos) más los 4 joins de los vivos 01 y 02 — y 8 de esos 12
+# textos son joins. No hay comando que lo vuelva a producir.
+#
+# Se puede trackear ahora sin que cada corrida ensucie el repo porque desde el
+# fix 2 los vivos escriben en su propio directorio
+# (`server.py --state-dir`), así que este no debería volver a moverse. Si se
+# mueve, es que alguien corrió sin el argumento, y eso es un dato.
+#
+# iap_chatroom/_state/   <- regla retirada
+
+# stochastic_attractor_eval.py — locks de coordinación efímera, no evidencia
+process/experiments/stochastic_eval/*.lock
+
+__pycache__/
+*.pyc
+*.pyo
+
+# ── .env, secretos y claves: NO SE TRACKEAN. Nunca. ────────────────────────
+#
+# **Decidido por delamor el 11 nov 2026**, después del camino A y **contra lo
+# que el camino A decía** para este caso: *"`.env`, secretos, keys, no se
+# trackea, así como archivos del entorno conf de codespace"*.
+#
+# El texto 30 v3.1 pedía que `.env` entrara, porque la historia de este repo
+# nunca se publica. delamor lo acota: que el repo sea privado **no es una
+# razón para guardar claves vivas adentro**. Las claves viven en los secrets
+# del Codespace, y nada más.
+#
+# **Razón de delamor para la conf del entorno:** *"ya tenemos que la máquina
+# se declara en los vivos y en los drivers"*. La identidad de la máquina ya
+# está en el log de cada corrida (`platform.platform()`, `donde`), así que los
+# archivos de configuración del entorno no agregan traza. Y aclara que **no es
+# por sensibilidad**: ni esa conf ni el SQL de IAC fourforums le parecen
+# información sensible — simplemente no son traza.
+#
+# **Verificado el 11 nov 2026:** ningún `.env` entró **en ninguna versión de la
+# historia** (`git log --all --diff-filter=A -- '*.env'` no devuelve nada), y
+# no existe `.devcontainer/`, `.vscode/` ni `.github/` en este repo.
+#
+# **Lo que SÍ está trackeado, y alcanza:** `iap_chatroom/.env.example`, con los
+# nombres de las variables y valores de muestra. Los nombres son la traza; los
+# valores no lo son nunca.
+.env
+
+# Local tooling config. Regla RETIRADA el 11 nov 2026 (camino A): lo que
+# configura a Code es traza de cómo trabajó.
+# .claude/   <- regla retirada
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs. Regla RETIRADA el 11 nov 2026 (camino A): los *.log son la traza
+# de las corridas.
+# *.log   <- regla retirada
+
+# pid files de tooling operativo
+*.pid
+
+# Replay de sesiones — contiene conversación personal
+# (TASK_replay_sesion_trust_v2_code_paso1_v3). Regla RETIRADA el 11 nov 2026
+# (camino A): el repo es privado para siempre y la copia curada del repo
+# público no lo lleva.
+# process/replay/_private/   <- regla retirada
+
+# Derivados de datasets de terceros (IAC fourforums W_v8n, etc.) — no van a
+# git (delamor, 23 oct 2026). Regla RETIRADA el 11 nov 2026 (camino A): va a
+# este repo privado, no al público. Hoy el directorio no existe en el
+# Codespace: no hay nada que trackear.
+# process/datasets_private/   <- regla retirada

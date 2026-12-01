@@ -1,0 +1,28 @@
+=== serie2_caso0_20261116T034400Z
+  gen=1 t=  0  N_eff0=10.4603  N_eff=10.4603  nace_aca=True  Delta_r_sum=0.0  -> sobre W sola
+  gen=2 t= 11  N_eff0=6.7705  N_eff=6.7705  nace_aca=True  Delta_r_sum=18.0  -> SOBRE W+Delta_pares
+  gen=3 t= 15  N_eff0=3.4572  N_eff=3.4572  nace_aca=True  Delta_r_sum=30.0  -> SOBRE W+Delta_pares
+  gen=4 t= 25  N_eff0=6.1786  N_eff=6.1786  nace_aca=True  Delta_r_sum=4.0  -> SOBRE W+Delta_pares
+  gen=5 t= 35  N_eff0=8.5251  N_eff=8.5251  nace_aca=True  Delta_r_sum=0.0  -> sobre W sola
+=== serie2_caso0_20261117T230350Z
+  gen=1 t=  0  N_eff0=2.2087  N_eff=2.2087  nace_aca=True  Delta_r_sum=42.0  -> SOBRE W+Delta_pares
+  gen=2 t= 11  N_eff0=2.0371  N_eff=2.0371  nace_aca=True  Delta_r_sum=0.0  -> sobre W sola
+  gen=3 t= 21  N_eff0=2.1019  N_eff=2.1019  nace_aca=True  Delta_r_sum=30.0  -> SOBRE W+Delta_pares
+  gen=4 t= 31  N_eff0=2.0371  N_eff=2.0371  nace_aca=True  Delta_r_sum=56.0  -> SOBRE W+Delta_pares
+  gen=5 t= 41  N_eff0=2.0196  N_eff=2.0196  nace_aca=True  Delta_r_sum=0.0  -> sobre W sola
+  gen=6 t= 51  N_eff0=1.9968  N_eff=1.9968  nace_aca=True  Delta_r_sum=6.0  -> SOBRE W+Delta_pares
+  gen=7 t= 61  N_eff0=2.0967  N_eff=2.0967  nace_aca=True  Delta_r_sum=56.0  -> SOBRE W+Delta_pares
+  gen=8 t= 71  N_eff0=1.9968  N_eff=1.9968  nace_aca=True  Delta_r_sum=12.0  -> SOBRE W+Delta_pares
+  gen=9 t= 81  N_eff0=2.0371  N_eff=2.0371  nace_aca=True  Delta_r_sum=90.0  -> SOBRE W+Delta_pares
+  gen=10 t= 91  N_eff0=2.0385  N_eff=2.0385  nace_aca=True  Delta_r_sum=6.0  -> SOBRE W+Delta_pares
+  gen=11 t= 96  N_eff0=1.9992  N_eff=1.9992  nace_aca=True  Delta_r_sum=20.0  -> SOBRE W+Delta_pares
+=== serie2_caso0_20261118T061730Z
+  gen=1 t=  0  N_eff0=2.1245  N_eff=2.1245  nace_aca=True  Delta_r_sum=22.0  -> SOBRE W+Delta_pares
+  gen=2 t=  8  N_eff0=2.0521  N_eff=2.0521  nace_aca=True  Delta_r_sum=12.0  -> SOBRE W+Delta_pares
+  gen=3 t= 18  N_eff0=2.0836  N_eff=2.0836  nace_aca=True  Delta_r_sum=56.0  -> SOBRE W+Delta_pares
+  gen=4 t= 28  N_eff0=2.2356  N_eff=2.2356  nace_aca=True  Delta_r_sum=30.0  -> SOBRE W+Delta_pares
+  gen=5 t= 38  N_eff0=1.9873  N_eff=1.9873  nace_aca=True  Delta_r_sum=30.0  -> SOBRE W+Delta_pares
+  gen=6 t= 48  N_eff0=2.0936  N_eff=2.0936  nace_aca=True  Delta_r_sum=20.0  -> SOBRE W+Delta_pares
+  gen=7 t= 58  N_eff0=2.0176  N_eff=2.0176  nace_aca=True  Delta_r_sum=0.0  -> sobre W sola
+
+TOTAL ciclos: 23  |  baseline con Delta_pares NO vacio: 18

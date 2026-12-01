@@ -1,0 +1,960 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0
+rootdir: /root/run/ckm-paper
+configfile: pyproject.toml
+plugins: platformdirs-4.13.5, anyio-4.15.1
+collected 853 items / 15 errors
+
+tests/test_analizador_S0.py ....................................         [  4%]
+tests/test_basin_distance.py ......                                      [  4%]
+tests/test_build_backend.py ...                                          [  5%]
+tests/test_calibrate_mecanismo.py ..................                     [  7%]
+tests/test_calibrate_reusa_A0_en_lambda_cero.py ..........               [  8%]
+tests/test_caso_serie2_caso0_diseno.py EEEEEEEEEEE.EEEFEEEEEEEEE..FFFFFF [ 12%]
+FFFEEEEFE.                                                               [ 13%]
+tests/test_ckm_landscape_config_ciclos.py .............................. [ 17%]
+...............                                                          [ 18%]
+tests/test_ckm_trust_rule.py ........................................... [ 23%]
+...                                                                      [ 24%]
+tests/test_coco.py ...............................                       [ 27%]
+tests/test_coco_defaults_por_W.py .............                          [ 29%]
+tests/test_coco_renace_con_el_ciclo.py ..............                    [ 31%]
+tests/test_conftest_guarda_los_dirs_de_corrida.py ......                 [ 31%]
+tests/test_corpus_del_repo_A3.py FFFF..                                  [ 32%]
+tests/test_corpus_medido_no_medido.py ..........                         [ 33%]
+tests/test_corpus_suelta_a_coco.py ...EEEEE                              [ 34%]
+tests/test_declaracion_ejecutable.py ........................            [ 37%]
+tests/test_declaracion_extraccion.py .........                           [ 38%]
+tests/test_delta_compresiones_coco.py ......                             [ 39%]
+tests/test_duracion_de_la_evaluacion.py .......                          [ 39%]
+tests/test_epsilon_del_empate.py .......                                 [ 40%]
+tests/test_extraccion_fallida_no_borra.py ...                            [ 41%]
+tests/test_extraccion_una_rama.py ....                                   [ 41%]
+tests/test_firma_ckm.py ...........                                      [ 42%]
+tests/test_gate_vivos.py ...............                                 [ 44%]
+tests/test_gatekeeper_c1.py .........                                    [ 45%]
+tests/test_invalidacion_delta_r.py .....                                 [ 46%]
+tests/test_landscape_config_en_runs.py ....                              [ 46%]
+tests/test_local_criterion_como_instancia.py .........                   [ 47%]
+tests/test_local_criterion_cp3.py ................                       [ 49%]
+tests/test_los_dos_estimadores_en_el_panel.py ......                     [ 50%]
+tests/test_mecanismo_afirmaciones.py ...............                     [ 52%]
+tests/test_mecanismo_correr.py ................                          [ 54%]
+tests/test_mecanismo_docstrings.py ...............                       [ 55%]
+tests/test_mecanismo_fuente.py .....................                     [ 58%]
+tests/test_metrics_integration.py .................................      [ 62%]
+tests/test_monitor_abre_ciclos.py ...........FF                          [ 63%]
+tests/test_monitor_services.py ....................................      [ 67%]
+tests/test_neff_y_frontera.py .............................              [ 71%]
+tests/test_no_repetir_la_extraccion.py .........                         [ 72%]
+tests/test_node_extractor.py ..................                          [ 74%]
+tests/test_node_extractor_como_instancia.py ..........                   [ 75%]
+tests/test_node_extractor_cp0.py F.x.....x.....                          [ 77%]
+tests/test_orientability_no_mide_balance.py .xxxxx                       [ 77%]
+tests/test_pares_por_orbita.py ...........                               [ 79%]
+tests/test_presente_vertical.py ..........                               [ 80%]
+tests/test_preservar_estado_lleva_el_segmento.py FFF                     [ 80%]
+tests/test_rebuild_consulta_w_version.py .......                         [ 81%]
+tests/test_run_dir_oneshot.py ..............                             [ 83%]
+tests/test_se_para_nombres.py .....                                      [ 83%]
+tests/test_segmento_de_calibrate.py ................FF                   [ 85%]
+tests/test_seleccionar_contra_la_relajacion.py .........ssssss.          [ 87%]
+tests/test_simpson_al_lado_del_plugin.py ...........                     [ 89%]
+tests/test_teorema_presencia.py .........                                [ 90%]
+tests/test_tests_sin_trackear.py ......                                  [ 90%]
+tests/test_tracking_reader.py .................                          [ 92%]
+tests/test_un_solo_muestreo_para_los_tres.py .................           [ 94%]
+tests/test_vacio_y_orbita_en_el_panel.py ..................              [ 96%]
+tests/test_vara_del_coco_caso1.py .....                                  [ 97%]
+tests/test_version_citada.py ............                                [ 98%]
+tests/test_w_version.py .........                                        [100%]
+
+==================================== ERRORS ====================================
+_____________ ERROR collecting tests/test_beta_no_va_al_device.py ______________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_beta_no_va_al_device.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_beta_no_va_al_device.py:84: in <module>
+    from iap_chatroom.channel import ChatChannel                      # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+_________ ERROR collecting tests/test_bootstrap_calibra_y_registra.py __________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_bootstrap_calibra_y_registra.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_bootstrap_calibra_y_registra.py:41: in <module>
+    from iap_chatroom.ckm_monitor import (                            # noqa: E402
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+________________ ERROR collecting tests/test_clock_del_canal.py ________________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_clock_del_canal.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_clock_del_canal.py:29: in <module>
+    from iap_chatroom.channel import (                          # noqa: E402
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+_____ ERROR collecting tests/test_contadores_de_extraccion_persistidos.py ______
+ImportError while importing test module '/root/run/ckm-paper/tests/test_contadores_de_extraccion_persistidos.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_contadores_de_extraccion_persistidos.py:48: in <module>
+    from iap_chatroom.ckm_monitor import CKMMonitor                 # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+__________________ ERROR collecting tests/test_fixes_vivos.py __________________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_fixes_vivos.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_fixes_vivos.py:26: in <module>
+    from iap_chatroom.channel import RELOJ_CANAL, TICK_PERIODO_S, ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+_______________ ERROR collecting tests/test_generacion_vacia.py ________________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_generacion_vacia.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_generacion_vacia.py:29: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice      # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+________________ ERROR collecting tests/test_local_criterion.py ________________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_local_criterion.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_local_criterion.py:38: in <module>
+    from iap_chatroom.agent_device_skin import AgentDeviceSkin            # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/agent_device_skin.py:46: in <module>
+    from iap_chatroom.autonomous_device import (
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_________________ ERROR collecting tests/test_oda_continuo.py __________________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_oda_continuo.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_oda_continuo.py:23: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice      # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+____________ ERROR collecting tests/test_persistencia_state_dir.py _____________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_persistencia_state_dir.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_persistencia_state_dir.py:58: in <module>
+    from iap_chatroom.channel import ChatChannel, message_id          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+______________ ERROR collecting tests/test_prompt_solo_ingles.py _______________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_prompt_solo_ingles.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_prompt_solo_ingles.py:64: in <module>
+    from iap_chatroom.autonomous_device import (                      # noqa: E402
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+______________ ERROR collecting tests/test_providers_registry.py _______________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_providers_registry.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_providers_registry.py:28: in <module>
+    from iap_chatroom.providers import (                                  # noqa: E402
+iap_chatroom/providers/__init__.py:1: in <module>
+    from .anthropic_provider import AnthropicProvider
+iap_chatroom/providers/anthropic_provider.py:6: in <module>
+    from anthropic import AsyncAnthropic
+E   ModuleNotFoundError: No module named 'anthropic'
+_______________ ERROR collecting tests/test_serie2_caso0_cp1.py ________________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_serie2_caso0_cp1.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_serie2_caso0_cp1.py:42: in <module>
+    from iap_chatroom.channel import ChatChannel                      # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+___________ ERROR collecting tests/test_should_rebuild_conectado.py ____________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_should_rebuild_conectado.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_should_rebuild_conectado.py:47: in <module>
+    from iap_chatroom.ckm_monitor import MAX_CICLOS, CKMMonitor   # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+___________ ERROR collecting tests/test_state_dir_desde_el_server.py ___________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_state_dir_desde_el_server.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_state_dir_desde_el_server.py:29: in <module>
+    from iap_chatroom.ckm_monitor import _STATE_DIR, CKMMonitor    # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+___________________ ERROR collecting tests/test_w_author.py ____________________
+ImportError while importing test module '/root/run/ckm-paper/tests/test_w_author.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/test_w_author.py:55: in <module>
+    from iap_chatroom.channel import ChatChannel                         # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+________ ERROR at setup of test_hay_cuatro_devices_uno_por_perspectiva _________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_______ ERROR at setup of test_las_cuatro_perspectivas_son_las_del_orden _______
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_la_consigna_de_un_device_no_nombra_las_otras_perspectivas _
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+___ ERROR at setup of test_ningun_prompt_tiene_mas_informacion_que_los_otros ___
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_el_system_prompt_es_el_bloque_de_la_serie_mas_la_consigna _
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_sin_explicacion_de_los_campos_de_CKM_en_el_system_prompt _
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+___________ ERROR at setup of test_el_apodo_no_entra_a_ningun_prompt ___________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+______ ERROR at setup of test_todo_lo_que_llega_al_modelo_esta_en_ingles _______
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+________ ERROR at setup of test_los_device_ids_son_neutros_y_en_ingles _________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+______________________ ERROR at setup of test_no_hay_seed ______________________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_____________ ERROR at setup of test_sin_agentes_devices_genuinos ______________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+______ ERROR at setup of test_el_piso_cae_dentro_de_las_vueltas_del_caso _______
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_________ ERROR at setup of test_la_duracion_alcanza_para_dos_rebuilds _________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+______ ERROR at setup of test_el_poll_interval_es_el_medido_en_el_vivo_03 ______
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_el_modo_de_ejecucion_esta_declarado_y_el_default_es_zero_shot _
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_____ ERROR at setup of test_zero_shot_aborta_si_el_corpus_no_esta_en_cero _____
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+__________ ERROR at setup of test_zero_shot_con_corpus_en_cero_sigue ___________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_continua_no_aborta_nunca_y_declara_de_cuanto_arranco __
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+____ ERROR at setup of test_el_aborto_dice_que_hay_que_reiniciar_el_server _____
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+________ ERROR at setup of test_el_modo_se_verifica_sin_tocar_el_canal _________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_________ ERROR at setup of test_el_caso_pasa_el_state_dir_y_nada_mas __________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+____ ERROR at setup of test_el_caso_no_declara_su_propio_mapa_de_providers _____
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_____________ ERROR at setup of test_el_state_dir_es_el_del_orden ______________
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+____ ERROR at setup of test_la_consigna_pide_mensajes_cortos_y_es_un_pedido ____
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_el_log_registra_el_canal_entero_desde_el_registro_del_canal _
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_sin_registro_del_canal_devuelve_vacio_y_el_log_lo_declara _
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_ ERROR at setup of test_la_lectura_por_MCP_tiene_tope_20_medido_contra_la_corrida _
+tests/test_caso_serie2_caso0_diseno.py:57: in canal_limpio
+    from iap_chatroom.channel import ChatChannel
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+___ ERROR at setup of test_el_caso_copia_el_state_dir_a_process_al_terminar ____
+tests/test_caso_serie2_caso0_diseno.py:50: in caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+________ ERROR at setup of test_el_canal_le_pasa_coco_config_a_monitor _________
+tests/test_corpus_suelta_a_coco.py:66: in canal
+    import iap_chatroom.ckm_monitor as mod
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+______ ERROR at setup of test_el_coco_del_canal_toma_n_runs_de_la_config _______
+tests/test_corpus_suelta_a_coco.py:66: in canal
+    import iap_chatroom.ckm_monitor as mod
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+_____________ ERROR at setup of test_el_canal_no_toca_corpus_coco ______________
+tests/test_corpus_suelta_a_coco.py:66: in canal
+    import iap_chatroom.ckm_monitor as mod
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+__________ ERROR at setup of test_el_panel_del_canal_lleva_la_orbita ___________
+tests/test_corpus_suelta_a_coco.py:66: in canal
+    import iap_chatroom.ckm_monitor as mod
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+__________ ERROR at setup of test_el_jsonl_del_canal_lleva_la_orbita ___________
+tests/test_corpus_suelta_a_coco.py:66: in canal
+    import iap_chatroom.ckm_monitor as mod
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+=================================== FAILURES ===================================
+_____________ test_los_mensajes_SYSTEM_no_cuentan_para_el_objetivo _____________
+tests/test_caso_serie2_caso0_diseno.py:323: in test_los_mensajes_SYSTEM_no_cuentan_para_el_objetivo
+    from iap_chatroom.ckm_monitor import CKMMonitor
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+__________ test_cada_modelo_de_groq_tiene_su_techo_y_cubre_lo_medido ___________
+tests/test_caso_serie2_caso0_diseno.py:589: in test_cada_modelo_de_groq_tiene_su_techo_y_cubre_lo_medido
+    from iap_chatroom.providers.groq_provider import (
+iap_chatroom/providers/__init__.py:1: in <module>
+    from .anthropic_provider import AnthropicProvider
+iap_chatroom/providers/anthropic_provider.py:6: in <module>
+    from anthropic import AsyncAnthropic
+E   ModuleNotFoundError: No module named 'anthropic'
+_________ test_la_bandera_de_razonamiento_va_solo_donde_baja_el_gasto __________
+tests/test_caso_serie2_caso0_diseno.py:616: in test_la_bandera_de_razonamiento_va_solo_donde_baja_el_gasto
+    from iap_chatroom.providers.groq_provider import esfuerzo_de_razonamiento
+iap_chatroom/providers/__init__.py:1: in <module>
+    from .anthropic_provider import AnthropicProvider
+iap_chatroom/providers/anthropic_provider.py:6: in <module>
+    from anthropic import AsyncAnthropic
+E   ModuleNotFoundError: No module named 'anthropic'
+________________ test_el_techo_de_qwen_entra_en_su_OTPM_medido _________________
+tests/test_caso_serie2_caso0_diseno.py:643: in test_el_techo_de_qwen_entra_en_su_OTPM_medido
+    from iap_chatroom.providers.groq_provider import techo_de_salida
+iap_chatroom/providers/__init__.py:1: in <module>
+    from .anthropic_provider import AnthropicProvider
+iap_chatroom/providers/anthropic_provider.py:6: in <module>
+    from anthropic import AsyncAnthropic
+E   ModuleNotFoundError: No module named 'anthropic'
+______________ test_un_modelo_sin_medir_cae_al_default_declarado _______________
+tests/test_caso_serie2_caso0_diseno.py:659: in test_un_modelo_sin_medir_cae_al_default_declarado
+    from iap_chatroom.providers.groq_provider import (
+iap_chatroom/providers/__init__.py:1: in <module>
+    from .anthropic_provider import AnthropicProvider
+iap_chatroom/providers/anthropic_provider.py:6: in <module>
+    from anthropic import AsyncAnthropic
+E   ModuleNotFoundError: No module named 'anthropic'
+___________ test_el_techo_deja_margen_sobre_el_pedido_de_la_consigna ___________
+tests/test_caso_serie2_caso0_diseno.py:673: in test_el_techo_deja_margen_sobre_el_pedido_de_la_consigna
+    from iap_chatroom.providers.groq_provider import techo_de_salida
+iap_chatroom/providers/__init__.py:1: in <module>
+    from .anthropic_provider import AnthropicProvider
+iap_chatroom/providers/anthropic_provider.py:6: in <module>
+    from anthropic import AsyncAnthropic
+E   ModuleNotFoundError: No module named 'anthropic'
+________________ test_los_otros_dos_providers_no_bajan_su_techo ________________
+tests/test_caso_serie2_caso0_diseno.py:688: in test_los_otros_dos_providers_no_bajan_su_techo
+    from iap_chatroom.providers.gemini_provider import MAX_OUTPUT_TOKENS
+iap_chatroom/providers/__init__.py:1: in <module>
+    from .anthropic_provider import AnthropicProvider
+iap_chatroom/providers/anthropic_provider.py:6: in <module>
+    from anthropic import AsyncAnthropic
+E   ModuleNotFoundError: No module named 'anthropic'
+_________ test_las_dos_ventanas_de_historial_son_dos_numeros_distintos _________
+tests/test_caso_serie2_caso0_diseno.py:702: in test_las_dos_ventanas_de_historial_son_dos_numeros_distintos
+    from iap_chatroom.autonomous_device import VENTANA_GATE, VENTANA_GENERATE
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_________________ test_el_generate_no_manda_mas_que_su_ventana _________________
+tests/test_caso_serie2_caso0_diseno.py:719: in test_el_generate_no_manda_mas_que_su_ventana
+    from iap_chatroom.autonomous_device import AutonomousDevice, VENTANA_GENERATE
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+___________________ test_el_gate_no_manda_mas_que_su_ventana ___________________
+tests/test_caso_serie2_caso0_diseno.py:756: in test_el_gate_no_manda_mas_que_su_ventana
+    from iap_chatroom.autonomous_device import AutonomousDevice, VENTANA_GATE
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+____________ test_un_state_dir_que_no_existe_no_arranca_la_corrida _____________
+tests/test_caso_serie2_caso0_diseno.py:924: in test_un_state_dir_que_no_existe_no_arranca_la_corrida
+    assert "ALTO" in r.stdout
+E   assert 'ALTO' in ''
+E    +  where '' = CompletedProcess(args=['/usr/local/bin/python3', '/root/run/ckm-paper/iap_chatroom/tests/test_caso_serie2_caso0.py', '..._device.py", line 49, in <module>\n    from fastmcp import Client\nModuleNotFoundError: No module named \'fastmcp\'\n').stdout
+________________________ test_los_regimenes_por_corpus _________________________
+tests/test_corpus_del_repo_A3.py:107: in test_los_regimenes_por_corpus
+    assert len(medido["A24"]) == 21 and reg(medido["A24"]) == (15, 5, 1)
+E   AssertionError: assert (21 == 21 and (14, 6, 1) == (15, 5, 1)
+E    +  where 21 = len([{'n': 4, 'pool': 35, 'emp': 20, 'lib': 5, ...}, {'n': 5, 'pool': 60, 'emp': 14, 'lib': 3, ...}, {'n': 6, 'pool': 60, ...: 9, 'lib': 3, ...}, {'n': 8, 'pool': 60, 'emp': 3, 'lib': 2, ...}, {'n': 9, 'pool': 60, 'emp': 2, 'lib': 2, ...}, ...])
+E     
+E     At index 0 diff: 14 != 15
+E     Use -v to get more diff)
+_____________________ test_la_meseta_sigue_al_vocabulario ______________________
+tests/test_corpus_del_repo_A3.py:120: in test_la_meseta_sigue_al_vocabulario
+    assert set(a_desde_10) == {1}, "A: la meseta se cierra"
+E   AssertionError: A: la meseta se cierra
+E   assert {1, 2} == {1}
+E     
+E     Extra items in the left set:
+E     2
+E     Use -v to get more diff
+_____________________ test_la_exencion_en_los_tres_corpus ______________________
+tests/test_corpus_del_repo_A3.py:135: in test_la_exencion_en_los_tres_corpus
+    assert (len(b["A24"]), len(b["D12"]), len(b["E7"])) == (15, 1, 0)
+E   assert (14, 1, 0) == (15, 1, 0)
+E     
+E     At index 0 diff: 14 != 15
+E     Use -v to get more diff
+_________________ test_seleccionar_puede_devolver_MAS_de_top_k _________________
+tests/test_corpus_del_repo_A3.py:160: in test_seleccionar_puede_devolver_MAS_de_top_k
+    assert maximos["A24"] == 21, maximos
+E   AssertionError: {'A24': 20, 'D12': 20, 'E7': 26}
+E   assert 20 == 21
+____________ test_el_canal_construye_la_config_sin_W_y_sin_theta_W _____________
+tests/test_monitor_abre_ciclos.py:255: in test_el_canal_construye_la_config_sin_W_y_sin_theta_W
+    import iap_chatroom.ckm_monitor as mod
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+_____ test_el_canal_abre_el_bootstrap_y_con_rebuild_suspendido_no_abre_mas _____
+tests/test_monitor_abre_ciclos.py:286: in test_el_canal_abre_el_bootstrap_y_con_rebuild_suspendido_no_abre_mas
+    import iap_chatroom.ckm_monitor as mod
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+____________________ test_la_version_contra_la_que_se_midio ____________________
+tests/test_node_extractor_cp0.py:46: in test_la_version_contra_la_que_se_midio
+    assert sklearn.__version__ == SKLEARN_MEDIDA, (
+E   AssertionError: medido contra 1.9.0, corre 1.9.1: revisar el CP0 (f) y los defaults del CP0a
+E   assert '1.9.1' == '1.9.0'
+E     
+E     - 1.9.0
+E     ?     ^
+E     + 1.9.1
+E     ?     ^
+______________________ test_el_segmento_esta_en_la_tupla _______________________
+tests/test_preservar_estado_lleva_el_segmento.py:56: in test_el_segmento_esta_en_la_tupla
+    caso = _cargar_caso()
+           ^^^^^^^^^^^^^^
+tests/test_preservar_estado_lleva_el_segmento.py:50: in _cargar_caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_____________ test_preservar_estado_mueve_el_segmento_y_no_lo_deja _____________
+tests/test_preservar_estado_lleva_el_segmento.py:70: in test_preservar_estado_mueve_el_segmento_y_no_lo_deja
+    caso = _cargar_caso()
+           ^^^^^^^^^^^^^^
+tests/test_preservar_estado_lleva_el_segmento.py:50: in _cargar_caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+________________ test_la_tupla_cubre_lo_que_dejo_el_ultimo_vivo ________________
+tests/test_preservar_estado_lleva_el_segmento.py:122: in test_la_tupla_cubre_lo_que_dejo_el_ultimo_vivo
+    caso = _cargar_caso()
+           ^^^^^^^^^^^^^^
+tests/test_preservar_estado_lleva_el_segmento.py:50: in _cargar_caso
+    spec.loader.exec_module(mod)
+<frozen importlib._bootstrap_external>:1027: in exec_module
+    ???
+<frozen importlib._bootstrap>:488: in _call_with_frames_removed
+    ???
+iap_chatroom/tests/test_caso_serie2_caso0.py:263: in <module>
+    from iap_chatroom.autonomous_device import AutonomousDevice          # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/autonomous_device.py:49: in <module>
+    from fastmcp import Client
+E   ModuleNotFoundError: No module named 'fastmcp'
+_____________ test_el_segmento_se_escribe_en_el_state_dir_y_vuelve _____________
+tests/test_segmento_de_calibrate.py:296: in test_el_segmento_se_escribe_en_el_state_dir_y_vuelve
+    from iap_chatroom.ckm_monitor import CKMMonitor
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+_________________ test_un_segmento_roto_no_se_tapa_en_silencio _________________
+tests/test_segmento_de_calibrate.py:333: in test_un_segmento_roto_no_se_tapa_en_silencio
+    from iap_chatroom.ckm_monitor import CKMMonitor
+iap_chatroom/ckm_monitor.py:157: in <module>
+    from iap_chatroom.channel import ChatChannel  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+iap_chatroom/channel.py:30: in <module>
+    from fastapi import WebSocket
+E   ModuleNotFoundError: No module named 'fastapi'
+=========================== short test summary info ============================
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_los_mensajes_SYSTEM_no_cuentan_para_el_objetivo
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_cada_modelo_de_groq_tiene_su_techo_y_cubre_lo_medido
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_la_bandera_de_razonamiento_va_solo_donde_baja_el_gasto
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_el_techo_de_qwen_entra_en_su_OTPM_medido
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_un_modelo_sin_medir_cae_al_default_declarado
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_el_techo_deja_margen_sobre_el_pedido_de_la_consigna
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_los_otros_dos_providers_no_bajan_su_techo
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_las_dos_ventanas_de_historial_son_dos_numeros_distintos
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_el_generate_no_manda_mas_que_su_ventana
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_el_gate_no_manda_mas_que_su_ventana
+FAILED tests/test_caso_serie2_caso0_diseno.py::test_un_state_dir_que_no_existe_no_arranca_la_corrida
+FAILED tests/test_corpus_del_repo_A3.py::test_los_regimenes_por_corpus - Asse...
+FAILED tests/test_corpus_del_repo_A3.py::test_la_meseta_sigue_al_vocabulario
+FAILED tests/test_corpus_del_repo_A3.py::test_la_exencion_en_los_tres_corpus
+FAILED tests/test_corpus_del_repo_A3.py::test_seleccionar_puede_devolver_MAS_de_top_k
+FAILED tests/test_monitor_abre_ciclos.py::test_el_canal_construye_la_config_sin_W_y_sin_theta_W
+FAILED tests/test_monitor_abre_ciclos.py::test_el_canal_abre_el_bootstrap_y_con_rebuild_suspendido_no_abre_mas
+FAILED tests/test_node_extractor_cp0.py::test_la_version_contra_la_que_se_midio
+FAILED tests/test_preservar_estado_lleva_el_segmento.py::test_el_segmento_esta_en_la_tupla
+FAILED tests/test_preservar_estado_lleva_el_segmento.py::test_preservar_estado_mueve_el_segmento_y_no_lo_deja
+FAILED tests/test_preservar_estado_lleva_el_segmento.py::test_la_tupla_cubre_lo_que_dejo_el_ultimo_vivo
+FAILED tests/test_segmento_de_calibrate.py::test_el_segmento_se_escribe_en_el_state_dir_y_vuelve
+FAILED tests/test_segmento_de_calibrate.py::test_un_segmento_roto_no_se_tapa_en_silencio
+ERROR tests/test_beta_no_va_al_device.py
+ERROR tests/test_bootstrap_calibra_y_registra.py
+ERROR tests/test_clock_del_canal.py
+ERROR tests/test_contadores_de_extraccion_persistidos.py
+ERROR tests/test_fixes_vivos.py
+ERROR tests/test_generacion_vacia.py
+ERROR tests/test_local_criterion.py
+ERROR tests/test_oda_continuo.py
+ERROR tests/test_persistencia_state_dir.py
+ERROR tests/test_prompt_solo_ingles.py
+ERROR tests/test_providers_registry.py
+ERROR tests/test_serie2_caso0_cp1.py
+ERROR tests/test_should_rebuild_conectado.py
+ERROR tests/test_state_dir_desde_el_server.py
+ERROR tests/test_w_author.py
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_hay_cuatro_devices_uno_por_perspectiva
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_las_cuatro_perspectivas_son_las_del_orden
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_la_consigna_de_un_device_no_nombra_las_otras_perspectivas
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_ningun_prompt_tiene_mas_informacion_que_los_otros
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_system_prompt_es_el_bloque_de_la_serie_mas_la_consigna
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_sin_explicacion_de_los_campos_de_CKM_en_el_system_prompt
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_apodo_no_entra_a_ningun_prompt
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_todo_lo_que_llega_al_modelo_esta_en_ingles
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_los_device_ids_son_neutros_y_en_ingles
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_no_hay_seed - ModuleNotFou...
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_sin_agentes_devices_genuinos
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_piso_cae_dentro_de_las_vueltas_del_caso
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_la_duracion_alcanza_para_dos_rebuilds
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_poll_interval_es_el_medido_en_el_vivo_03
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_modo_de_ejecucion_esta_declarado_y_el_default_es_zero_shot
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_zero_shot_aborta_si_el_corpus_no_esta_en_cero
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_zero_shot_con_corpus_en_cero_sigue
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_continua_no_aborta_nunca_y_declara_de_cuanto_arranco
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_aborto_dice_que_hay_que_reiniciar_el_server
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_modo_se_verifica_sin_tocar_el_canal
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_caso_pasa_el_state_dir_y_nada_mas
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_caso_no_declara_su_propio_mapa_de_providers
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_state_dir_es_el_del_orden
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_la_consigna_pide_mensajes_cortos_y_es_un_pedido
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_log_registra_el_canal_entero_desde_el_registro_del_canal
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_sin_registro_del_canal_devuelve_vacio_y_el_log_lo_declara
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_la_lectura_por_MCP_tiene_tope_20_medido_contra_la_corrida
+ERROR tests/test_caso_serie2_caso0_diseno.py::test_el_caso_copia_el_state_dir_a_process_al_terminar
+ERROR tests/test_corpus_suelta_a_coco.py::test_el_canal_le_pasa_coco_config_a_monitor
+ERROR tests/test_corpus_suelta_a_coco.py::test_el_coco_del_canal_toma_n_runs_de_la_config
+ERROR tests/test_corpus_suelta_a_coco.py::test_el_canal_no_toca_corpus_coco
+ERROR tests/test_corpus_suelta_a_coco.py::test_el_panel_del_canal_lleva_la_orbita
+ERROR tests/test_corpus_suelta_a_coco.py::test_el_jsonl_del_canal_lleva_la_orbita
+======= 23 failed, 784 passed, 6 skipped, 7 xfailed, 48 errors in 18.25s =======
+EXIT=1
+Sun Nov 29 17:45:17 UTC 2026

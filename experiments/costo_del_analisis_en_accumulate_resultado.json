@@ -1,0 +1,107 @@
+{
+ "que": "cuanto cuesta el analisis por texto dentro de accumulate (texto 24, punto 4b)",
+ "commit": "7c3de2eb97441cc0fd0e9d31d22d82ed724cb5a2",
+ "maquina": {
+  "nproc": "2",
+  "cpu_count_os": 2,
+  "cpu_modelo": "AMD EPYC 7763 64-Core Processor",
+  "avx2": "si",
+  "memoria_total_GiB": 7.76,
+  "python": "3.12.1",
+  "numpy": "2.4.6",
+  "plataforma": "Linux-6.8.0-1064-azure-x86_64-with-glibc2.39",
+  "paralelizado": false
+ },
+ "por_que_la_unidad_cacheable_es_analizar": "accumulate construye TfidfVectorizer(analyzer=self.analizar), asi que sklearn llama a analizar una vez por texto; analizar es pura en (texto, perfil, ngram_max) = (texto, declaracion). El TF-IDF NO es por texto: el IDF, min_df y max_features son del corpus.",
+ "corpus": {
+  "A24": {
+   "n_textos": 24,
+   "nodos": 20,
+   "accumulate_s": 0.00884909999967931,
+   "analizar_dentro_s": 0.0010009800002990232,
+   "analizar_dentro_llamadas": 24,
+   "llamadas_por_texto": 1.0,
+   "fraccion_del_total": 0.11311658816549688,
+   "analizar_suelto_s": 0.0008609880001131387,
+   "us_por_texto": 35.874500004714115,
+   "repeticion_en_un_vivo": {
+    "prefijos": [
+     24
+    ],
+    "llamadas_sin_cache": 24,
+    "textos_distintos": 24,
+    "llamadas_evitables": 0,
+    "fraccion_evitable": 0.0
+   }
+  },
+  "D12": {
+   "n_textos": 12,
+   "nodos": 19,
+   "accumulate_s": 0.003414075999899069,
+   "analizar_dentro_s": 0.0001425269988430955,
+   "analizar_dentro_llamadas": 12,
+   "llamadas_por_texto": 1.0,
+   "fraccion_del_total": 0.04174687348708964,
+   "analizar_suelto_s": 0.00014487099997495534,
+   "us_por_texto": 12.072583331246278,
+   "repeticion_en_un_vivo": {
+    "prefijos": [
+     12
+    ],
+    "llamadas_sin_cache": 12,
+    "textos_distintos": 12,
+    "llamadas_evitables": 0,
+    "fraccion_evitable": 0.0
+   }
+  },
+  "E7": {
+   "n_textos": 7,
+   "nodos": 7,
+   "accumulate_s": 0.0021980349997647863,
+   "analizar_dentro_s": 3.75319996237522e-05,
+   "analizar_dentro_llamadas": 7,
+   "llamadas_por_texto": 1.0,
+   "fraccion_del_total": 0.017075251134658243,
+   "analizar_suelto_s": 3.779100006795488e-05,
+   "us_por_texto": 5.398714295422126,
+   "repeticion_en_un_vivo": {
+    "prefijos": [
+     7
+    ],
+    "llamadas_sin_cache": 7,
+    "textos_distintos": 7,
+    "llamadas_evitables": 0,
+    "fraccion_evitable": 0.0
+   }
+  },
+  "intento5": {
+   "n_textos": 40,
+   "nodos": 20,
+   "accumulate_s": 0.011847697999655793,
+   "analizar_dentro_s": 0.001602765998995892,
+   "analizar_dentro_llamadas": 40,
+   "llamadas_por_texto": 1.0,
+   "fraccion_del_total": 0.13528079455118258,
+   "analizar_suelto_s": 0.0016002590000425698,
+   "us_por_texto": 40.006475001064246,
+   "repeticion_en_un_vivo": {
+    "prefijos": [
+     30,
+     40
+    ],
+    "llamadas_sin_cache": 70,
+    "textos_distintos": 40,
+    "llamadas_evitables": 30,
+    "fraccion_evitable": 0.42857142857142855
+   }
+  }
+ },
+ "resumen": {
+  "fraccion_min": 0.017075251134658243,
+  "fraccion_max": 0.13528079455118258,
+  "us_por_texto_max": 40.006475001064246,
+  "llamadas_por_texto": [
+   1.0
+  ]
+ }
+}

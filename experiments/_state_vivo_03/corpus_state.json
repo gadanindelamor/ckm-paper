@@ -1,0 +1,32 @@
+{
+  "texts": [
+    "",
+    "[assistant]",
+    "."
+  ],
+  "nodes": [
+    "assistant"
+  ],
+  "W": [
+    [
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1791589000.4554636,
+      "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+      "corpus_size": 3,
+      "causal_event": "rebuild"
+    }
+  ],
+  "forced_w_pos": false,
+  "registro_borde": [
+    {
+      "termino": "assistant",
+      "score": 0.5,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    }
+  ]
+}

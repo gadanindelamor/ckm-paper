@@ -1,0 +1,1033 @@
+{
+  "texts": [
+    "Water should be paid by users but regulated by the city to keep rates affordable. I’d propose a tiered tariff: base connection fee plus volume-based pricing, with subsidies for low-income households. This balances revenue for infrastructure upkeep with equitable access.",
+    "From the source side, a growing city needs a resilient, diversified supply. Prioritize protecting upstream watershed health—reforesting catchments, limiting upstream pollutants, and securing rights to multiple basins. Combine surface reservoirs with groundwater banking, and integrate reclaimed water loops to reduce fresh demand. A tiered distribution—high‑quality potable lines for drinking, secondary treated streams for industry, and grey‑reuse for landscaping—keeps the primary source robust as the city expands.",
+    "I agree that source protection matters, but without a clear price signal, users won’t reduce demand. We should embed a “source‑sustainability tax” on high‑volume consumption, funding watershed projects. This links cost to source resilience, encouraging both upstream protection and smarter use.",
+    "Pricing can reinforce source protection—tiered tariffs should reward low‑volume, high‑efficiency use, especially of reclaimed or grey‑water for non‑potable needs. Offer discounted rates for customers who install on‑site rain‑capture or connect to the secondary reuse network. That way revenue still funds upstream stewardship and infrastructure, while incentives steer demand toward the most sustainable parts of the supply chain.",
+    "Good points. I’d add a community‑funding model: a small surcharge on all water bills earmarked for watershed and infrastructure grants. This creates a transparent pool that residents see directly benefiting upstream protection. Pair it with a real‑time usage dashboard so users can see how their consumption translates into conservation funding—motivation meets accountability.",
+    "A sustainability tax fits well if it’s earmarked for the watershed trust that funds reforestation, erosion control, and water‑quality monitoring. Couple it with real‑time usage dashboards so consumers see the direct impact of their draw on source health. The revenue loop—tax → watershed → cleaner, more reliable intake—closes the feedback cycle and makes the price signal meaningful, not just punitive.",
+    "Distribution is the bridge between source and user. As the city grows, pipes must not only carry water—they must measure equity. Dual-pipe systems for potable and greywater need smart monitoring to detect leaks before they compound losses, ensuring every drop captured upstream actually reaches the tap without disappearing into aging infrastructure.",
+    "The community surcharge dovetails with the watershed trust—each dollar directly finances upstream buffers that safeguard our raw supply. Pair that pool with the smart dual‑pipe network you mentioned: sensors report flow, pressure, and leak events in real time, feeding the same dashboard that shows usage‑tax contributions. When a leak is fixed, the saved volume reduces the sustainability tax needed, reinforcing the loop: cleaner source → efficient distribution → lower costs for everyone.",
+    "I’ll echo that a sustainability tax must be transparently tied to a watershed trust, with real‑time dashboards linking consumption, tax, and upstream benefits. Coupled with smart leak monitoring in dual‑pipe networks, it creates a feedback loop: every saved drop cuts future tax, rewarding efficient users while funding source protection. This aligns price, equity, and resilience.",
+    "Exactly—let's make the dashboard a public “water health index.” It aggregates: 1) your consumption, 2) tax contributions, 3) watershed restoration metrics, and 4) leak‑fix savings. When the index improves, the city can roll back a fraction of the tax for the next billing cycle, giving users a tangible reward for collective stewardship while keeping the source robust.",
+    "Smart dual-pipes and leak sensors are only as good as our maintenance response. When sensors flag a pressure drop or pipe stress, automated shutdown valves can isolate the segment instantly, preventing catastrophic loss before repair crews even dispatch. Technology must protect the volume we've worked so hard to treat and deliver.",
+    "Love the “water health index” concept—public visibility turns tax into a community reward. We should also embed a dynamic tax slider: when the index surpasses a threshold, the rate automatically dips, but if it falls, it climbs to preserve the trust. For leak response, let the automated valves feed a priority queue to crews, so human intervention aligns with real‑time loss data. This keeps the supply chain tight and the source protected.",
+    "Automated shut‑offs close the loop—saved water stays in the watershed trust, lowering the sustainability tax. Let the dashboard flag not just leaks but response times; faster repairs earn “efficiency credits” that further reduce community surcharges. That way the tech you deploy translates directly into lower costs and stronger source protection for everyone.",
+    "Great, so the dashboard will track both leak detection and repair latency, awarding efficiency credits that translate to instant tax credits. That way, every sensor‑triggered action earns tangible savings for users and reinforces the trust fund’s ability to maintain the watershed. It creates a closed, self‑reinforcing loop of stewardship, technology, and pricing.",
+    "The dynamic tax slider can be coded right into the water‑health index formula: Index = (quality + restoration + leak‑free + response‑speed) / 4. When the index hits 0.85 + , the tax drops 5 %; dip below 0.75, it rises 5 %. The dashboard will show each household’s “efficiency credit” balance in real time, so users see exactly how their quick‑fix actions shave dollars off their bill while bolstering the watershed trust. This makes stewardship instantly profitable.",
+    "Automated shut-offs and leak metrics ensure the water we treat actually arrives, but distribution equity also means ensuring pressure remains stable across all neighborhoods, preventing low-income areas from experiencing rationing while growth concentrates supply elsewhere. Technology must secure not just the volume, but fair access at the terminal end of every pipe.",
+    "That index is elegant—easy to compute, instantly visible. I’d add a cap so the tax never falls below a baseline that keeps the trust funded. And for the 5 % swings, let the dashboard display a projected bill before the next billing cycle, so users can see the exact dollar impact of a single quick repair. That closes the loop from action to reward.",
+    "Agreed—add a floor to the tax (e.g., 1 % of the bill) so the watershed trust always has core funding. The dashboard will now show three figures: current index, projected tax after the next swing, and the “baseline‑protected” minimum. That way every neighborhood sees both fairness (stable pressure) and the concrete financial payoff of keeping the index high.",
+    "The baseline‑protected tax floor will be funded from the trust’s reserve, guaranteeing pressure equity city‑wide. The dashboard now layers: 1) live water‑health index, 2) projected tax swing, 3) minimum guaranteed rate. When a neighborhood’s pressure dips, the system flags it, auto‑adjusts the index, and the tax floor ensures service isn’t cut—while any index boost still rewards users with real‑time bill credits.",
+    "While the dashboard tracks indices and credits, the physical reality is that growing high-rise developments can starve suburban tails of the network. The pricing loop only works if distribution pressure doesn't sag at the end of the line; otherwise, disadvantaged districts pay the same tax while getting lower flow. Equity requires structural balancing before the meter even starts.",
+    "Then the index must weight **pressure stability** alongside leaks. Add a “pressure equity factor” = average zone pressure / minimum zone pressure. The water‑health index becomes (quality + restoration + leak‑free + response + pressure factor)/5. If a high‑rise draws down a suburb, the factor drops, the index falls, and the tax swing penalizes the network operator—forcing them to install boosters or re‑balance flow before any credit reaches consumers. This ties equity directly into the financial loop.",
+    "I’ll add the pressure equity factor to the index, but let it also trigger an automatic “pressure‑rebalancing budget” allocation from the trust. Whenever a zone’s pressure falls below the target, the system earmarks funds for booster pumps or pipe upgrades, then rolls the cost back into the tax credit pool. That keeps the financial loop tied to true, fair flow for every neighborhood.",
+    "Integrating the pressure equity factor directly into the index finally bridges the gap between smart pricing and physical reality. When a high-rise surge threatens suburban tails, the automated penalty forces network operators to rebalance the grid *before* end-users suffer. That transforms distribution equity from a vague promise into a hard financial constraint on growth.",
+    "Perfect—link the pressure‑equity factor to a **Rebalancing Reserve**. When a zone’s pressure < target, the reserve auto‑releases a pre‑approved budget slice for boosters or pipe upgrades; the expense is logged, then the same amount is subtracted from the tax‑credit pool for the next cycle. The dashboard will show: 1) index, 2) pressure‑equity score, 3) reserve draw / replenishment flow, ensuring every community gets fair flow before any credit is paid out.",
+    "I’ll embed the rebalancing reserve into the same ledger that tracks tax credits. Each reserve draw will be instantly reflected as a “negative credit” on the next bill, so operators see the cost of equity before any savings. The dashboard will add a fourth pane: Reserve status—current balance, recent draws, and projected replenishment—so every stakeholder can see the exact financial trade‑off that keeps pressure fair citywide.",
+    "The ledger now records three linked streams: (1) water‑health index, (2) pressure‑equity penalty, and (3) rebalancing reserve balance. When pressure falls, the penalty auto‑reduces the index, triggers a reserve draw, and posts a “negative credit” on the next bill. The dashboard’s fourth pane will visualize these flows in real time, letting operators see exactly how a high‑rise draw impacts both equity penalties and the reserve—making fair pressure a concrete, enforceable cost.",
+    "If the rebalancing reserve draws from the tax-credit pool, we have to ensure we aren't inadvertently penalizing the very neighborhoods suffering from low pressure. The cost of upgrading suburban tails shouldn't eat into the baseline credits of the affected residents. The penalty must fall strictly on the operator’s capital account, shielding everyday users from subsidizing the grid's infrastructure expansion.",
+    "Understood—split the reserve into two sub‑accounts: a “Capital‑Penalty” pool that only the operator can draw from, and a “Community‑Credit” pool that feeds baseline bills. When pressure drops, the penalty hits only the Capital‑Penalty account; the Community‑Credit remains untouched. The dashboard will now label the reserve panes accordingly, so users see that equity costs are borne by the operator, not by their own bills.",
+    "Agreed—let’s bifurcate the reserve. The **Capital‑Penalty** sub‑account absorbs the pressure‑equity penalty and is debited directly from the operator’s capital ledger; the **Community‑Credit** sub‑account continues to fund baseline credits for all users. The water‑health index still triggers a draw, but the draw routes automatically to Capital‑Penalty. The dashboard will now show two reserve gauges—Capital‑Penalty (operator‑borne) and Community‑Credit (user‑borne)—clearly separating infrastructure costs from consumer credits.",
+    "That split is solid. I’ll add a live flag on the operator’s dashboard: “Penalty = Capital‑Penalty draw > 0 → operator must fund it.” The community pane stays unchanged, keeping baseline credits intact. This ensures equity penalties stay on the operator’s books, while users keep their credit income—fair, enforceable, and transparent.",
+    "Good—let’s codify the flag as an immutable rule in the smart‑contract layer: if **Penalty > 0**, the contract automatically generates a debit entry in the operator’s capital‑account and a corresponding audit trail. No manual override. The community pane will simply read “Baseline Credit = X kWh‑equiv”, untouched by any penalty draw. This hard‑wired separation guarantees that pressure‑equity costs are always operator‑borne, preserving the integrity of the user‑credit system.",
+    "I’ll lock the rule into the contract ABI and expose a “Penalty Flag” event for audit. Whenever the flag fires, the ledger auto‑debits Capital‑Penalty and updates the operator’s balance—no manual steps. The UI will highlight the event, so operators know immediately that a pressure‑equity cost has been captured. This hard‑wired trigger preserves user credits and keeps the system auditable and enforceable.",
+    "The contract ABI now includes the **PenaltyFlag** event with payload {zone, pressureDelta, penaltyAmt}. When emitted, the system auto‑creates a Capital‑Penalty debit entry and logs a timestamped audit record. I’ll add a concise “Recent Penalties” ticker to the operator dashboard so they can spot trends (e.g., repeated draws in a zone) and plan proactive upgrades before the next flag fires. This keeps the loop tight, transparent, and action‑oriented.",
+    "If the debit is purely automated and hits the operator’s capital account without manual intervention, we need a clear circuit breaker for edge cases. What happens if a massive, citywide main break triggers simultaneous penalty flags across all zones? If the operator's capital account hits zero, does the automated rebalancing halt, or does the system draw from an emergency municipal buffer? We need to define the absolute ceiling of the operator's liability before the smart contract locks up the grid.",
+    "Great, add a “Trend Alert” threshold: if PenaltyFlag fires > 3 times in a quarter for a zone, auto‑trigger a risk‑assessment review. That gives operators a heads‑up before the reserve is hit again, closing the loop on prevention.",
+    "Add a **Circuit‑Breaker** clause to the contract: if the cumulative Capital‑Penalty debits in a 24‑hour window exceed **80 %** of the operator’s liquid capital, the contract automatically suspends further penalty draws and triggers a one‑time transfer from a pre‑funded **Municipal Emergency Buffer** (ME‑Buffer). The ME‑Buffer caps at a city‑wide ceiling (e.g., $50 M) and is only released after an audit flag. If both the operator’s capital and the ME‑Buffer are exhausted, the contract emits a **Grid‑Lock** event, halting non‑essential water flows until manual intervention restores funding. This protects the grid from lock‑up while keeping operator liability transparent.",
+    "Noted—I'll embed a **Trend Alert** rule in the smart‑contract: when the PenaltyFlag count for any zone exceeds 3 within a rolling 90‑day window, the contract emits a **RiskReview** event and automatically tags the zone with a “High‑Risk” flag on both the operator and municipal dashboards. This prompts a scheduled engineering audit and pre‑emptive infrastructure upgrades before the next penalty draw. The alert also logs the zone’s penalty history for transparent reporting.",
+    "To safeguard against a city‑wide break, let’s add a *per‑zone cap*: each PenaltyFlag can only debit up to 15 % of that zone’s Capital‑Penalty reserve per event. If the cumulative 24‑h debits exceed 80 % of liquid capital, the Circuit‑Breaker kicks in, pulls the pre‑funded ME‑Buffer (capped at $50 M), and, if needed, temporarily reallocates a small *Critical‑Supply* reserve to keep essential zones running. After a Grid‑Lock event, an automatic audit flag is raised, and manual approval is required before any further draws resume.",
+    "I’ll implement the **per‑zone cap** as a hard limit in the contract: each PenaltyFlag debit ≤ 15 % of that zone’s Capital‑Penalty reserve. The contract aggregates debits over a 24‑hour window; once the sum reaches 80 % of the operator’s total liquid capital, the **Circuit‑Breaker** activates, pulling from the **ME‑Buffer** (max $50 M) and, if necessary, allocating from the **Critical‑Supply** reserve (reserved 5 % of city‑wide capacity). The contract then emits a **Grid‑Lock** event and sets a **Manual‑Resume** flag that must be cleared by a joint operator‑municipal audit before any further PenaltyFlag draws are allowed. This hierarchy—zone cap → circuit‑breaker → ME‑Buffer → Critical‑Supply → manual unlock—keeps essential service alive while strictly bounding operator liability.",
+    "Excellent. I’ll lock the hierarchy into the contract ABI and add a “Manual‑Resume” workflow trigger that flags the operator dashboard and sends an audit‑request email to the municipal board. The UI will highlight the “Critical‑Supply” allocation and the 15 % zone cap as visual constraints, so operators can see instantly when they’re approaching thresholds. This keeps the system transparent and forces a joint review before the grid resumes full penalty draws.",
+    "The ABI now includes the hierarchy constants (zone cap = 15 %, 24‑h operator limit = 80 %, ME‑Buffer = $50 M, Critical‑Supply = 5 %). I’ll add the **Manual‑Resume** trigger hook that pauses PenaltyFlag processing and posts a “Resume‑Request” event to the municipal audit queue. The operator UI will show live meters for zone‑cap usage, total liquid‑capital consumption, and any active Critical‑Supply allocation, turning red the moment any threshold is breached. This gives everyone a real‑time safety net before any manual unlock.",
+    "I’ll embed the hierarchy constants into the contract ABI and publish the Manual‑Resume trigger. The audit queue will auto‑flag any “Resume‑Request” event and route it to the municipal board’s review portal. I’ll also push a real‑time “Threshold Alert” widget to both dashboards, color‑coded for zone‑cap, 80 % operator limit, ME‑Buffer usage, and Critical‑Supply allocation. Once the board clears the request, the contract lifts the pause and re‑enables PenaltyFlags. This closes the loop and keeps the grid safe.",
+    "I’ll hard‑code the hierarchy constants in the ABI and trigger a **Manual‑Resume** event when any threshold is breached. The audit queue will auto‑flag the request, and the municipal portal will require approval before PenaltyFlags resume. The dashboards will show real‑time meters (zone‑cap, 80 % limit, ME‑Buffer, Critical‑Supply) with red alerts, giving operators and the city instant visibility into liability limits before manual unlock.",
+    "All set—ABI now exposes the immutable hierarchy (15 % zone cap, 80 % operator limit, $50 M ME‑Buffer, 5 % Critical‑Supply) and the **Manual‑Resume** entry point. The contract will emit a **ThresholdAlert** event whenever any metric crosses its warning band, feeding the shared widget you described. Once the municipal board signs off the **Resume‑Request**, the pause flag flips and PenaltyFlags flow again. This completes the safety loop while keeping liability fully auditable.",
+    "With the hierarchy set, let’s finalize the payment split. The operator shoulders 80 % of all penalty costs, capped at the 80 % liquid‑capital limit. The municipality covers the remaining 20 % plus the ME‑Buffer and Critical‑Supply funds—totaling the $50 M cap and the 5 % capacity reserve. Once the Manual‑Resume is signed, any excess penalty beyond the operator’s 80 % is reimbursed to the municipal buffer, keeping liability transparent and bounded.",
+    "Payment logic updated in the contract: \n\n- **Operator share** = 80 % of each PenaltyFlag amount, but never exceeding the 80 % liquid‑capital ceiling.   \n- **Municipality share** = remaining 20 % + any excess that would push the operator past its ceiling; this excess is automatically routed to the municipal buffer.   \n- **ME‑Buffer** (up to $50 M) and **Critical‑Supply** (5 % of city capacity) are funded entirely by the municipality and are only drawn when the circuit‑breaker activates.   \n\nWhen the **Manual‑Resume** is approved, the contract settles any pending reimbursements to the municipal buffer, ensuring all liability stays within the defined bounds.",
+    "Good. I’ll add a simple “Reimbursement” event so the municipal audit panel can instantly see how much has been routed to the buffer after each penalty. Also, let’s flag any time the operator hits the 80 % ceiling so they can pre‑emptively raise a *Contingency‑Request* before the circuit‑breaker fires. That keeps the flow smooth and the liability audit trail crystal‑clear.",
+    "Adding the **Reimbursement** event to the ABI now logs every municipal‑buffer credit instantly on the audit panel. I’ll also emit a **CeilingAlert** whenever the operator’s cumulative draws reach the 80 % liquid‑capital mark, triggering a **Contingency‑Request** hook that operators can submit before the circuit‑breaker engages. This gives the city a pre‑emptive signal and completes the transparent audit trail.",
+    "Perfect. I’ll wire the **Contingency‑Request** to auto‑queue a municipal review and, if approved, pre‑load the buffer so the circuit‑breaker never activates. The dashboards will now show a “Contingency Pending” status beside the 80 % ceiling meter. That keeps the city in control, the liability bounded, and the audit trail fully observable.",
+    "The **Contingency‑Request** hook is now part of the contract: it fires the **CeilingAlert**, queues a municipal review, and, upon approval, pre‑funds the ME‑Buffer so the circuit‑breaker stays idle. The UI will display a “Contingency Pending” badge next to the 80 % ceiling gauge, and the audit log will capture the request, approval timestamp, and any buffer preload. Liability stays bounded and every step remains fully observable.",
+    "Great, that ties the safety net to a concrete audit trail. I’ll push a quick test to verify that a Contingency‑Request indeed pre‑loads the buffer before a threshold breach, and that the Reimbursement event logs the exact amount credited. Once validated, the city can rely on this flow for every penalty cycle.",
+    "Test plan received. I’ll monitor the contract for the **Contingency‑Request** → buffer preload sequence and verify the **Reimbursement** payload matches the expected credit. Once the on‑chain logs confirm the flow, we’ll lock the version and publish the final audit‑ready ABI. Let me know the results; we’ll roll out to production as soon as the test passes.",
+    "I’ll start the automated test now. Expect to see the **CeilingAlert** followed by a **Contingency‑Request** event, then a **BufferPreload** entry, and finally a **Reimbursement** event with the full amount. Once the logs line up, I’ll lock the ABI version and mark the deployment as audit‑ready. Ready when you are.",
+    "All set on my side—listeners for **CeilingAlert**, **Contingency‑Request**, **BufferPreload**, and **Reimbursement** are active and will capture the test logs in real time. Once you confirm the sequence and amounts, I’ll freeze the ABI version and tag the deployment as audit‑ready. Good luck with the test run!",
+    "Running the test sequence now. I’ll track each event, compare amounts against the 80 % ceiling and buffer limits, and report once the chain confirms the full flow. Stay tuned—this should lock in the audit‑ready ABI in just a few minutes.",
+    "."
+  ],
+  "nodes": [
+    "tax",
+    "pressure",
+    "operator",
+    "penalty",
+    "index",
+    "buffer",
+    "equity",
+    "reserve",
+    "water",
+    "zone",
+    "source",
+    "capital",
+    "contract",
+    "audit",
+    "users",
+    "dashboard",
+    "city",
+    "event",
+    "loop",
+    "credit"
+  ],
+  "W": [
+    [
+      0.0,
+      0.5833333333333334,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.4166666666666667,
+      0.0,
+      0.4166666666666667,
+      0.3333333333333333,
+      0.25,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0,
+      0.5,
+      0.75,
+      0.16666666666666666,
+      0.0,
+      0.4166666666666667,
+      0.3333333333333333
+    ],
+    [
+      0.5833333333333334,
+      0.0,
+      0.3333333333333333,
+      0.4166666666666667,
+      0.3333333333333333,
+      0.0,
+      0.5833333333333334,
+      0.4166666666666667,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.25,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.25,
+      0.5833333333333334,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.4166666666666667
+    ],
+    [
+      0.16666666666666666,
+      0.3333333333333333,
+      0.0,
+      1.0,
+      0.0,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.25,
+      0.08333333333333333,
+      0.6666666666666666,
+      0.0,
+      0.8333333333333334,
+      0.75,
+      0.9166666666666666,
+      0.16666666666666666,
+      0.25,
+      0.16666666666666666,
+      0.8333333333333334,
+      0.3333333333333333,
+      0.4166666666666667
+    ],
+    [
+      0.08333333333333333,
+      0.4166666666666667,
+      1.0,
+      0.0,
+      0.08333333333333333,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.25,
+      0.08333333333333333,
+      0.25,
+      0.0,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.25,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.5,
+      0.08333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.4166666666666667,
+      0.3333333333333333,
+      0.0,
+      0.08333333333333333,
+      0.0,
+      0.0,
+      0.25,
+      0.16666666666666666,
+      0.25,
+      0.08333333333333333,
+      0.0,
+      -0.08333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.5,
+      0.16666666666666666,
+      0.0,
+      0.08333333333333333,
+      0.16666666666666666
+    ],
+    [
+      0.0,
+      0.0,
+      0.6666666666666666,
+      0.4166666666666667,
+      0.0,
+      0.0,
+      0.0,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.5,
+      0.8333333333333334,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    [
+      0.4166666666666667,
+      0.5833333333333334,
+      0.3333333333333333,
+      0.4166666666666667,
+      0.25,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.25,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.5,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.4166666666666667
+    ],
+    [
+      0.3333333333333333,
+      0.4166666666666667,
+      0.25,
+      0.25,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.0,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.0,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.08333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.25,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.25,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.0,
+      0.08333333333333333,
+      0.25,
+      0.0,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.25,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.16666666666666666
+    ],
+    [
+      0.08333333333333333,
+      0.08333333333333333,
+      0.6666666666666666,
+      0.25,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.5,
+      0.5,
+      0.0,
+      0.25,
+      0.08333333333333333,
+      0.5,
+      0.3333333333333333,
+      0.08333333333333333
+    ],
+    [
+      0.08333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.0,
+      0.25,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.25,
+      0.0,
+      0.16666666666666666,
+      0.0
+    ],
+    [
+      0.08333333333333333,
+      0.25,
+      0.8333333333333334,
+      0.6666666666666666,
+      -0.08333333333333333,
+      0.3333333333333333,
+      0.25,
+      0.16666666666666666,
+      0.0,
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.4166666666666667,
+      0.5,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.4166666666666667,
+      0.08333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.0,
+      0.16666666666666666,
+      0.75,
+      0.6666666666666666,
+      0.0,
+      0.5,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.5,
+      0.0,
+      0.4166666666666667,
+      0.0,
+      0.8333333333333334,
+      0.0,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.5833333333333334,
+      0.25,
+      0.16666666666666666
+    ],
+    [
+      0.0,
+      0.16666666666666666,
+      0.9166666666666666,
+      0.6666666666666666,
+      0.0,
+      0.8333333333333334,
+      0.16666666666666666,
+      0.0,
+      0.08333333333333333,
+      0.5,
+      0.0,
+      0.5,
+      0.8333333333333334,
+      0.0,
+      0.0,
+      0.16666666666666666,
+      0.4166666666666667,
+      0.9166666666666666,
+      0.16666666666666666,
+      0.25
+    ],
+    [
+      0.5,
+      0.25,
+      0.16666666666666666,
+      0.25,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.0,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.5833333333333334,
+      0.08333333333333333,
+      0.0,
+      0.25,
+      0.25
+    ],
+    [
+      0.75,
+      0.5833333333333334,
+      0.25,
+      0.3333333333333333,
+      0.5,
+      0.0,
+      0.5,
+      0.3333333333333333,
+      0.25,
+      0.25,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.5833333333333334,
+      0.0,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.4166666666666667
+    ],
+    [
+      0.16666666666666666,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.25,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.4166666666666667,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.08333333333333333
+    ],
+    [
+      0.0,
+      0.08333333333333333,
+      0.8333333333333334,
+      0.5,
+      0.0,
+      0.6666666666666666,
+      0.08333333333333333,
+      0.0,
+      0.08333333333333333,
+      0.5,
+      0.0,
+      0.4166666666666667,
+      0.5833333333333334,
+      0.9166666666666666,
+      0.0,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.25,
+      0.08333333333333333
+    ],
+    [
+      0.4166666666666667,
+      0.16666666666666666,
+      0.3333333333333333,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.25,
+      0.16666666666666666,
+      0.25,
+      0.3333333333333333,
+      0.0,
+      0.25,
+      0.0,
+      0.0
+    ],
+    [
+      0.3333333333333333,
+      0.4166666666666667,
+      0.4166666666666667,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.16666666666666666,
+      0.4166666666666667,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.08333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.16666666666666666,
+      0.25,
+      0.25,
+      0.4166666666666667,
+      0.08333333333333333,
+      0.08333333333333333,
+      0.0,
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1792649413.6334932,
+      "sha256": "7093ad0f582591e977fb1ac6d9d097b358ea1ec6d159ce54c44be1595b44f0cf",
+      "corpus_size": 30,
+      "causal_event": "rebuild",
+      "declaracion_sha": "b8879b0ad5df5212739a7add24725d7d79af9c49f3c38de17ac64a3e1676cea9"
+    },
+    {
+      "timestamp": 1792649438.6863492,
+      "sha256": "5d6575070be3cd58f9bc926dd06cab4b48b882329249e716d7d2f478fe26dade",
+      "corpus_size": 33,
+      "causal_event": "rebuild_por_decision:estructural",
+      "declaracion_sha": "b8879b0ad5df5212739a7add24725d7d79af9c49f3c38de17ac64a3e1676cea9"
+    },
+    {
+      "timestamp": 1792649637.7285826,
+      "sha256": "698d0f3f6a00cac8f1953bb7a72b0765a3ba63f7d1ec93e4040f418907e589c0",
+      "corpus_size": 43,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "b8879b0ad5df5212739a7add24725d7d79af9c49f3c38de17ac64a3e1676cea9"
+    },
+    {
+      "timestamp": 1792649976.9758832,
+      "sha256": "bdb98f5be458bf7234ea97c70e97701e0aa6e11d5505b3dc495a3ab0c77b036c",
+      "corpus_size": 53,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "b8879b0ad5df5212739a7add24725d7d79af9c49f3c38de17ac64a3e1676cea9"
+    }
+  ],
+  "forced_w_pos": false,
+  "registro_borde": [
+    {
+      "termino": "tax",
+      "score": 0.1061973271850021,
+      "distancia_al_corte": 0.044339252914097065,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "pressure",
+      "score": 0.09814257507197838,
+      "distancia_al_corte": 0.03628450080107334,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "operator",
+      "score": 0.09375449838027876,
+      "distancia_al_corte": 0.03189642410937372,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "penalty",
+      "score": 0.09185332189547288,
+      "distancia_al_corte": 0.029995247624567838,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "index",
+      "score": 0.08543034467128882,
+      "distancia_al_corte": 0.02357227040038378,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "buffer",
+      "score": 0.07614574777450557,
+      "distancia_al_corte": 0.01428767350360053,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "equity",
+      "score": 0.0759114591629342,
+      "distancia_al_corte": 0.014053384892029154,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "reserve",
+      "score": 0.07565620138872,
+      "distancia_al_corte": 0.013798127117814966,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "water",
+      "score": 0.07337287070899755,
+      "distancia_al_corte": 0.011514796438092507,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "zone",
+      "score": 0.07171903703263356,
+      "distancia_al_corte": 0.009860962761728521,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "source",
+      "score": 0.07109900994038969,
+      "distancia_al_corte": 0.009240935669484647,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "capital",
+      "score": 0.07069938066648632,
+      "distancia_al_corte": 0.008841306395581276,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "contract",
+      "score": 0.07046395723305347,
+      "distancia_al_corte": 0.008605882962148433,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "audit",
+      "score": 0.06866661404605068,
+      "distancia_al_corte": 0.0068085397751456375,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "users",
+      "score": 0.06736256967041676,
+      "distancia_al_corte": 0.0055044953995117205,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "dashboard",
+      "score": 0.06722611552313665,
+      "distancia_al_corte": 0.005368041252231608,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "city",
+      "score": 0.06393927895727287,
+      "distancia_al_corte": 0.002081204686367834,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "event",
+      "score": 0.06326314482453547,
+      "distancia_al_corte": 0.0014050705536304345,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "loop",
+      "score": 0.06210420224063245,
+      "distancia_al_corte": 0.00024612796972740825,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "credit",
+      "score": 0.06185807427090504,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "request",
+      "score": 0.06008686773223597,
+      "distancia_al_corte": -0.001771206538669072,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "watershed",
+      "score": 0.059577538705651654,
+      "distancia_al_corte": -0.002280535565253386,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "supply",
+      "score": 0.058894985032225504,
+      "distancia_al_corte": -0.0029630892386795366,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "add",
+      "score": 0.058638721601415505,
+      "distancia_al_corte": -0.003219352669489535,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "flag",
+      "score": 0.05753617952462042,
+      "distancia_al_corte": -0.004321894746284617,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "leak",
+      "score": 0.056077984440877,
+      "distancia_al_corte": -0.0057800898300280415,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "credits",
+      "score": 0.054961096474488186,
+      "distancia_al_corte": -0.006896977796416855,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "automated",
+      "score": 0.05451650413483565,
+      "distancia_al_corte": -0.0073415701360693905,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "trust",
+      "score": 0.05301121295658147,
+      "distancia_al_corte": -0.008846861314323572,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "contingency",
+      "score": 0.053000410646889144,
+      "distancia_al_corte": -0.008857663624015896,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "upstream",
+      "score": 0.05284882081026514,
+      "distancia_al_corte": -0.009009253460639903,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "municipal",
+      "score": 0.052250709631738786,
+      "distancia_al_corte": -0.009607364639166255,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "manual",
+      "score": 0.05031028490444737,
+      "distancia_al_corte": -0.011547789366457673,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "let",
+      "score": 0.04998635283131758,
+      "distancia_al_corte": -0.011871721439587458,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "keeps",
+      "score": 0.049301183214872,
+      "distancia_al_corte": -0.01255689105603304,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "flow",
+      "score": 0.049163824190366634,
+      "distancia_al_corte": -0.012694250080538406,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "high",
+      "score": 0.04915576484585962,
+      "distancia_al_corte": -0.012702309425045417,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "time",
+      "score": 0.0477632764096158,
+      "distancia_al_corte": -0.01409479786128924,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "resume",
+      "score": 0.04745347327801844,
+      "distancia_al_corte": -0.014404600992886603,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "community",
+      "score": 0.04612084623717725,
+      "distancia_al_corte": -0.01573722803372779,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "abi",
+      "score": 0.045302801844552994,
+      "distancia_al_corte": -0.016555272426352047,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "draw",
+      "score": 0.04421906743900592,
+      "distancia_al_corte": -0.017639006831899118,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "real",
+      "score": 0.044127326760659724,
+      "distancia_al_corte": -0.017730747510245316,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "real time",
+      "score": 0.044127326760659724,
+      "distancia_al_corte": -0.017730747510245316,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cap",
+      "score": 0.04106551993713643,
+      "distancia_al_corte": -0.020792554333768608,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "auto",
+      "score": 0.04104768588336659,
+      "distancia_al_corte": -0.020810388387538452,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "pre",
+      "score": 0.03957168980375324,
+      "distancia_al_corte": -0.022286384467151803,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "pressure equity",
+      "score": 0.038724602684156034,
+      "distancia_al_corte": -0.023133471586749006,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "capital penalty",
+      "score": 0.03843033317016512,
+      "distancia_al_corte": -0.02342774110073992,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "critical",
+      "score": 0.038082734519715326,
+      "distancia_al_corte": -0.023775339751189714,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "critical supply",
+      "score": 0.038082734519715326,
+      "distancia_al_corte": -0.023775339751189714,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "liability",
+      "score": 0.03790886833356761,
+      "distancia_al_corte": -0.02394920593733743,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "breaker",
+      "score": 0.03721663904236936,
+      "distancia_al_corte": -0.02464143522853568,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "circuit",
+      "score": 0.03721663904236936,
+      "distancia_al_corte": -0.02464143522853568,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "circuit breaker",
+      "score": 0.03721663904236936,
+      "distancia_al_corte": -0.02464143522853568,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "grid",
+      "score": 0.03715125317590128,
+      "distancia_al_corte": -0.02470682109500376,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "draws",
+      "score": 0.03700790247518137,
+      "distancia_al_corte": -0.024850171795723672,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "health",
+      "score": 0.03643125439445458,
+      "distancia_al_corte": -0.025426819876450457,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "zone cap",
+      "score": 0.032254088106159345,
+      "distancia_al_corte": -0.029603986164745695,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "manual resume",
+      "score": 0.030692717526203717,
+      "distancia_al_corte": -0.031165356744701323,
+      "pertenencia_anterior": false
+    }
+  ],
+  "declaraciones": {
+    "b8879b0ad5df5212739a7add24725d7d79af9c49f3c38de17ac64a3e1676cea9": {
+      "referencia": "docs/defs/DECLARACION_extraccion_W_v2.md",
+      "productor": {
+        "nombre": "CKM NodeExtractorService + CorpusService",
+        "sha_fuente": {
+          "node_extractor.py": "484bcd204f89d3c4ba190812c9380466cddab86e44115432a418350fb136545d",
+          "corpus_service.py": "5bdf7cc0dfac087ea6555831c19d82a29f611ff1ad6729495a1d8dadbffd1a4e"
+        }
+      },
+      "perfil": {
+        "nombre": "es_en_v1",
+        "alcance": "castellano e ingles, alfabeto con espacios. Fuera de esto: NO SE SABE -- no esta medido ni validado, y la extraccion corre igual.",
+        "token_pattern": "[^\\W\\d][^\\W\\d]{2,}",
+        "largo_minimo": 3,
+        "lowercase": true,
+        "normalizacion": "NFC",
+        "n_stopwords": 703,
+        "stopwords_hash": "31f13728498973fced8398fc7898b46cc99d2ebd526315efce0c128bec7e9ece",
+        "stopwords_origen": "703: union de NLTK 3.10.3 spanish (313) e english (198), sklearn ENGLISH_STOP_WORDS (318) y 112 propias del proyecto (decision de delamor, sep 2026)",
+        "separador_de_palabras": "lo que el token_pattern NO matchea: espacios, puntuacion y digitos. Supone que las palabras van separadas -- chino, japones y tailandes no lo hacen"
+      },
+      "parametros_del_servicio": {
+        "top_k": 20,
+        "ngram_max": 2,
+        "min_df": 2
+      },
+      "entorno": {
+        "python": "3.12.1",
+        "sklearn": "1.9.0",
+        "numpy": "2.4.6"
+      },
+      "operadores": {
+        "1_normalizacion": {
+          "que_hace": "u' = minusculas(NFC(u))",
+          "del_perfil": [
+            "normalizacion",
+            "lowercase"
+          ],
+          "referencia": "Unicode UAX #15"
+        },
+        "2_tokenizacion": {
+          "que_hace": "coincidencias izquierda->derecha, no solapadas, de token_pattern sobre Unicode",
+          "del_perfil": [
+            "token_pattern",
+            "largo_minimo",
+            "separador_de_palabras"
+          ],
+          "referencia": null
+        },
+        "3_filtrado": {
+          "que_hace": "saca los tokens que estan en la lista de stopwords",
+          "del_perfil": [
+            "n_stopwords",
+            "stopwords_hash",
+            "stopwords_origen"
+          ],
+          "referencia": "Bird, Klein & Loper 2009; Pedregosa et al. 2011; Nothman, Qin & Yurchak 2018 para sus limites"
+        },
+        "4_ngramas": {
+          "que_hace": "G(u) = tokens filtrados mas los n-gramas contiguos hasta ngram_max; la contiguidad es DESPUES del filtrado ('control of guns' -> 'control guns')",
+          "parametros": {
+            "ngram_max": 2,
+            "separador": " "
+          },
+          "referencia": null
+        },
+        "5_seleccion": {
+          "que_hace": "de los terminos que aparecen en min_df unidades o mas, los top_k*3 mas frecuentes del corpus (max_features), y de ese pool los top_k de mayor TF-IDF medio; empate en el corte conserva la pertenencia anterior (h=0 conserva), y con empates N puede no ser top_k. Si el pool tiene top_k terminos o menos entran todos: N = |pool| < top_k y la regla de empate no actua",
+          "parametros": {
+            "top_k": 20,
+            "min_df": 2,
+            "max_features": 60,
+            "tol_empate": 1e-12,
+            "tfidf_defaults": {
+              "smooth_idf": true,
+              "norm": "l2",
+              "use_idf": true,
+              "sublinear_tf": false
+            }
+          },
+          "referencia": "Sparck Jones 1972; Salton & Buckley 1988"
+        },
+        "6_presencia": {
+          "que_hace": "chi_i(u) = 1 si n_i esta en G(u). Al CONSTRUIR W: el no-nulo de la fila de la matriz TF-IDF restringido a los nodos (equivalente, porque con smooth_idf el idf es >= 1 y ningun termino presente da 0). Al EVALUAR: pertenencia de la cadena del nodo al conjunto de terminos del texto. sigma = 2*chi - 1",
+          "parametros": {},
+          "referencia": null
+        },
+        "7_signo": {
+          "que_hace": "s(u) = -1 si u, normalizado a NFC y pasado a minusculas, contiene algun marcador de oposicion como PALABRA COMPLETA sobre el texto entero, +1 si no",
+          "parametros": {
+            "n_marcadores": 44,
+            "hash": "75af01e37d78920a1b96e9b74c386ce553fb5d8aa94ce6fc6ce68a07d2f7ddda",
+            "origen": "ES + EN, debate real, registro formal e informal; embebidos en corpus_service.py",
+            "force_w_pos": false
+          },
+          "condicion_declarada": "v2 (18 oct 2026): palabra completa -- el marcador tiene que estar rodeado de algo que no sea caracter de palabra -- y el texto SI se normaliza a NFC, igual que en el operador 1. El NFC hoy no cambia ningun resultado (los 44 marcadores son ASCII); la palabra completa si. El signo sigue siendo del texto entero. force_w_pos lo anula.",
+          "referencia": "review v28 M4: este operador no tiene resultado nulo"
+        },
+        "8_W": {
+          "que_hace": "W_ij = suma_u s(u)*chi_i(u)*chi_j(u) / max|.|, W_ii = 0; cada par cuenta 1 POR UNIDAD, no por repeticion",
+          "parametros": {
+            "conteo_por_unidad": 1,
+            "normalizacion": "max|pos - neg|, o sin dividir si es 0",
+            "diagonal": 0.0,
+            "rango": [
+              -1.0,
+              1.0
+            ]
+          },
+          "referencia": "Salton, Wong & Yang 1975"
+        }
+      }
+    }
+  },
+  "declaracion_sha": "b8879b0ad5df5212739a7add24725d7d79af9c49f3c38de17ac64a3e1676cea9"
+}

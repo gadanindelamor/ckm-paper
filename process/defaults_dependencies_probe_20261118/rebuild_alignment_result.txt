@@ -1,0 +1,44 @@
+
+=== serie2_caso0_20261116T034400Z
+  evaluaciones: 42
+  rebuilds con ocurrio=true: 5  (t: [24, 25, 26, 27, 28])
+  cambios de w_sha en la traza: 4  |  renacimientos de COCO: 5
+  ciclos con los dos baselines: 5  iguales: 2  distintos: 3
+  gen |   t | w_sha    | Monitor N_eff0 | COCO N_eff0 | dif | dif %
+     1 |   0 | 683e1fcc |        10.4603 |     10.4603 | +0.0000 | +0.00%
+     2 |  11 | f150dfa8 |         6.7705 |      5.8685 | +0.9020 | +15.37%
+     3 |  15 | 6c1e2fe9 |         3.4572 |      4.1263 | -0.6691 | -16.22%
+     4 |  25 | bf172426 |         6.1786 |      5.1033 | +1.0753 | +21.07%
+     5 |  35 | 43cbe447 |         8.5251 |      8.5251 | +0.0000 | +0.00%
+
+=== serie2_caso0_20261117T230350Z
+  evaluaciones: 106
+  rebuilds con ocurrio=true: 12  (t: [24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35])
+  cambios de w_sha en la traza: 10  |  renacimientos de COCO: 11
+  ciclos con los dos baselines: 11  iguales: 2  distintos: 9
+  gen |   t | w_sha    | Monitor N_eff0 | COCO N_eff0 | dif | dif %
+     1 |   0 | 9e2abebf |         2.2087 |      1.9992 | +0.2095 | +10.48%
+     2 |  11 | ab13bb97 |         2.0371 |      2.0371 | +0.0000 | +0.00%
+     3 |  21 | 41b481e9 |         2.1019 |      2.0606 | +0.0413 | +2.00%
+     4 |  31 | e1148626 |         2.0371 |      2.0329 | +0.0042 | +0.21%
+     5 |  41 | 46d3f493 |         2.0196 |      2.0196 | +0.0000 | +0.00%
+     6 |  51 | 930e06ef |         1.9968 |      2.0176 | -0.0208 | -1.03%
+     7 |  61 | 1b603d10 |         2.0967 |      2.0404 | +0.0563 | +2.76%
+     8 |  71 | 36809f8a |         1.9968 |      2.0196 | -0.0228 | -1.13%
+     9 |  81 | 5e2b57b7 |         2.0371 |      2.0402 | -0.0031 | -0.15%
+    10 |  91 | df53f900 |         2.0385 |      2.0188 | +0.0197 | +0.98%
+    11 |  96 | 50967a55 |         1.9992 |      1.9982 | +0.0010 | +0.05%
+
+=== serie2_caso0_20261118T061730Z
+  evaluaciones: 61
+  rebuilds con ocurrio=true: 7  (t: [24, 25, 26, 27, 28, 29, 30])
+  cambios de w_sha en la traza: 6  |  renacimientos de COCO: 7
+  ciclos con los dos baselines: 7  iguales: 1  distintos: 6
+  gen |   t | w_sha    | Monitor N_eff0 | COCO N_eff0 | dif | dif %
+     1 |   0 | d98ee99e |         2.1245 |      2.0779 | +0.0466 | +2.24%
+     2 |   8 | 10234c5c |         2.0521 |      2.0547 | -0.0026 | -0.13%
+     3 |  18 | 4db41f67 |         2.0836 |      2.0115 | +0.0721 | +3.58%
+     4 |  28 | 7da26105 |         2.2356 |      2.0176 | +0.2180 | +10.80%
+     5 |  38 | a643de49 |         1.9873 |      2.0115 | -0.0242 | -1.20%
+     6 |  48 | 220425b5 |         2.0936 |      2.0159 | +0.0777 | +3.85%
+     7 |  58 | 942bc945 |         2.0176 |      2.0176 | +0.0000 | +0.00%

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "categorias",
+    "desde": "2026-10-03T02:01",
+    "hasta": "2026-10-03T02:20",
+    "incluye": "turnos humanos desde 'me sabe con gusto a algo familiar' hasta 'ni requiere ceremonial no?', mas la respuesta de Claude al ultimo",
+    "condicion": "esfuerzo ALTO en la sesion original (subido 01:56, bajado 02:24). El replay registra el esfuerzo con que corre; si la API no lo expone, la comparacion de esfuerzo queda como no verificable."
+  }
+]

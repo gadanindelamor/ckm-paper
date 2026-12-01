@@ -1,0 +1,32 @@
+--- definiciones en el camino vivo (services/, iap_chatroom/) ---
+  relax_orbit        definiciones: 1   services/landscape_engine.py:125:def relax_orbit(sigma: np.ndarray, W: np.ndarray, max_iter: int = 200) -> tuple:
+  relax              definiciones: 1   services/landscape_engine.py:244:def relax(sigma: np.ndarray, W: np.ndarray, max_iter: int = 200) -> np.ndarray:
+  basin_masses       definiciones: 1   services/landscape_engine.py:562:def basin_masses(
+  basin_counts       definiciones: 1   services/landscape_engine.py:485:def basin_counts(
+  count_attractors   definiciones: 1   services/landscape_engine.py:391:def count_attractors(
+  n_eff              definiciones: 1   services/landscape_engine.py:611:def n_eff(masas: np.ndarray) -> float:
+  sample_s0          definiciones: 1   services/landscape_engine.py:330:def sample_s0(rng: np.random.Generator, N: int, probs: Optional[np.ndarray]) -> np.ndarray:
+  fases_de_orbita    definiciones: 1   services/landscape_engine.py:176:def fases_de_orbita(orbita: frozenset, N: int) -> list:
+  pares_por_orbita   definiciones: 1   services/landscape_engine.py:189:def pares_por_orbita(sigma_prompt: np.ndarray, fases: list) -> tuple:
+
+--- las dos puertas, mismo W / n_runs / seed ---
+  N=12  n_runs=50   seed=0  Monitor=4.7348484848  COCO=4.7348484848  iguales
+  N=12  n_runs=50   seed=1  Monitor=6.2814070352  COCO=6.2814070352  iguales
+  N=12  n_runs=50   seed=7  Monitor=4.0453074434  COCO=4.0453074434  iguales
+  N=12  n_runs=200  seed=0  Monitor=5.3120849934  COCO=5.3120849934  iguales
+  N=12  n_runs=200  seed=1  Monitor=6.2092517852  COCO=6.2092517852  iguales
+  N=12  n_runs=200  seed=7  Monitor=4.6641791045  COCO=4.6641791045  iguales
+  N=20  n_runs=50   seed=0  Monitor=2.2644927536  COCO=2.2644927536  iguales
+  N=20  n_runs=50   seed=1  Monitor=2.9342723005  COCO=2.9342723005  iguales
+  N=20  n_runs=50   seed=7  Monitor=2.1079258010  COCO=2.1079258010  iguales
+  N=20  n_runs=200  seed=0  Monitor=2.2833656810  COCO=2.2833656810  iguales
+  N=20  n_runs=200  seed=1  Monitor=2.5169896803  COCO=2.5169896803  iguales
+  N=20  n_runs=200  seed=7  Monitor=2.3493480559  COCO=2.3493480559  iguales
+  N=32  n_runs=50   seed=0  Monitor=2.0798668885  COCO=2.0798668885  iguales
+  N=32  n_runs=50   seed=1  Monitor=2.0973154362  COCO=2.0973154362  iguales
+  N=32  n_runs=50   seed=7  Monitor=2.1514629948  COCO=2.1514629948  iguales
+  N=32  n_runs=200  seed=0  Monitor=2.1028283041  COCO=2.1028283041  iguales
+  N=32  n_runs=200  seed=1  Monitor=2.1301523059  COCO=2.1301523059  iguales
+  N=32  n_runs=200  seed=7  Monitor=2.2055580062  COCO=2.2055580062  iguales
+
+iguales exactos: 18/18

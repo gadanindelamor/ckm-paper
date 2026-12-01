@@ -1,0 +1,348 @@
+# fuente/afirmaciones.toml — el mapa afirmación → comando (MECANISMO_texto34.md §4 y §8; TASK_mecanismo_v1, paso 7)
+#
+# Lo escribe Opus (14 nov 2026, 20:0x UTC / 17:0x GMT−3). Code lo lee y lo corre; una fila nueva o
+# cambiada la propone Code en la BANDEJA y la escribe Opus.
+#
+# Paper: el de número más alto en docs/opus/ (hoy v41.7). `donde` cita la sección y, con fecha, la
+# línea del _print_ de ese día; la línea caduca, la sección no.
+#
+# Cómo se lee cada fila:
+# - `comando` corre desde la raíz del repo y escribe UNA línea en stdout.
+# - `esperado` es lo que el paper afirma, copiado del paper (con "-" ASCII en lugar de "−").
+# - La comparación es: stdout sin espacios a los costados == esperado (igualdad; verificar_afirmaciones.py la
+#   aplica así desde 3b52e4b). Dos comandos imprimen una etiqueta con el número ("separan=0", "coinciden=14")
+#   para que la salida diga qué cuenta. (14 nov, 20:08 UTC.)
+#   Si difiere, es un hallazgo: el paper dice una cosa y el repo registra otra. El mecanismo no decide cuál tiene razón (M.M.).
+# - Los comandos de esta versión LEEN EL RESULTADO REGISTRADO (el *_resultado.json de cada driver),
+#   no vuelven a correr el driver. Verifican que el paper cite lo registrado. Volver a correr el
+#   driver es la prueba en frío (paso 10), otra clase, y es cara (la 16W enumera 2^20 estados por W).
+# - `comando = "sin_comando"` cuando la afirmación no tiene hoy un comando que la reproduzca desde
+#   el repo. El conteo de sin_comando es el dato (TASK, paso 7). `por_que` dice por qué.
+#
+# Lo que este archivo no cubre (la grieta de §7, escrita): una afirmación del paper que no está acá
+# no se verifica, y el reporte no puede saber que falta. Esta primera versión empieza por §6.9 y por
+# los [Source]/[Verified] del cuerpo; no recorre el paper entero.
+#
+# Escrito sin correr los comandos en la PC (el código corre en el Codespace). Los valores de
+# `esperado` se copiaron del paper; los JSON se LEYERON en la PC para elegir las claves.
+
+paper = "docs/opus/PAPER_Landscape_Driven_Device_v41.7_print_opus.md"
+
+[[afirmacion]]
+id = "F20"
+afirmacion = "el extremo colapsado da F(20) = 2.612244 bajo la medida de referencia"
+donde = "§4.3.2 (\"The collapsed end is not the floor\"), l. 424 del print v41.7, 14 nov"
+comando = "python -c \"import json;d=json.load(open('experiments/margen_exacto_14W_resultado.json'));print(f\\\"{d['piso_F_por_N']['20']['F_por_enumeracion']:.6f}\\\")\""
+esperado = "2.612244"
+
+[[afirmacion]]
+id = "margen_rango_14W"
+afirmacion = "el margen exacto es negativo en las 14 W, de −0.361 a −0.065, con el paso de relajación del código"
+donde = "§7.4 (\"Exact margins\"), l. 622 del print v41.7, 14 nov; [Source: experiments/margen_exacto_14W.py]"
+comando = "python -c \"import json;m=json.load(open('experiments/margen_exacto_14W_resultado.json'))['W'];v=[w['m_exacto_paso_del_codigo'] for w in m];print(f'{min(v):.3f} {max(v):.3f}')\""
+esperado = "-0.361 -0.065"
+nota = "Opus, 14 nov, al escribir la fila: el JSON registrado (a7bec84, 6 nov) da -0.373; -0.361 es el del paso anterior a ε (489b85c, 29 oct; copia en process/paso_de_float64_hasta_05nov2026/). Se deja el esperado del paper para que la comparación 7 lo encuentre."
+
+[[afirmacion]]
+id = "margen_bdb98f5b"
+afirmacion = "para bdb98f5b el margen exacto es −0.064897, contra +0.011418 registrado por muestreo"
+donde = "§7.4 (\"Exact margins\"), l. 622 del print v41.7, 14 nov"
+comando = "python -c \"import json;m=json.load(open('experiments/margen_exacto_14W_resultado.json'))['W'];w=[x for x in m if x['w_sha'].startswith('bdb98f5b')][0];print(f\\\"{w['m_exacto_paso_del_codigo']:.6f} {w['margen_registrado']:+.6f}\\\")\""
+esperado = "-0.064897 +0.011418"
+nota = "Opus, 14 nov: el JSON registrado da -0.065339 para el exacto. Misma causa que margen_rango_14W."
+
+[[afirmacion]]
+id = "margen_ninguna_separa"
+afirmacion = "con el margen exacto, ninguna de las 14 W separa"
+donde = "§7.4 (\"Exact margins\"), l. 622 del print v41.7, 14 nov"
+comando = "python -c \"import json;m=json.load(open('experiments/margen_exacto_14W_resultado.json'))['W'];print('separan=%d' % sum(1 for w in m if w['separa_paso_del_codigo']))\""
+esperado = "separan=0"
+
+[[afirmacion]]
+id = "relax_orbit_500"
+afirmacion = "la enumeración se verificó contra relax_orbit, 500 de 500 estados por W"
+donde = "§6.9, tabla, fila margen_exacto_14W.py"
+comando = "python -c \"import json;m=json.load(open('experiments/margen_exacto_14W_resultado.json'))['W'];v=[w['verificacion_contra_relax_orbit'] for w in m];print('coinciden=%d' % sum(1 for x in v if x['revisados']==500 and x['coincide']))\""
+esperado = "coinciden=14"
+
+[[afirmacion]]
+id = "epsilon_hueco_16W"
+afirmacion = "ε de la regla de empate cae entre el error de redondeo y el campo exacto no nulo más chico, en las 16 W, y el paso con ε coincide con el exacto"
+donde = "§6.9, tabla, fila epsilon_del_empate_16W.py; §4.1.2"
+comando = "python -c \"import json;r=json.load(open('experiments/epsilon_del_empate_16W_resultado.json'))['resumen'];print(r['W_medidas'],r['epsilon_cabe_en_todas'],r['el_paso_con_epsilon_coincide_en_todas'])\""
+esperado = "16 True True"
+
+[[afirmacion]]
+id = "cpe_0e042ac"
+afirmacion = "en 0e042ac el driver de estabilidad reproduce 15.519 ± 0.323 (A24), 5.271 ± 0.159 (D12), 10.101 ± 0.200 (E7)"
+donde = "§4.3.2 (\"Reproduction, and the current extraction\"), l. 341 del print v41.7, 14 nov"
+comando = "python -c \"import json;p=json.load(open('experiments/cpe_0e042ac_vs_head_resultado.json'))['los_numeros_del_paper'];print(' '.join(f\\\"{p[k]['0e042ac']['n_eff']:.3f}+-{p[k]['0e042ac']['sd']:.3f}\\\" for k in ['A24_base_15.52','D12_base_5.27','E7_base_10.10']))\""
+esperado = "15.519+-0.323 5.271+-0.159 10.101+-0.200"
+
+[[afirmacion]]
+id = "cpe_A24_mas_texto"
+afirmacion = "en A24 el texto agregado baja N_eff a 5.269 ± 0.145"
+donde = "§4.3.2 (\"Reproduction, and the current extraction\"), l. 341 del print v41.7, 14 nov"
+comando = "python -c \"import json;p=json.load(open('experiments/cpe_0e042ac_vs_head_resultado.json'))['los_numeros_del_paper']['A24_mas_un_texto_5.27']['0e042ac'];print(f\\\"{p['n_eff']:.3f}+-{p['sd']:.3f}\\\")\""
+esperado = "5.269+-0.145"
+
+# ---- sin_comando: el dato es cuántas son ----
+
+[[afirmacion]]
+id = "enumeracion_exacta_3_corpus"
+afirmacion = "N_eff contra los volúmenes exactos de cuenca de los 2^20 estados, tres corpus N = 20"
+donde = "§6.9, tabla, primera fila; §4.3.1; [Verified: REG_orbitas_conjuntos_invariantes_v1 §10; CRITERIOS_diversidad_formulacion_v1 §C.2]"
+comando = "sin_comando"
+por_que = "validación del 8 sep, extracción v1, sobre W no congeladas que hoy no se reconstruyen (el propio paper lo fecha, l. 323)"
+
+[[afirmacion]]
+id = "periodo2_141_136"
+afirmacion = "141/200 y 136/200 trayectorias terminan en órbitas en los dos corpus IAP N = 20"
+donde = "§4.1.2, l. 201 del print v41.7, 14 nov"
+comando = "sin_comando"
+por_que = "medido el 8 sep con el paso anterior a ε; el paper declara que no se volvió a medir"
+
+[[afirmacion]]
+id = "enumeracion_16W_80"
+afirmacion = "el camino de calibración de las 16 W se enumeró exacto, 5 valores de λ cada una, 80 enumeraciones"
+donde = "§4.3.2 (\"The collapsed end is not the floor\"), l. 424 del print v41.7, 14 nov"
+comando = "sin_comando"
+por_que = "falta fijar qué clave de experiments/curva_exacta_calibrate_16W_resultado.json la sostiene; propuesta de Code bienvenida"
+
+[[afirmacion]]
+id = "simpson_curvas"
+afirmacion = "el sesgo plug-in de N_eff y el intervalo del margen, contra Simpson y el método delta"
+donde = "§6.9, tabla, fila simpson_en_las_curvas.py"
+comando = "sin_comando"
+por_que = "la fila del paper no da un número; falta decidir qué número del cuerpo sale de este JSON"
+
+[[afirmacion]]
+id = "cota_simetria"
+afirmacion = "la cota N_eff ≥ 1/(κ² + (1 − κ)²/2) y la paridad de n_runs"
+donde = "§6.9, tabla, fila simetria_neff_dos.py; §4.3.1, l. 309 del print v41.7, 14 nov"
+comando = "sin_comando"
+por_que = "la cota es un teorema (se demuestra, no se corre); lo verificable es la búsqueda de contraejemplos, y falta fijar su clave"
+
+[[afirmacion]]
+id = "torsion_pares"
+afirmacion = "qué pares entran a Δ_r_pares sobre una órbita"
+donde = "§6.9, tabla, fila torsion_lo_que_queda_afuera.py; §4.2, l. 274 del print v41.7, 14 nov"
+comando = "sin_comando"
+por_que = "la fila del paper no da un número; falta decidir cuál"
+
+[[afirmacion]]
+id = "verified_REG_seleccion_nodos"
+afirmacion = "lo que §5 apoya en REG_seleccion_nodos_desempate_v1 §8"
+donde = "l. 725 del print v41.7, 14 nov"
+comando = "sin_comando"
+por_que = "un [Verified] que cita un REG es una cita a texto, no a un resultado que se pueda correr"
+
+[[afirmacion]]
+id = "auto8_auto9_intento3"
+afirmacion = "la separación del intento 3 (bdb98f5b, n_runs = 200) cae dentro del ruido"
+donde = "§7.4, l. 620 del print v41.7, 14 nov; [AUTO-8, AUTO-9]"
+comando = "sin_comando"
+por_que = "se apoya en el intervalo de Simpson y en el margen exacto; falta fijar qué clave lo sostiene en una línea"
+
+# ---- capa 1: cada fuente que el paper cita está en el repo ----
+# Propuesta de Code (docs/tasks/PROPUESTA_afirmaciones_capa1_14nov2026.toml, d11c6e4), escrita acá por Opus
+# el 14 nov sin cambios. Code la corrió: 22 VERIFICADAS. Es la capa que la Fase D necesita (un clon limpio).
+[[afirmacion]]
+id = "fuente_experiments_cpe_0e042ac_vs_head_py"
+afirmacion = "el paper cita experiments/cpe_0e042ac_vs_head.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/cpe_0e042ac_vs_head.py"
+esperado = "experiments/cpe_0e042ac_vs_head.py"
+
+[[afirmacion]]
+id = "fuente_experiments_curva_exacta_calibrate_16W_py"
+afirmacion = "el paper cita experiments/curva_exacta_calibrate_16W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/curva_exacta_calibrate_16W.py"
+esperado = "experiments/curva_exacta_calibrate_16W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_driver_cpe_rango_neff_py"
+afirmacion = "el paper cita experiments/driver_cpe_rango_neff.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/driver_cpe_rango_neff.py"
+esperado = "experiments/driver_cpe_rango_neff.py"
+
+[[afirmacion]]
+id = "fuente_experiments_driver_cpe_rango_neff_salida_0e042ac_txt"
+afirmacion = "el paper cita experiments/driver_cpe_rango_neff_salida_0e042ac.txt como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/driver_cpe_rango_neff_salida_0e042ac.txt"
+esperado = "experiments/driver_cpe_rango_neff_salida_0e042ac.txt"
+
+[[afirmacion]]
+id = "fuente_experiments_driver_cpe_rango_neff_salida_HEAD_txt"
+afirmacion = "el paper cita experiments/driver_cpe_rango_neff_salida_HEAD.txt como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/driver_cpe_rango_neff_salida_HEAD.txt"
+esperado = "experiments/driver_cpe_rango_neff_salida_HEAD.txt"
+
+[[afirmacion]]
+id = "fuente_experiments_epsilon_del_empate_16W_py"
+afirmacion = "el paper cita experiments/epsilon_del_empate_16W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/epsilon_del_empate_16W.py"
+esperado = "experiments/epsilon_del_empate_16W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_espacio_hasta_el_piso_16W_py"
+afirmacion = "el paper cita experiments/espacio_hasta_el_piso_16W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/espacio_hasta_el_piso_16W.py"
+esperado = "experiments/espacio_hasta_el_piso_16W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_margen_exacto_14W_py"
+afirmacion = "el paper cita experiments/margen_exacto_14W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/margen_exacto_14W.py"
+esperado = "experiments/margen_exacto_14W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_piso_del_colapso_py"
+afirmacion = "el paper cita experiments/piso_del_colapso.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/piso_del_colapso.py"
+esperado = "experiments/piso_del_colapso.py"
+
+[[afirmacion]]
+id = "fuente_experiments_registro_intento5_py"
+afirmacion = "el paper cita experiments/registro_intento5.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/registro_intento5.py"
+esperado = "experiments/registro_intento5.py"
+
+[[afirmacion]]
+id = "fuente_experiments_registro_intento6_py"
+afirmacion = "el paper cita experiments/registro_intento6.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/registro_intento6.py"
+esperado = "experiments/registro_intento6.py"
+
+[[afirmacion]]
+id = "fuente_experiments_serie2_caso0_intento5_log_json"
+afirmacion = "el paper cita experiments/serie2_caso0_intento5_log.json como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/serie2_caso0_intento5_log.json"
+esperado = "experiments/serie2_caso0_intento5_log.json"
+
+[[afirmacion]]
+id = "fuente_experiments_serie2_caso0_intento6_log_json"
+afirmacion = "el paper cita experiments/serie2_caso0_intento6_log.json como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/serie2_caso0_intento6_log.json"
+esperado = "experiments/serie2_caso0_intento6_log.json"
+
+[[afirmacion]]
+id = "fuente_experiments_simetria_neff_dos_py"
+afirmacion = "el paper cita experiments/simetria_neff_dos.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/simetria_neff_dos.py"
+esperado = "experiments/simetria_neff_dos.py"
+
+[[afirmacion]]
+id = "fuente_experiments_simpson_en_las_curvas_py"
+afirmacion = "el paper cita experiments/simpson_en_las_curvas.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/simpson_en_las_curvas.py"
+esperado = "experiments/simpson_en_las_curvas.py"
+
+[[afirmacion]]
+id = "fuente_experiments_torsion_lo_que_queda_afuera_py"
+afirmacion = "el paper cita experiments/torsion_lo_que_queda_afuera.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/torsion_lo_que_queda_afuera.py"
+esperado = "experiments/torsion_lo_que_queda_afuera.py"
+
+[[afirmacion]]
+id = "fuente_experiments_validacion_bajo_la_medida_de_referencia_py"
+afirmacion = "el paper cita experiments/validacion_bajo_la_medida_de_referencia.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/validacion_bajo_la_medida_de_referencia.py"
+esperado = "experiments/validacion_bajo_la_medida_de_referencia.py"
+
+[[afirmacion]]
+id = "fuente_registers_REG_calibrate_no_corre_en_el_build_v1_md"
+afirmacion = "el paper cita registers/REG_calibrate_no_corre_en_el_build_v1.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_calibrate_no_corre_en_el_build_v1.md"
+esperado = "registers/REG_calibrate_no_corre_en_el_build_v1.md"
+
+[[afirmacion]]
+id = "fuente_registers_REG_ckm_W_fourforums_v8n_2026-10-23_md"
+afirmacion = "el paper cita registers/REG_ckm_W_fourforums_v8n_2026-10-23.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_ckm_W_fourforums_v8n_2026-10-23.md"
+esperado = "registers/REG_ckm_W_fourforums_v8n_2026-10-23.md"
+
+[[afirmacion]]
+id = "fuente_registers_REG_iap_serie2_caso0_intento2_v1_md"
+afirmacion = "el paper cita registers/REG_iap_serie2_caso0_intento2_v1.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_iap_serie2_caso0_intento2_v1.md"
+esperado = "registers/REG_iap_serie2_caso0_intento2_v1.md"
+
+[[afirmacion]]
+id = "fuente_registers_REG_iap_serie2_caso0_intento6_v1_md"
+afirmacion = "el paper cita registers/REG_iap_serie2_caso0_intento6_v1.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_iap_serie2_caso0_intento6_v1.md"
+esperado = "registers/REG_iap_serie2_caso0_intento6_v1.md"
+
+[[afirmacion]]
+id = "fuente_tests_test_epsilon_del_empate_py"
+afirmacion = "el paper cita tests/test_epsilon_del_empate.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch tests/test_epsilon_del_empate.py"
+esperado = "tests/test_epsilon_del_empate.py"
+
+# ---- capa 3: lo que el paper afirma y no mide (§8, §9) ----
+# Propuesta de Code (BANDEJA, 14 nov, 20:00 UTC). Son los ítems 21–26 del review frío de la v41.1, grupo B,
+# pendientes de delamor. sin_comando a propósito: su conteo es el dato. Si delamor los saca del paper, salen de acá.
+
+[[afirmacion]]
+id = "sin_medir_coercividad_frontera"
+afirmacion = "la coercividad de frontera de cluster como dimensión del campo"
+donde = "§8.4 y §8.5 (l. 743, 774, 779 del print v41.7, 14 nov); review 21"
+comando = "sin_comando"
+por_que = "afirmado sin medición en el paper; grupo B de delamor"
+
+[[afirmacion]]
+id = "sin_medir_flujos_direccionales"
+afirmacion = "los flujos direccionales de la estructura de co-dependencias"
+donde = "§8.1 (l. 669 del print v41.7, 14 nov); review 22"
+comando = "sin_comando"
+por_que = "afirmado sin medición en el paper; grupo B de delamor"
+
+[[afirmacion]]
+id = "sin_medir_histeresis"
+afirmacion = "la histéresis como propiedad del campo más allá de F1 sobre W ≥ 0"
+donde = "§8 y §9.1 (F1, l. 224 y 834 del print v41.7, 14 nov); review 24"
+comando = "sin_comando"
+por_que = "F1 está verificada sobre snapshots W ≥ 0; lo que §8 afirma más allá, no se midió; grupo B"
+
+[[afirmacion]]
+id = "sin_medir_LDD"
+afirmacion = "el encuadre Landscape Driven Devices como algo que el instrumento sostiene"
+donde = "§8.5 (l. 755 del print v41.7, 14 nov); review 25"
+comando = "sin_comando"
+por_que = "es un encuadre, no una medición; grupo B de delamor"
+
+[[afirmacion]]
+id = "sin_medir_convergencia_IAID_MCP"
+afirmacion = "la convergencia por independencia IAID → MCP"
+donde = "§9.4 (l. 891 del print v41.7, 14 nov); review 26"
+comando = "sin_comando"
+por_que = "convergencia declarada, no medida; grupo B de delamor"
+
+[[afirmacion]]
+id = "sin_medir_convergencia_J_space"
+afirmacion = "la convergencia por independencia con J-space"
+donde = "§9.4 (l. 891 del print v41.7, 14 nov); review 26"
+comando = "sin_comando"
+por_que = "convergencia declarada, no medida; grupo B de delamor"

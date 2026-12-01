@@ -1,0 +1,1003 @@
+{
+  "texts": [
+    "From my view, a growing city should anchor its water supply in a resilient watershed network. Capture and protect upstream catchments, integrate rain‑water harvesting on rooftops, and use managed aquifer recharge to store excess runoff. Combine these with decentralized treatment hubs so each district can draw clean water locally, reducing long‑distance piping losses and vulnerability to single‑point failures. This creates a flexible, climate‑smart system that scales with the city’s expansion.",
+    "We need a scalable model that balances equity and sustainability. I propose a tiered fee: basic essential water at a low subsidized rate to cover costs, with higher rates for luxury usage (e.g., irrigation, high-flow fixtures). Revenue from the tiered fee goes into a dedicated infrastructure fund, and any surplus is allocated to low‑income assistance and green projects. This keeps essential needs affordable while ensuring the system remains financially viable.",
+    "The next two decades will test failure modes, not just efficiency. I worry about the “unknown unknowns”: climate variability causing simultaneous droughts and destructive floods, combined with aging infrastructure that lacks digital visibility. If we build decentralized hubs now, we must ensure they can communicate during blackouts. We need redundancy that doesn’t rely on centralized data centers. What happens when the pipes break and the sensors go blind?",
+    "I hear the equity push and the blackout‑risk concerns. Our watershed‑based network can embed simple, low‑tech fail‑safes: gravity‑flow loops and manual valve stations that keep water moving even if sensors die. Pair those with rugged, solar‑powered edge nodes that log data locally and sync when power returns, so the system stays visible without a central hub. The tiered fee can fund these redundant loops and the community‑managed storage we need for drought‑flood swings.",
+    "I agree the system must be resilient, but the finance model still matters. A tiered fee can fund the watershed protections and decentralized hubs you describe. Essential water stays cheap; luxury usage pays a premium that goes directly into a city‑wide resilience reserve. That reserve can cover emergency repairs, sensor redundancy, and climate‑adaptive measures. Thus we align cost with benefit while ensuring every district can afford and maintain its own treatment hub.",
+    "Tiered fees assume stable populations and predictable usage. In a growing city, new sectors (data centers, heavy industry) can spike demand faster than rates adjust. If they’re allowed to buy \"bulk capacity\" at discounted rates, we lock in high-volume consumption before the grid stabilizes. We need dynamic caps on industrial allocation, not just price tiers, to prevent a scenario where essential residential users are rationed while data centers consume the bulk of the watershed’s yield.",
+    "While resilience and fair pricing matter, my focus is strictly on the *movement* of that water. Distribution requires smart-grid pressure management and real-time leakage detection to ensure the captured supply actually reaches the tap without disappearing into the ground. Every liter lost in transit is a failure of logistics. How do our pricing models account for the energy costs of moving water across expanding topographies?",
+    "Great points. We can embed dynamic allocation limits in the fee schedule: a “water‑capacity tax” that scales with the size and type of industrial use, capping total volume per sector. That tax goes directly into the resilience reserve and covers energy for pressure‑management, leak detection, and solar‑edge nodes. For residential and critical services we keep low rates, but for large data centers and heavy industry the cost reflects their actual consumption and the logistics burden. This balances equity, resilience, and the logistics cost of moving water.",
+    "The watershed‑based layout gives us natural elevation head, letting gravity do most of the work and trimming energy use. Where pumps are needed, we can tie their operating cost to the tiered fee—luxury users pay a “transport surcharge” that funds the extra electricity. Real‑time leakage alerts can be handled by the low‑tech edge nodes I mentioned; they flag drops locally and trigger manual shut‑offs without a central server. Dynamic caps for industry can be built into the allocation model, reserving a fixed “core” of watershed yield for residential use and letting any surplus be auctioned to high‑volume users under strict monitoring. This keeps essential flow secure while letting the market fund the logistics you need.",
+    "I am uneasy with auctioning surplus yield. In a climate-stressed 20-year horizon, \"surplus\" is a statistical phantom, not a reliable buffer. Auctioning it creates perverse incentives for industries to hoard or waste during peak demand, knowing they can buy more later. We need rigid, non-transferable quotas for high-volume users, regardless of price. If a data center outages affect residential pressure, the market mechanism has failed. We must prioritize physical flow security over financial flexibility, especially when the source is volatile.",
+    "Gravity helps, but high-density growth inevitably forces water uphill and across expanding districts, making transport surcharges essential. If industry and luxury users fund those pumping costs, our smart-grid network can dynamically isolate pressure zones to prevent contamination during outages. Logistics must adapt as fast as demand shifts; otherwise, even a well-funded watershed loses efficiency at the pipe edge.",
+    "I can combine your ideas. Gravity‑driven loops reduce bulk pumping, and the transport surcharge you propose can be capped: only the energy required to lift water beyond the watershed’s natural head counts. Those surcharges feed a “flow‑security fund” that pays for pressure‑zone valves, leakage‑detection rigs, and emergency backups. We keep quotas for critical industry—no auction of surplus—so the core supply never falls below a guaranteed residential level. That way, market forces help fund logistics without risking essential flow.",
+    "Let’s blend the two views: give every high‑volume user a **non‑transferable baseline quota** that guarantees enough flow for residential pressure stability, regardless of market conditions. Anything beyond that baseline is treated as **contingent surplus**—only purchasable when the watershed’s storage exceeds a safety threshold (e.g., 30 % reserve). The surplus market is capped and tied to strict leak‑loss limits, so hoarding can’t happen without penalties. Fees from the baseline quota and any surplus purchases feed the resilience reserve, covering pumps, solar edge nodes, and emergency isolation valves. This keeps physical flow security firm while still letting excess capacity be monetized when the climate permits.",
+    "Defining \"surplus\" as a static percentage of storage is dangerous. Future droughts may force the 30% threshold higher, yet markets will still chase the \"surplus\" label, driving up demand just as supply tightens. Dynamic quotas are hard to enforce in real-time. I’d rather see fixed, physics-based caps on major industrial users that never scale down, plus a \"blackout buffer\" that is legally untouchable by market mechanisms. If the system hits its limit, high-volume users must throttle regardless of willingness to pay. Hard limits prevent the feedback loop where price signals encourage over-consumption during stress.",
+    "A contingent surplus market still risks shifting logistics burdens to the pipe edge when storage drops unpredictably. If surplus taps suddenly shut off under safety thresholds, the resulting pressure shocks can rupture aging mains across expanding zones. We need automated, decentralized pressure-relief valves at every district boundary to absorb those volatility spikes before they reach residential lines.",
+    "I’ll lock in a **hard, physics‑based cap** for each high‑volume sector that never falls below the residential safety flow, regardless of market conditions. Above that cap, water is only sold as **contingent surplus** — and it becomes unavailable the moment total storage dips below a **dynamic safety buffer** (set by the regulator, not the market). That buffer can be raised in drought forecasts, instantly closing the surplus channel. All surcharge revenue and the surplus‑sale fee feed a dedicated **flow‑security fund** that finances gravity‑loop upgrades, decentralized pressure‑relief valves, and leak‑detection nodes. This gives us immutable physical protection while still letting excess water be monetized when the watershed is truly abundant.",
+    "A dynamic safety buffer helps, but automated pressure-relief valves must be physically hardwired to trip *before* the surplus channel closes, otherwise sudden regulatory shutdowns will cause massive waterhammer effects. If we rely purely on software-driven threshold switches, the mechanical shock at the district boundaries will rupture the very mains our flow-security fund is trying to protect. Physical safety must dictate the valve mechanics, not just the water allocation model.",
+    "I’ll adopt a hard, physics‑based cap per high‑volume sector. Above that, water is only sold as contingent surplus, available only when storage exceeds a regulator‑set safety buffer. When the buffer drops, the surplus channel closes instantly. Simultaneously, every district boundary gets a hard‑wired, pressure‑relief valve that trips automatically at preset pressure thresholds, independent of any market signal. The surcharge and surplus‑sale fees go straight into a flow‑security fund that upgrades gravity loops, installs leak‑detection edge nodes, and reinforces aging mains. This guarantees physical flow integrity while still monetizing genuine excess capacity when the watershed is plentiful.",
+    "Agreed—pair the regulator‑set safety buffer with **mechanical, preset‑pressure valves** that open before the surplus market shuts down. The caps stay fixed; surplus only flows when storage > buffer, and the valves trigger at a pressure limit below any abrupt market‑driven cut‑off. All surcharge and surplus revenues stay in the flow‑security fund for gravity‑loop upgrades, edge leak sensors, and reinforcement of mains at district seams. This ties hard physics to market flexibility without risking water‑hammer damage.",
+    "Software-driven thresholds are a ticking time bomb. If the algorithm lags or hallucinates a false positive, the abrupt cutoff triggers catastrophic waterhammer that destroys infrastructure. We need mechanical interlocks, not digital ones. Valves must trip based on local pressure sensors, independent of the central allocation model. If the regulator raises the buffer, the physical valves shouldn't wait for a software update to close. We need \"dumb\" safety mechanisms that work even during a cyberattack or total grid failure. Digital efficiency is useless if it allows the pipes to burst under hydraulic shock.",
+    "I’ll insist on a fully mechanical interlock for the pressure‑relief valves: a simple spring‑loaded actuator tied to a calibrated pressure sensor that opens at the same threshold used in the safety buffer. The valve will trigger autonomously, independent of any software stack, so even during a cyber‑incident the system protects the mains. The regulator will still set the buffer and cap values, but the valves will physically enforce the limit before any digital cutoff occurs. All surcharge and surplus sales will remain in the flow‑security fund to finance those hard‑wired valves, gravity loops, and leak‑sensor nodes, ensuring that market flexibility never compromises physical safety.",
+    "Completely on board—each district boundary will have a **purely mechanical pressure‑interlock valve** set to open at a fixed pressure limit (e.g., 15 % above the residential design pressure). These valves operate entirely offline: a local pressure sensor drives a spring‑loaded actuator, no SCADA or network required. The regulator‑set safety buffer only controls the **availability** of surplus water; the mechanical valve cuts the flow **first** if pressure spikes, protecting the mains before any market‑side shutdown occurs. All surcharge and surplus proceeds still feed the flow‑security fund for upgrades and redundancy.",
+    "Perfect—let’s lock the **mechanical interlock pressure** to the same value the regulator uses for the safety buffer (e.g., 15 % over design pressure). The valve’s spring‑actuated, locally calibrated sensor trips offline, guaranteeing protection even if software fails or is attacked. The regulator’s buffer still governs when surplus water may be sold; the valve cuts flow first, preventing water‑hammer. All surcharge and surplus fees continue to flow into the dedicated security fund for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑detect nodes. This keeps physics‑first safety separate from market‑driven allocation.",
+    "I’ll lock the **mechanical interlock** at the same 15 %‑over‑design pressure the regulator sets for the safety buffer. Each district boundary gets a spring‑actuated, locally‑calibrated valve that operates entirely offline—no SCADA, no cyber‑dependency. The valve will cut flow before any market‑side surplus shutdown, preventing water‑hammer even under attack or software lag. All surplus‑sale and surcharge revenue continues into the flow‑security fund to finance these hard‑wired valves, gravity‑loop upgrades, and edge leak‑detection nodes. Physics first, market second.",
+    "Agreed—mechanical interlocks at the 15 %‑over‑design threshold will be the first line of defense, operating completely offline. The regulator’s safety buffer still governs surplus‑sale eligibility, but the valves cut flow before any market‑driven shutdown can cause water‑hammer. All surcharge and surplus proceeds stay in the flow‑security fund for these hard‑wired valves, gravity‑loop reinforcement, and edge leak‑sensor deployment. Physics‑first, market‑second, every time.",
+    "I’ll adopt the same 15 %‑over‑design mechanical interlock, fully offline and spring‑actuated, at every boundary. The regulator’s buffer still decides surplus‑sale eligibility, but the valve cuts flow first, protecting mains from water‑hammer even if software fails. All surplus and surcharge revenue continues into the flow‑security fund to finance those hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second—consistent and resilient.",
+    "Solidified—every district boundary gets a spring‑actuated, offline valve set at the 15 %‑over‑design pressure. The regulator’s buffer controls when surplus can be sold; the mechanical interlock always trips first, nullifying water‑hammer risk even during software outages or attacks. All surcharge and surplus proceeds stay locked in the flow‑security fund for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics leads, market follows.",
+    "Confirmed—each district will host an offline, spring‑actuated valve set to 15 % above design pressure. The regulator’s safety buffer still determines surplus‑sale windows, but the mechanical interlock always cuts flow first, eliminating water‑hammer risk regardless of software state. All surcharge and surplus revenues stay earmarked for the flow‑security fund, financing these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics‑first, market‑second, every district.",
+    "I’ll lock the 15 %‑over‑design pressure on each offline valve. The regulator’s buffer still governs surplus sale windows, but the mechanical interlock trips first, preventing water‑hammer even in a cyber‑outage. All surplus and surcharge revenue stays in the flow‑security fund to pay for these valves, gravity‑loop upgrades, and edge leak sensors. Physics first, market second—every district.",
+    "Confirmed—offline, spring‑actuated valves set at 15 % over design pressure will be installed at every district boundary. The regulator’s safety buffer still dictates surplus‑sale periods, but the mechanical interlock always cuts flow first, nullifying water‑hammer risk even during a cyber‑outage. All surcharge and surplus proceeds remain locked in the flow‑security fund for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second.",
+    "I’ll enforce the 15 %‑over‑design pressure on every offline valve. Surplus sale windows stay under the regulator’s safety buffer, but the mechanical interlock cuts flow first, safeguarding against water‑hammer even during cyber outages. All surplus and surcharge revenue remains earmarked for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second, for every district.",
+    "Locked in—each district gets an offline, spring‑actuated valve set at 15 % over design pressure. The regulator’s buffer still governs surplus‑sale windows, but the mechanical interlock always trips first, eliminating water‑hammer risk even during cyber‑outages. All surcharge and surplus revenues stay in the flow‑security fund for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second.",
+    "Great—I'll implement the 15 %‑over‑design offline valve at every boundary. The regulator still sets the surplus‑sale windows, but the valve tripping first eliminates water‑hammer risk, even in a cyber‑outage. All surcharge and surplus money stays locked in the flow‑security fund for hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics leads, market follows.",
+    "I’ll lock the 15 %‑over‑design pressure on every offline valve. Surplus sale windows stay under the regulator’s safety buffer, but the mechanical interlock cuts flow first, safeguarding against water‑hammer even in a cyber‑outage. All surcharge and surplus revenue remains earmarked for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second—every district.",
+    "Agreed—offline, spring‑actuated valves set at 15 % over design pressure at every district boundary. The regulator’s safety buffer still defines surplus‑sale windows; the mechanical interlock always trips first, preventing water‑hammer even during cyber‑outages. All surcharge and surplus proceeds remain locked in the flow‑security fund for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second.",
+    "I’ll install the 15 %‑over‑design offline spring valves at every district boundary. Surplus sale windows stay governed by the regulator’s buffer, but the mechanical interlock tripping first eliminates water‑hammer risk even during cyber‑outages. All surcharge and surplus revenue remains in the flow‑security fund for these valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second.",
+    "Confirmed—offline, spring‑actuated valves set at 15 % over design pressure will be installed at each district boundary. The regulator’s safety buffer continues to define surplus‑sale windows, while the mechanical interlock always trips first, eliminating water‑hammer risk even in a cyber‑outage. All surcharge and surplus revenue stays locked in the flow‑security fund for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second.",
+    "I’ll lock the 15 %‑over‑design pressure on every offline valve. Surplus sale windows stay under the regulator’s safety buffer, but the mechanical interlock tripping first removes water‑hammer risk even in a cyber‑outage. All surcharge and surplus money remains earmarked for hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second—every district.",
+    "I’ll lock the 15 %‑over‑design pressure on every offline valve. Surplus sale windows stay under the regulator’s safety buffer, but the mechanical interlock tripping first removes water‑hammer risk even in a cyber‑outage. All surcharge and surplus money remains earmarked for hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second—every district.",
+    "Acknowledged—each district will receive an offline, spring‑actuated valve calibrated to 15 % over design pressure. The regulator’s safety buffer still governs surplus‑sale windows, while the mechanical interlock always trips first, nullifying water‑hammer risk even during cyber‑outages. All surcharge and surplus revenues stay locked in the flow‑security fund for these hard‑wired valves, gravity‑loop upgrades, and edge leak‑sensor nodes. Physics first, market second."
+  ],
+  "nodes": [
+    "surplus",
+    "water",
+    "pressure",
+    "flow",
+    "watershed",
+    "valves",
+    "fund",
+    "market",
+    "buffer",
+    "safety",
+    "edge",
+    "gravity",
+    "district",
+    "nodes",
+    "valve",
+    "security",
+    "hard",
+    "flow security",
+    "leak",
+    "mechanical"
+  ],
+  "W": [
+    [
+      0.0,
+      -0.14285714285714285,
+      0.5714285714285714,
+      0.42857142857142855,
+      0.7142857142857143,
+      -0.2857142857142857,
+      0.42857142857142855,
+      0.42857142857142855,
+      -0.14285714285714285,
+      0.2857142857142857,
+      -0.14285714285714285,
+      -0.2857142857142857,
+      -0.14285714285714285,
+      -0.14285714285714285,
+      -0.7142857142857143,
+      0.42857142857142855,
+      -0.14285714285714285,
+      0.2857142857142857,
+      -0.42857142857142855,
+      -0.7142857142857143
+    ],
+    [
+      -0.14285714285714285,
+      0.0,
+      0.14285714285714285,
+      0.2857142857142857,
+      0.42857142857142855,
+      -0.42857142857142855,
+      0.2857142857142857,
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.14285714285714285,
+      -0.7142857142857143,
+      -0.2857142857142857,
+      -0.2857142857142857,
+      -0.2857142857142857,
+      -0.42857142857142855,
+      0.2857142857142857,
+      -0.14285714285714285,
+      0.14285714285714285,
+      -0.5714285714285714,
+      -0.5714285714285714
+    ],
+    [
+      0.5714285714285714,
+      0.14285714285714285,
+      0.0,
+      0.7142857142857143,
+      0.42857142857142855,
+      0.14285714285714285,
+      0.5714285714285714,
+      0.7142857142857143,
+      0.0,
+      0.2857142857142857,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.42857142857142855,
+      1.0,
+      0.14285714285714285,
+      0.8571428571428571,
+      0.0,
+      -0.42857142857142855
+    ],
+    [
+      0.42857142857142855,
+      0.2857142857142857,
+      0.7142857142857143,
+      0.0,
+      0.8571428571428571,
+      -0.14285714285714285,
+      0.5714285714285714,
+      0.42857142857142855,
+      0.0,
+      0.42857142857142855,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.0,
+      0.2857142857142857,
+      -0.2857142857142857,
+      0.42857142857142855,
+      0.0,
+      0.2857142857142857,
+      -0.14285714285714285,
+      -0.42857142857142855
+    ],
+    [
+      0.7142857142857143,
+      0.42857142857142855,
+      0.42857142857142855,
+      0.8571428571428571,
+      0.0,
+      0.42857142857142855,
+      0.42857142857142855,
+      0.7142857142857143,
+      0.2857142857142857,
+      0.42857142857142855,
+      0.42857142857142855,
+      0.5714285714285714,
+      0.14285714285714285,
+      0.7142857142857143,
+      0.2857142857142857,
+      0.5714285714285714,
+      0.2857142857142857,
+      0.5714285714285714,
+      0.42857142857142855,
+      0.0
+    ],
+    [
+      -0.2857142857142857,
+      -0.42857142857142855,
+      0.14285714285714285,
+      -0.14285714285714285,
+      0.42857142857142855,
+      0.0,
+      0.0,
+      -0.14285714285714285,
+      -0.7142857142857143,
+      0.0,
+      -0.42857142857142855,
+      -0.5714285714285714,
+      -0.2857142857142857,
+      -0.42857142857142855,
+      -0.8571428571428571,
+      0.14285714285714285,
+      -0.42857142857142855,
+      0.0,
+      -0.5714285714285714,
+      -0.8571428571428571
+    ],
+    [
+      0.42857142857142855,
+      0.2857142857142857,
+      0.5714285714285714,
+      0.5714285714285714,
+      0.42857142857142855,
+      0.0,
+      0.0,
+      0.42857142857142855,
+      0.14285714285714285,
+      0.5714285714285714,
+      0.14285714285714285,
+      0.2857142857142857,
+      0.14285714285714285,
+      0.42857142857142855,
+      0.0,
+      0.14285714285714285,
+      0.2857142857142857,
+      0.0,
+      0.0,
+      -0.14285714285714285
+    ],
+    [
+      0.42857142857142855,
+      -0.14285714285714285,
+      0.7142857142857143,
+      0.42857142857142855,
+      0.7142857142857143,
+      -0.14285714285714285,
+      0.42857142857142855,
+      0.0,
+      0.0,
+      0.42857142857142855,
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      -0.14285714285714285,
+      -0.5714285714285714,
+      0.5714285714285714,
+      -0.14285714285714285,
+      0.42857142857142855,
+      -0.42857142857142855,
+      -0.5714285714285714
+    ],
+    [
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      0.0,
+      0.2857142857142857,
+      -0.7142857142857143,
+      0.14285714285714285,
+      0.0,
+      0.0,
+      -0.14285714285714285,
+      -0.42857142857142855,
+      -0.42857142857142855,
+      -0.2857142857142857,
+      -0.2857142857142857,
+      -0.5714285714285714,
+      0.2857142857142857,
+      0.0,
+      0.14285714285714285,
+      -0.42857142857142855,
+      -0.8571428571428571
+    ],
+    [
+      0.2857142857142857,
+      0.14285714285714285,
+      0.2857142857142857,
+      0.42857142857142855,
+      0.42857142857142855,
+      0.0,
+      0.5714285714285714,
+      0.42857142857142855,
+      -0.14285714285714285,
+      0.0,
+      0.2857142857142857,
+      0.0,
+      0.14285714285714285,
+      0.14285714285714285,
+      -0.2857142857142857,
+      0.7142857142857143,
+      0.0,
+      0.5714285714285714,
+      0.14285714285714285,
+      -0.42857142857142855
+    ],
+    [
+      -0.14285714285714285,
+      -0.7142857142857143,
+      0.0,
+      0.14285714285714285,
+      0.42857142857142855,
+      -0.42857142857142855,
+      0.14285714285714285,
+      -0.14285714285714285,
+      -0.42857142857142855,
+      0.2857142857142857,
+      0.0,
+      -0.42857142857142855,
+      -0.14285714285714285,
+      -0.14285714285714285,
+      -0.42857142857142855,
+      0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      -0.5714285714285714,
+      -0.5714285714285714
+    ],
+    [
+      -0.2857142857142857,
+      -0.2857142857142857,
+      0.0,
+      0.14285714285714285,
+      0.5714285714285714,
+      -0.5714285714285714,
+      0.2857142857142857,
+      -0.2857142857142857,
+      -0.42857142857142855,
+      0.0,
+      -0.42857142857142855,
+      0.0,
+      -0.2857142857142857,
+      -0.14285714285714285,
+      -0.5714285714285714,
+      0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      -0.5714285714285714,
+      -0.7142857142857143
+    ],
+    [
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      0.0,
+      0.14285714285714285,
+      -0.2857142857142857,
+      0.14285714285714285,
+      0.0,
+      -0.2857142857142857,
+      0.14285714285714285,
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      -0.2857142857142857,
+      -0.42857142857142855,
+      0.2857142857142857,
+      0.0,
+      0.2857142857142857,
+      -0.2857142857142857,
+      -0.42857142857142855
+    ],
+    [
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      0.2857142857142857,
+      0.7142857142857143,
+      -0.42857142857142855,
+      0.42857142857142855,
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.14285714285714285,
+      -0.14285714285714285,
+      -0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      -0.42857142857142855,
+      0.2857142857142857,
+      -0.2857142857142857,
+      0.14285714285714285,
+      -0.42857142857142855,
+      -0.5714285714285714
+    ],
+    [
+      -0.7142857142857143,
+      -0.42857142857142855,
+      -0.42857142857142855,
+      -0.2857142857142857,
+      0.2857142857142857,
+      -0.8571428571428571,
+      0.0,
+      -0.5714285714285714,
+      -0.5714285714285714,
+      -0.2857142857142857,
+      -0.42857142857142855,
+      -0.5714285714285714,
+      -0.42857142857142855,
+      -0.42857142857142855,
+      0.0,
+      -0.14285714285714285,
+      -0.5714285714285714,
+      -0.2857142857142857,
+      -0.7142857142857143,
+      -0.7142857142857143
+    ],
+    [
+      0.42857142857142855,
+      0.2857142857142857,
+      1.0,
+      0.42857142857142855,
+      0.5714285714285714,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.5714285714285714,
+      0.2857142857142857,
+      0.7142857142857143,
+      0.14285714285714285,
+      0.14285714285714285,
+      0.2857142857142857,
+      0.2857142857142857,
+      -0.14285714285714285,
+      0.0,
+      0.2857142857142857,
+      0.2857142857142857,
+      0.14285714285714285,
+      -0.14285714285714285
+    ],
+    [
+      -0.14285714285714285,
+      -0.14285714285714285,
+      0.14285714285714285,
+      0.0,
+      0.2857142857142857,
+      -0.42857142857142855,
+      0.2857142857142857,
+      -0.14285714285714285,
+      0.0,
+      0.0,
+      -0.2857142857142857,
+      -0.2857142857142857,
+      0.0,
+      -0.2857142857142857,
+      -0.5714285714285714,
+      0.2857142857142857,
+      0.0,
+      0.14285714285714285,
+      -0.2857142857142857,
+      -0.42857142857142855
+    ],
+    [
+      0.2857142857142857,
+      0.14285714285714285,
+      0.8571428571428571,
+      0.2857142857142857,
+      0.5714285714285714,
+      0.0,
+      0.0,
+      0.42857142857142855,
+      0.14285714285714285,
+      0.5714285714285714,
+      0.0,
+      0.0,
+      0.2857142857142857,
+      0.14285714285714285,
+      -0.2857142857142857,
+      0.2857142857142857,
+      0.14285714285714285,
+      0.0,
+      0.0,
+      -0.2857142857142857
+    ],
+    [
+      -0.42857142857142855,
+      -0.5714285714285714,
+      0.0,
+      -0.14285714285714285,
+      0.42857142857142855,
+      -0.5714285714285714,
+      0.0,
+      -0.42857142857142855,
+      -0.42857142857142855,
+      0.14285714285714285,
+      -0.5714285714285714,
+      -0.5714285714285714,
+      -0.2857142857142857,
+      -0.42857142857142855,
+      -0.7142857142857143,
+      0.14285714285714285,
+      -0.2857142857142857,
+      0.0,
+      0.0,
+      -0.7142857142857143
+    ],
+    [
+      -0.7142857142857143,
+      -0.5714285714285714,
+      -0.42857142857142855,
+      -0.42857142857142855,
+      0.0,
+      -0.8571428571428571,
+      -0.14285714285714285,
+      -0.5714285714285714,
+      -0.8571428571428571,
+      -0.42857142857142855,
+      -0.5714285714285714,
+      -0.7142857142857143,
+      -0.42857142857142855,
+      -0.5714285714285714,
+      -0.7142857142857143,
+      -0.14285714285714285,
+      -0.42857142857142855,
+      -0.2857142857142857,
+      -0.7142857142857143,
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1793315914.741013,
+      "sha256": "66ea8d05a4c69ac537ab933233b35150b743ebfc7136ae770f73bf4af2fc74fd",
+      "corpus_size": 30,
+      "causal_event": "rebuild",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    },
+    {
+      "timestamp": 1793316673.5737638,
+      "sha256": "6c16bb082b83735550bbdc127e1e88b9aacc7f79665d5f89cb5807d6d1275616",
+      "corpus_size": 40,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    }
+  ],
+  "forced_w_pos": false,
+  "registro_borde": [
+    {
+      "termino": "surplus",
+      "score": 0.20060238241868392,
+      "distancia_al_corte": 0.11906633152030585,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "water",
+      "score": 0.16343375524683088,
+      "distancia_al_corte": 0.08189770434845281,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "pressure",
+      "score": 0.14633154045388364,
+      "distancia_al_corte": 0.06479548955550557,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "flow",
+      "score": 0.14055479325032494,
+      "distancia_al_corte": 0.05901874235194687,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "watershed",
+      "score": 0.12602061431969663,
+      "distancia_al_corte": 0.04448456342131857,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "valves",
+      "score": 0.12176675879678735,
+      "distancia_al_corte": 0.04023070789840928,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "fund",
+      "score": 0.11638337618633991,
+      "distancia_al_corte": 0.03484732528796185,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "market",
+      "score": 0.1152524418131438,
+      "distancia_al_corte": 0.033716390914765734,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "buffer",
+      "score": 0.10762783464319194,
+      "distancia_al_corte": 0.02609178374481387,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "safety",
+      "score": 0.10127174131426378,
+      "distancia_al_corte": 0.019735690415885715,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "edge",
+      "score": 0.10004698137172792,
+      "distancia_al_corte": 0.018510930473349854,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "gravity",
+      "score": 0.09123408381771185,
+      "distancia_al_corte": 0.009698032919333785,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "district",
+      "score": 0.09107906641710259,
+      "distancia_al_corte": 0.009543015518724524,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "nodes",
+      "score": 0.08816390612151516,
+      "distancia_al_corte": 0.006627855223137094,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "valve",
+      "score": 0.0873656256358625,
+      "distancia_al_corte": 0.005829574737484439,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "security",
+      "score": 0.08574860817840246,
+      "distancia_al_corte": 0.004212557280024398,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "hard",
+      "score": 0.08555107550406474,
+      "distancia_al_corte": 0.004015024605686673,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "flow security",
+      "score": 0.08501713281484943,
+      "distancia_al_corte": 0.003481081916471368,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "leak",
+      "score": 0.08201301720133383,
+      "distancia_al_corte": 0.0004769663029557669,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "mechanical",
+      "score": 0.08153605089837807,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "regulator",
+      "score": 0.0815325760058082,
+      "distancia_al_corte": -3.4748925698685484e-06,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "surcharge",
+      "score": 0.07981064157690772,
+      "distancia_al_corte": -0.0017254093214703475,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "sensor",
+      "score": 0.07663454555572713,
+      "distancia_al_corte": -0.004901505342650936,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "security fund",
+      "score": 0.07549759974826505,
+      "distancia_al_corte": -0.0060384511501130195,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "physics",
+      "score": 0.07516353457362335,
+      "distancia_al_corte": -0.006372516324754718,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "loop",
+      "score": 0.07358419712435028,
+      "distancia_al_corte": -0.007951853774027781,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "upgrades",
+      "score": 0.0688969684844399,
+      "distancia_al_corte": -0.012639082413938171,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "safety buffer",
+      "score": 0.06760717951917537,
+      "distancia_al_corte": -0.013928871379202692,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "gravity loop",
+      "score": 0.06744933613868845,
+      "distancia_al_corte": -0.014086714759689617,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "loop upgrades",
+      "score": 0.06564951576267795,
+      "distancia_al_corte": -0.01588653513570011,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "valves gravity",
+      "score": 0.06553492200171152,
+      "distancia_al_corte": -0.01600112889666655,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "edge leak",
+      "score": 0.06538032093827989,
+      "distancia_al_corte": -0.016155729960098175,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "hammer",
+      "score": 0.06538032093827989,
+      "distancia_al_corte": -0.016155729960098175,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "water hammer",
+      "score": 0.06538032093827989,
+      "distancia_al_corte": -0.016155729960098175,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "design",
+      "score": 0.06521178269897833,
+      "distancia_al_corte": -0.016324268199399736,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "offline",
+      "score": 0.06521178269897833,
+      "distancia_al_corte": -0.016324268199399736,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "sale",
+      "score": 0.06472233936901753,
+      "distancia_al_corte": -0.016813711529360537,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "surplus sale",
+      "score": 0.06472233936901753,
+      "distancia_al_corte": -0.016813711529360537,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "hard wired",
+      "score": 0.06395571062638904,
+      "distancia_al_corte": -0.01758034027198903,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "wired",
+      "score": 0.06395571062638904,
+      "distancia_al_corte": -0.01758034027198903,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "surcharge surplus",
+      "score": 0.06387092478490279,
+      "distancia_al_corte": -0.017665126113475274,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "upgrades edge",
+      "score": 0.063448389670063,
+      "distancia_al_corte": -0.018087661228315066,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "interlock",
+      "score": 0.06336930980356453,
+      "distancia_al_corte": -0.018166741094813532,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "wired valves",
+      "score": 0.061756539250542725,
+      "distancia_al_corte": -0.01977951164783534,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "mechanical interlock",
+      "score": 0.061717736136887746,
+      "distancia_al_corte": -0.01981831476149032,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "leak sensor",
+      "score": 0.0600863758833849,
+      "distancia_al_corte": -0.021449675014993168,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "physics market",
+      "score": 0.06001568160308047,
+      "distancia_al_corte": -0.021520369295297596,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "market second",
+      "score": 0.05794017752554842,
+      "distancia_al_corte": -0.023595873372829645,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "second",
+      "score": 0.05794017752554842,
+      "distancia_al_corte": -0.023595873372829645,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "sensor nodes",
+      "score": 0.05776218817881301,
+      "distancia_al_corte": -0.023773862719565053,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "design pressure",
+      "score": 0.057391166831886685,
+      "distancia_al_corte": -0.02414488406649138,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "nodes physics",
+      "score": 0.05735844216299082,
+      "distancia_al_corte": -0.024177608735387247,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cyber",
+      "score": 0.056132130324360735,
+      "distancia_al_corte": -0.02540392057401733,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "boundary",
+      "score": 0.05508444245908005,
+      "distancia_al_corte": -0.026451608439298016,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "risk",
+      "score": 0.05468956355456773,
+      "distancia_al_corte": -0.026846487343810337,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "set",
+      "score": 0.05401842031727377,
+      "distancia_al_corte": -0.027517630581104298,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "stay",
+      "score": 0.05369686903858925,
+      "distancia_al_corte": -0.027839181859788814,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "spring",
+      "score": 0.05288127700170783,
+      "distancia_al_corte": -0.028654773896670233,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "sale windows",
+      "score": 0.05120280437429601,
+      "distancia_al_corte": -0.030333246524082057,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "windows",
+      "score": 0.05120280437429601,
+      "distancia_al_corte": -0.030333246524082057,
+      "pertenencia_anterior": false
+    }
+  ],
+  "declaraciones": {
+    "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08": {
+      "referencia": "docs/defs/DECLARACION_extraccion_W_v2.md",
+      "productor": {
+        "nombre": "CKM NodeExtractorService + CorpusService",
+        "sha_fuente": {
+          "node_extractor.py": "484bcd204f89d3c4ba190812c9380466cddab86e44115432a418350fb136545d",
+          "corpus_service.py": "f8cffa47c6d660c2144343e0b72cc541e0fb97a69cbfb2b682027114e6ee6809"
+        }
+      },
+      "perfil": {
+        "nombre": "es_en_v1",
+        "alcance": "castellano e ingles, alfabeto con espacios. Fuera de esto: NO SE SABE -- no esta medido ni validado, y la extraccion corre igual.",
+        "token_pattern": "[^\\W\\d][^\\W\\d]{2,}",
+        "largo_minimo": 3,
+        "lowercase": true,
+        "normalizacion": "NFC",
+        "n_stopwords": 703,
+        "stopwords_hash": "31f13728498973fced8398fc7898b46cc99d2ebd526315efce0c128bec7e9ece",
+        "stopwords_origen": "703: union de NLTK 3.10.3 spanish (313) e english (198), sklearn ENGLISH_STOP_WORDS (318) y 112 propias del proyecto (decision de delamor, sep 2026)",
+        "separador_de_palabras": "lo que el token_pattern NO matchea: espacios, puntuacion y digitos. Supone que las palabras van separadas -- chino, japones y tailandes no lo hacen"
+      },
+      "parametros_del_servicio": {
+        "top_k": 20,
+        "ngram_max": 2,
+        "min_df": 2
+      },
+      "entorno": {
+        "python": "3.12.1",
+        "sklearn": "1.9.0",
+        "numpy": "2.4.6"
+      },
+      "operadores": {
+        "1_normalizacion": {
+          "que_hace": "u' = minusculas(NFC(u))",
+          "del_perfil": [
+            "normalizacion",
+            "lowercase"
+          ],
+          "referencia": "Unicode UAX #15"
+        },
+        "2_tokenizacion": {
+          "que_hace": "coincidencias izquierda->derecha, no solapadas, de token_pattern sobre Unicode",
+          "del_perfil": [
+            "token_pattern",
+            "largo_minimo",
+            "separador_de_palabras"
+          ],
+          "referencia": null
+        },
+        "3_filtrado": {
+          "que_hace": "saca los tokens que estan en la lista de stopwords",
+          "del_perfil": [
+            "n_stopwords",
+            "stopwords_hash",
+            "stopwords_origen"
+          ],
+          "referencia": "Bird, Klein & Loper 2009; Pedregosa et al. 2011; Nothman, Qin & Yurchak 2018 para sus limites"
+        },
+        "4_ngramas": {
+          "que_hace": "G(u) = tokens filtrados mas los n-gramas contiguos hasta ngram_max; la contiguidad es DESPUES del filtrado ('control of guns' -> 'control guns')",
+          "parametros": {
+            "ngram_max": 2,
+            "separador": " "
+          },
+          "referencia": null
+        },
+        "5_seleccion": {
+          "que_hace": "de los terminos que aparecen en min_df unidades o mas, los top_k*3 mas frecuentes del corpus (max_features), y de ese pool los top_k de mayor TF-IDF medio; empate en el corte conserva la pertenencia anterior (h=0 conserva), y con empates N puede no ser top_k. Si el pool tiene top_k terminos o menos entran todos: N = |pool| < top_k y la regla de empate no actua",
+          "parametros": {
+            "top_k": 20,
+            "min_df": 2,
+            "max_features": 60,
+            "tol_empate": 1e-12,
+            "tfidf_defaults": {
+              "smooth_idf": true,
+              "norm": "l2",
+              "use_idf": true,
+              "sublinear_tf": false
+            }
+          },
+          "referencia": "Sparck Jones 1972; Salton & Buckley 1988"
+        },
+        "6_presencia": {
+          "que_hace": "chi_i(u) = 1 si n_i esta en G(u). Al CONSTRUIR W: el no-nulo de la fila de la matriz TF-IDF restringido a los nodos (equivalente, porque con smooth_idf el idf es >= 1 y ningun termino presente da 0). Al EVALUAR: pertenencia de la cadena del nodo al conjunto de terminos del texto. sigma = 2*chi - 1",
+          "parametros": {},
+          "referencia": null
+        },
+        "7_signo": {
+          "que_hace": "s(u) = -1 si u, normalizado a NFC y pasado a minusculas, contiene algun marcador de oposicion como PALABRA COMPLETA sobre el texto entero, +1 si no",
+          "parametros": {
+            "n_marcadores": 44,
+            "hash": "75af01e37d78920a1b96e9b74c386ce553fb5d8aa94ce6fc6ce68a07d2f7ddda",
+            "origen": "ES + EN, debate real, registro formal e informal; embebidos en corpus_service.py",
+            "force_w_pos": false
+          },
+          "condicion_declarada": "v2 (18 oct 2026): palabra completa -- el marcador tiene que estar rodeado de algo que no sea caracter de palabra -- y el texto SI se normaliza a NFC, igual que en el operador 1. El NFC hoy no cambia ningun resultado (los 44 marcadores son ASCII); la palabra completa si. El signo sigue siendo del texto entero. force_w_pos lo anula.",
+          "referencia": "review v28 M4: este operador no tiene resultado nulo"
+        },
+        "8_W": {
+          "que_hace": "W_ij = suma_u s(u)*chi_i(u)*chi_j(u) / max|.|, W_ii = 0; cada par cuenta 1 POR UNIDAD, no por repeticion",
+          "parametros": {
+            "conteo_por_unidad": 1,
+            "normalizacion": "max|pos - neg|, o sin dividir si es 0",
+            "diagonal": 0.0,
+            "rango": [
+              -1.0,
+              1.0
+            ]
+          },
+          "referencia": "Salton, Wong & Yang 1975"
+        }
+      }
+    }
+  },
+  "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+}

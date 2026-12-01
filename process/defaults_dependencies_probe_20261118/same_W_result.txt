@@ -1,0 +1,8 @@
+=== serie2_caso0_20261116T034400Z
+    w_matches: 42/42 True   |   en evaluaciones de rebuild: 5/5
+=== serie2_caso0_20261117T230350Z
+    w_matches: 106/106 True   |   en evaluaciones de rebuild: 12/12
+=== serie2_caso0_20261118T061730Z
+    w_matches: 61/61 True   |   en evaluaciones de rebuild: 7/7
+
+TOTAL: 209/209 evaluaciones con w_matches=True

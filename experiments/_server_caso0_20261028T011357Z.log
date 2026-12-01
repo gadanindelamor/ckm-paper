@@ -1,0 +1,35 @@
+INFO:     Started server process [21331]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:7860 (Press CTRL+C to quit)
+[server] state_dir = /workspaces/ckm/experiments/_state_S2-C0 (pedido por --state-dir)
+INFO:     127.0.0.1:54740 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54740 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54754 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54758 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54754 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54758 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54770 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54770 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54780 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54780 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54784 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54784 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54794 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54794 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54804 - "GET /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54812 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54804 - "GET /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54812 - "POST /mcp/ HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54820 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54820 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54836 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54836 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54850 - "POST /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54850 - "POST /mcp/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54858 - "DELETE /mcp HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54858 - "DELETE /mcp/ HTTP/1.1" 200 OK
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [21331]

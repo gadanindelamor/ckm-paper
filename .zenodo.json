@@ -1,0 +1,24 @@
+{
+  "title": "The Cohesive Knowledge Model: A Convergent Basin-Mass Diversity Estimator for Hopfield Landscapes over Co-occurrence Fields",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Gadano, Pablo E.",
+      "orcid": "0009-0009-7223-6411"
+    }
+  ],
+  "description": "The Cohesive Knowledge Model (CKM) is an instrument for measuring the geometry of a co-occurrence landscape. Given a signed, symmetric weight matrix W over N nodes, it relaxes a Hopfield network from sampled initial states and reports how the state space distributes over the attractors reached. Its contribution is N_eff = 1/Σm_i², the inverse Simpson index over basin masses, as a convergent estimator of landscape diversity. On a finite state space attractor counts also converge, but only once the smallest basin has been sampled, and no bound over W controls when that happens; the error of N_eff is set by the basin masses, and rare basins enter it only as m². Against exact enumeration of all 2²⁰ states in three N = 20 corpora, under the uniform measure on {−1,+1}^N with 100,000 sampled states (8 Sep 2026, extraction v1), orbit counts err by up to 28% (91% at a budget of 1,000) and N_eff by at most 0.6%. Under the instrument's reference measure, on current corpora and with a single seed, N_eff errs by up to −21.8% at its default budget of 200 runs and by up to −7.0% at 1,000. Part of that error is the estimator's bias, known in closed form to first order (§4.3.1); the rest is not explained by that bias, and the dispersion across seeds was not measured for these W.",
+  "keywords": [
+    "Hopfield networks",
+    "energy landscape",
+    "basin of attraction",
+    "inverse Simpson index",
+    "diversity estimator",
+    "co-occurrence networks",
+    "knowledge modeling",
+    "Cohesive Knowledge Model (CKM)"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

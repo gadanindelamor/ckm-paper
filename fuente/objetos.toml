@@ -1,0 +1,133 @@
+# fuente/objetos.toml — migrado de docs/indice/GLOSARIO_terminos_objetos_v1.md por
+# tools/mecanismo/bootstrap_md_a_fuente.py. Una entrada por fila de tabla.
+# La prosa del .md NO está acá: queda a mano (ver el reporte de la prueba).
+
+# 14 nov 2026 (Opus 5.5), P35 de Code: la columna "en el código" de las tablas 1–3 se parte en dos.
+#   "en el código" la mide el mecanismo (de esta celda sólo toma QUÉ medir: los identificadores entre backticks);
+#   "nota" es declarada, la escribe Opus, y lleva por qué algo está o no está en el código (MECANISMO §4: lo que
+#   no se genera nunca). Hoy las dos llevan el mismo texto, copiado de la celda anterior: no se reescribió nada.
+#   Revertir: sacar la columna "nota" de columnas y la quinta celda de cada fila de las tablas 1–3.
+# 14 nov 2026 (Opus 5.5): tres filas pedidas en TASK_mecanismo_v1 (paso 5): landscape_engine en la tabla 4, y la
+#   tabla 6, términos del trabajo ("sesión" y la regla TRUST), que no son objetos del instrumento.
+
+origen = "docs/indice/GLOSARIO_terminos_objetos_v1.md"
+
+[[tabla]]
+seccion = "1. Las W — siete objetos con el mismo nombre"
+columnas = ["nombre", "una frase", "dónde se define", "en el código", "nota", "estado"]
+  [[tabla.fila]]
+  celdas = ["**W** (W_pos)", "la matriz de co-ocurrencia normalizada del corpus; el \"suelo\" simétrico", "DEFS §1 y §OP (fila `W_ij`)", "`services/corpus_service.py` la construye (`build_first_W`); su identidad es el `w_sha` (`services/w_version.py`)", "`services/corpus_service.py` la construye (`build_first_W`); su identidad es el `w_sha` (`services/w_version.py`)", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**W_eff**", "W más la deformación acumulada: lo que la dinámica ve de verdad", "DEFS §9", "`services/monitor_service.py`, `_combine_W_Delta` (recibe Δ_r, nunca Δ_r_torsion); se usa como parámetro `W_eff` en `services/coco.py`", "`services/monitor_service.py`, `_combine_W_Delta` (recibe Δ_r, nunca Δ_r_torsion); se usa como parámetro `W_eff` en `services/coco.py`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**W_λ**", "el camino entre dos W, parametrizado por λ ∈ [0,1]; sobre él se mide el margen y `se_para`", "DEFS §OP (fila \"margen, `se_para`\"); paper §4.3.2", "**no existe como identificador**: es el camino que arman los drivers del margen (`experiments/margen_exacto_14W.py`, `epsilon_del_empate_16W.py`)", "**no existe como identificador**: es el camino que arman los drivers del margen (`experiments/margen_exacto_14W.py`, `epsilon_del_empate_16W.py`)", "nombre del modelo"]
+  [[tabla.fila]]
+  celdas = ["**W_Monitor**", "la representación de W que mantiene Monitor", "DEFS §OP (v21) y Modelo Conceptual v21", "**no existe como identificador**: es la W_eff que vive en `MonitorService`", "**no existe como identificador**: es la W_eff que vive en `MonitorService`", "nombre conceptual, v21"]
+  [[tabla.fila]]
+  celdas = ["**W_COCO**", "la representación propia de COCO, que se recalcula cuando se mueve Δ", "DEFS §OP (v21)", "`services/coco.py` (en comentarios y en `D_vertical`), `services/landscape_engine.py:659`", "`services/coco.py` (en comentarios y en `D_vertical`), `services/landscape_engine.py:659`", "nombre conceptual con huella en el código"]
+  [[tabla.fila]]
+  celdas = ["**W_calibrate**", "la W sobre la que corre `calibrate` cuando se declara el umbral", "DEFS §OP (v21)", "**no existe como identificador**: `services/calibrate.py` recibe una W y la ata a su `w_sha`", "**no existe como identificador**: `services/calibrate.py` recibe una W y la ata a su `w_sha`", "nombre conceptual, v21"]
+  [[tabla.fila]]
+  celdas = ["**la W de cada rebuild**", "la W que nace en un rebuild; se distingue **por su `w_sha`**, no por su nombre", "DEFS §OP; §N (el par nombre–fecha)", "`services/w_version.py` (el sha), `services/corpus_service.py:235` (`w_sha`)", "`services/w_version.py` (el sha), `services/corpus_service.py:235` (`w_sha`)", "vigente; **es la que vuelve ambigua cualquier \"W\" sin fecha**"]
+
+[[tabla]]
+seccion = "2. Los Δ_r — tres objetos, dos dueños"
+columnas = ["nombre", "una frase", "dónde se define", "en el código", "nota", "estado"]
+  [[tabla.fila]]
+  celdas = ["**Δ_r** (familia)", "el acumulador de lo metabolizado por el campo: lo que queda como deformación", "DEFS §9 y §OP", "el docstring de `services/monitor_service.py` lo explica entero", "el docstring de `services/monitor_service.py` lo explica entero", "vigente como **nombre de familia**"]
+  [[tabla.fila]]
+  celdas = ["**Δ_r_pares**", "el Δ_r de **Monitor**: los pares declarados activos que la relajación expulsa **en todas las fases** de la órbita", "DEFS §OP (v21) y §214 (la definición que reencuadra D3)", "`services/monitor_service.py`; los pares salen de `landscape_engine.pares_por_orbita`", "`services/monitor_service.py`; los pares salen de `landscape_engine.pares_por_orbita`", "vigente; es el que entra a W_eff"]
+  [[tabla.fila]]
+  celdas = ["**Δ_r_compresiones**", "el Δ_r de **COCO**, sobre su propia representación: `Δ_r_compresiones ← α · Δ_r_compresiones`", "DEFS §12 y §OP (v21)", "`services/coco.py` (líneas 27–28, 64, 293–297)", "`services/coco.py` (líneas 27–28, 64, 293–297)", "vigente; **COCO no toca el Δ_r de Monitor**"]
+  [[tabla.fila]]
+  celdas = ["**Δ_r_torsion**", "los pares expulsados en **una** fase y sostenidos en la otra; \"paridad\" ahí es la de la fase, no la de N", "DEFS §OP (fila Δ_r_torsion, con la corrección v21) y §N", "`services/monitor_service.py` (`n_torsion`, `pares_torsion`); **no entra a W_eff**", "`services/monitor_service.py` (`n_torsion`, `pares_torsion`); **no entra a W_eff**", "vigente, y lo escribe sólo Monitor"]
+
+[[tabla]]
+seccion = "3. Las medidas"
+columnas = ["objeto", "una frase", "dónde se define", "en el código", "nota", "estado"]
+  [[tabla.fila]]
+  celdas = ["**N_eff**", "la diversidad efectiva del landscape: `1 / Σ mᵢ²` sobre masas de cuenca", "DEFS §11 y §OP", "`services/landscape_engine.py`, `count_attractors` / `_count_attractors` (devuelve N_eff por órbita, `float`, desde `dabd1ed`)", "`services/landscape_engine.py`, `count_attractors` / `_count_attractors` (devuelve N_eff por órbita, `float`, desde `dabd1ed`)", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**N_eff Simpson**", "el estimador insesgado que va **al lado** del plug-in, y **no regula**", "DEFS §OP (v21)", "`services/coco.py` (`n_eff_simpson`, `A_current_simpson`, con su causa)", "`services/coco.py` (`n_eff_simpson`, `A_current_simpson`, con su causa)", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**N_eff^vertical, D_vertical**", "la diversidad respecto del **presente vertical**, sobre W, W_Monitor o W_COCO", "DEFS §OP (v21)", "`services/landscape_engine.py:659`, `services/coco.py:814`", "`services/landscape_engine.py:659`, `services/coco.py:814`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**D_ckm**", "`1 − ln N_eff / ln N_eff0`: el cambio relativo de la diversidad", "DEFS §10 y §OP", "`services/landscape_engine.py`; lo anterior quedó como `deprecated_d_ckm`", "`services/landscape_engine.py`; lo anterior quedó como `deprecated_d_ckm`", "vigente desde la v15 (5 oct, `dabd1ed`)"]
+  [[tabla.fila]]
+  celdas = ["**A, A0**", "el conteo de atractores de antes de N_eff", "DEFS §OP (fila \"Atractores\")", "`deprecated_d_ckm` en `landscape_engine.py` y `calibrate.py`", "`deprecated_d_ckm` en `landscape_engine.py` y `calibrate.py`", "**anterior**; se conserva como traza"]
+  [[tabla.fila]]
+  celdas = ["**D_masa_cuencas**", "la misma forma de D_ckm sobre masas de cuenca, en el panel", "DEFS §OP", "`services/landscape_engine.py`, `d_masa_cuencas`; `services/monitor_service.py` lo emite", "`services/landscape_engine.py`, `d_masa_cuencas`; `services/monitor_service.py` lo emite", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**T(W)** / **`frac_neg`**", "la fracción de la energía de acoplamiento que está en tensión. **Son el mismo objeto con dos nombres**", "DEFS §OP (v21, y CRITERIOS D.2); la fórmula, en `docs/CRITERIOS_diversidad_formulacion_v1.md:423`", "**no existe como identificador**: `frac_neg` no está en `services/` ni en `iap_chatroom/` (medido el 13 nov por el generador). En drivers hay `frac_negativos` y `observed_frac_negative_undirected`, que son otros nombres", "**no existe como identificador**: `frac_neg` no está en `services/` ni en `iap_chatroom/` (medido el 13 nov por el generador). En drivers hay `frac_negativos` y `observed_frac_negative_undirected`, que son otros nombres", "declarado, **no implementado en `services/`**"]
+  [[tabla.fila]]
+  celdas = ["**ε**", "la tolerancia de la regla de empate: `2·N·u·max_i Σ_j \\|W_ij\\|`", "DEFS §4 (v21) y §OP", "`services/landscape_engine.py`, `epsilon_empate` (lo usan `calibrate`, `ckm_trust_rule`, `ckm_landscape_config`)", "`services/landscape_engine.py`, `epsilon_empate` (lo usan `calibrate`, `ckm_trust_rule`, `ckm_landscape_config`)", "vigente desde el 6 nov"]
+  [[tabla.fila]]
+  celdas = ["**margen, `se_para`**", "margen = D_ckm(λ=1) − D_ckm(λ=0) sobre W_λ; se para **si y sólo si** N_eff(W) > F(N)", "DEFS §OP (v21); paper §4.3.1–§4.3.2", "los drivers del margen en `experiments/`", "los drivers del margen en `experiments/`", "vigente; `se_para` reemplaza a \"separa\" (delamor, 4 nov)"]
+  [[tabla.fila]]
+  celdas = ["**F(N)**", "el N_eff del extremo colapsado bajo la medida de referencia; F(20) = 2,612244", "DEFS §OP (v21); paper §4.3.1 y §6.5", "demostrado por enumeración; los drivers, en `experiments/`", "demostrado por enumeración; los drivers, en `experiments/`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**κ**", "la masa de las órbitas autoconjugadas {σ, −σ}; da la cota de N_eff", "DEFS §OP (v21); paper §4.3.1", "—", "—", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**c(S), r**", "la cohesión del estado con W, y su versión relativa al peso medio", "DEFS §3 y §OP", "`services/`", "`services/`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**coercividad**", "el gradiente de resistencia al cruce de una frontera entre clusters", "DEFS §14 y §OP (`cluster_frontier_density`)", "`services/`; **un cluster de un nodo da intra = 0 y se lee como poroso** (anotado)", "`services/`; **un cluster de un nodo da intra = 0 y se lee como poroso** (anotado)", "vigente, con esa salvedad"]
+  [[tabla.fila]]
+  celdas = ["**UNKNOWN**", "la ausencia de medición: es estado **del que observa**, no un grado de la escala", "DEFS §OP (v15)", "`services/`", "`services/`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**\"no medido\"**", "lo mismo, en la suite: un skip con su motivo fechado. Un skip **no borra** lo que ese test midió antes", "DEFS (v21) y `readme/CONVENTIONS.md`", "`tests/test_seleccionar_contra_la_relajacion.py:101`", "`tests/test_seleccionar_contra_la_relajacion.py:101`", "vigente desde el texto 31 v2"]
+
+[[tabla]]
+seccion = "4. Los participantes del instrumento"
+columnas = ["objeto", "una frase", "dónde", "estado"]
+  [[tabla.fila]]
+  celdas = ["**Monitor** (`MonitorService`)", "el que mide y emite el panel; dueño de Δ_r_pares y Δ_r_torsion", "`services/monitor_service.py`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**COCO**", "el **regulador** colectivo: comprime su propia representación", "`services/coco.py`; DEFS §12", "vigente. **\"thermostat\" es el nombre anterior**, sigue en el código (incluido el parámetro `thermostat=`) y no se usa en texto nuevo"]
+  [[tabla.fila]]
+  celdas = ["**calibrate**", "el que declara el umbral: MEASURED si lo mide, DECLARED con su causa si no", "`services/calibrate.py`; DEFS §OP", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**Gatekeeper**", "un **juez** que dicta válida / no válida con fundamentos: no abre ni admite", "`services/gatekeeper_c1.py`; DEFS §N", "vigente; el nombre engaña y está declarado"]
+  [[tabla.fila]]
+  celdas = ["**Firma_CKM**", "la firma de una medición", "`services/firma_ckm.py`; `iap_chatroom/ckm_monitor.py` la llama", "vigente, corre **sólo a pedido**"]
+  [[tabla.fila]]
+  celdas = ["**la regla TRUST del CKM**", "que ninguna decisión pase por campo sin serlo; donde el dato no decide, que se vea quién decidió", "`services/ckm_trust_rule.py`; `registers/REG_regla_ckm_trust_v1.md`", "I1–I5 **propuestos**"]
+  [[tabla.fila]]
+  celdas = ["**CKMlandscapeConfig**", "la config del landscape; no lee W, recibe el sha", "`services/ckm_landscape_config.py`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**el presente vertical**", "el presente del corpus leído de una vez, no por acumulación", "DEFS (v21); `presente_vertical` en `coco.py`, `monitor_service.py`, `landscape_engine.py`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**el segmento**", "la unidad de tiempo del Monitor sobre la que se cierran los contadores", "DEFS; `services/monitor_service.py`, `services/ckm_landscape_config.py`", "vigente"]
+  [[tabla.fila]]
+  celdas = ["**el oneshot**", "una carpeta por corrida: nueva siempre, y copiada a `process/` al terminar", "`iap_chatroom/run_dir.py`", "vigente desde el 11 nov"]
+  [[tabla.fila]]
+  celdas = ["**landscape_engine**", "un solo engine, compartido: Monitor y COCO relajan por él, y los tres (Monitor, COCO, `calibrate`) muestrean y estiman con sus funciones. Es un componente, no un servicio (FICHAS, 6 oct: \"es biblioteca\")", "`services/landscape_engine.py`; paper v41.7 §4.2.3", "vigente"]
+
+[[tabla]]
+seccion = "5. Lo archivado, lo renombrado y lo que no está donde se lo busca"
+columnas = ["objeto", "qué pasó", "dónde está hoy"]
+  [[tabla.fila]]
+  celdas = ["**FabricationService**", "salió de `services/` el 5 oct (`f8e0783`); se conserva como testigo de una pérdida de memoria, y se reescribe sobre la base de MonitorService", "`process/fabrication_service.py`. **La DEFS v21 sigue citándolo en `services/`** (lo encontró el verificador de rutas hoy)"]
+  [[tabla.fila]]
+  celdas = ["**`analytics.py`**", "vive sólo offline; sus clusters **no** son stances", "DEFS §OP, \"Distinciones que no viajan\""]
+  [[tabla.fila]]
+  celdas = ["**CKMGraph**", "no está en `services/`", "—"]
+  [[tabla.fila]]
+  celdas = ["**`deprecated_d_ckm`**", "la D_ckm anterior a la v15", "`services/landscape_engine.py`, `services/calibrate.py`"]
+  [[tabla.fila]]
+  celdas = ["**OPERADOR_STOP_COCO / \"operadorstop\"**", "nombres históricos del operador de compresión de COCO", "DEFS §N"]
+  [[tabla.fila]]
+  celdas = ["**`MonitorService.stop_signal`**", "**otro objeto**, no el operador. Marcado UNKNOWN en la DEFS", "`services/monitor_service.py`; DEFS §N"]
+  [[tabla.fila]]
+  celdas = ["**`preservar_estado()`**", "el mecanismo de \"nada se pisa\"", "dentro de un driver: `iap_chatroom/tests/test_caso_serie2_caso0.py:499`, que la suite no ve"]
+  [[tabla.fila]]
+  celdas = ["**\"thermostat\"**", "el nombre anterior de COCO; sigue como identificador en el código", "`services/`; la regla de no usarlo en texto nuevo, en el proyecto"]
+  [[tabla.fila]]
+  celdas = ["**\"agregar un nodo\"**", "**Babel**: puede ser *activar* (en σ) o *incorporar* (N ± 1)", "DEFS §N"]
+
+[[tabla]]
+seccion = "6. Términos del trabajo — no son objetos del instrumento"
+columnas = ["término", "una frase", "dónde", "estado"]
+  [[tabla.fila]]
+  celdas = ["**sesión**", "Babel, cinco acepciones: la ventana de uso, la conversación, el contexto de una instancia, el entorno de cómputo y el identificador técnico (`Claude-Session`, el Codespace). Sin la acepción dicha, no se entiende", "`docs/opus/WORKFLOW_TRUST_v1.md` §9, punto 14", "vigente, Babel declarado (13 nov)"]
+  [[tabla.fila]]
+  celdas = ["**la regla TRUST**", "general hasta cierto punto; se instancia en cada caso", "`docs/opus/WORKFLOW_TRUST_v1.md` §1", "vigente (13 nov)"]

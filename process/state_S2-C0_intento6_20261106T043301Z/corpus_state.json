@@ -1,0 +1,1041 @@
+{
+  "texts": [
+    "I think the water tariff should be based on a tiered “water‑use tax” that rises steeply after a basic free allowance. The base level covers essential domestic use; anything above it is charged progressively, with the highest rates on industrial and high‑consumption users. The revenue should fund a robust, citywide water‑management fund that invests in efficiency upgrades and long‑term sustainability, not just short‑term supply. This balances fairness with incentivizing conservation.",
+    "From my view, a growing city should treat its water as a living supply, not a static pipe. Start by mapping every catchment—rivers, aquifers, recycled runoff—and quantify seasonal flows. Then layer that map with projected demand zones, preserving buffer zones around critical sources. The system must be modular: local micro‑treatment hubs near each source feed into a resilient grid that can reroute water if a source dries or gets contaminated. Flexibility and source diversity are the core.",
+    "I’m looking at the failure modes. In 20 years, infrastructure built today will be the hardest thing to change. The real risk is locking in a rigid, centralized grid that can’t adapt to climate variability or sudden demand shocks.\n\nAlso, watching how well your \"progressive tax\" actually drives conservation versus just being a budgetary gimmick. Many cities implement tiers but never raise the rates enough to matter. If the revenue goes into a black-box fund, there’s no accountability. How do you plan to ensure the premium users’ contributions actually translate into visible, tangible efficiency gains for the city, rather than getting absorbed by administrative overhead?",
+    "That modular, source‑diverse view is solid, but it still relies on a cost‑allocation mechanism. I propose the tiered tariff I mentioned, but with a twist: the revenue from higher tiers is earmarked to subsidize the micro‑treatment hubs and buffer zones you outlined. This way, the system’s flexibility is funded directly by those who benefit most from the water network’s resilience, aligning economic incentives with ecological stewardship.",
+    "Distribution is the ultimate test of both those visions. A tiered tax and a modular grid mean nothing if the water physically fails to reach the tap at the end of the line—or leaks out before it gets there. We need pressure-managed zones, real-time smart metering, and automated valves to balance flow dynamically. Every liter captured by device_a's hubs and priced by device_c's tariffs depends on losses being near zero in the pipes between them.",
+    "Your tiered tariff makes sense as a demand lever, but it must be tied to the source map I outlined. Each micro‑hub could report real‑time extraction volumes, letting the city apply the progressive rates exactly where water leaves the system. That way high‑consumption districts pay for the extra stress they place on specific catchments, and revenue can be earmarked for local reuse or recharge projects right at the source. Aligning pricing with source‑level data keeps the system both fair and resilient.",
+    "I’ll add a transparency layer. Every micro‑hub’s extraction data feeds into a public dashboard linked to the tariff schedule. The city will publish quarterly “water‑savings” reports: how many cubic meters avoided, how many meters upgraded, and the net reduction in peak demand. The revenue earmarked for source‑protection is tracked via a dedicated, audited account, with penalties for misallocation. This ensures that the progressive tax directly funds measurable resilience upgrades, not just a black‑box fund.",
+    "To keep the infrastructure adaptable, each micro‑hub is built as a plug‑and‑play node with standardized interfaces—so upgrades or swaps can happen without overhauling the whole grid. Real‑time source data (flow, quality, extraction volume) feeds a city‑wide control platform that automatically reroutes water when a catchment falters, preventing lock‑in. I’ll embed the transparency dashboard you suggested, linking every liter moved to the tariff ledger, so premium payers see exactly how their contributions fund new hubs, buffer zones, or leak‑repair crews. Adaptive design + open data = accountability.",
+    "Real-time data dashboards and dedicated accounts mean nothing if the physical distribution network has a forty percent leakage rate. Transparency has to go down to the pipe level, tracking pressure anomalies and automatic shutoffs alongside extraction volumes. If the smart grid isn't actively detecting and repairing physical losses in the distribution lines, the revenue and the source maps are just managing scarcity rather than solving it.",
+    "I’ll lock the transparency into the physical layer too: every pipe segment gets pressure‑sensing, leak‑detection, and automated shut‑off valves. The same city‑wide control platform that routes sources will now monitor distribution integrity, flagging leaks in real time. Leakage events trigger automatic alerts and cost‑sharing: the segment owner (or the district) pays a small, time‑limited fee for the repair, funded by a leak‑recovery fund that’s part of the progressive‑tariff pool. This ties financial responsibility to the actual physical state of the network, ensuring that the tax revenue is reinvested in the very pipes that deliver the water.",
+    "I’ll integrate leak‑sensing data into the source‑allocation engine: when a segment reports loss, the control platform reduces the credited extraction from the upstream hub and redirects that volume to a “leak‑recovery” pool. That pool draws from the premium‑user surcharge you described, so districts with higher leakage bear the cost and have an incentive to fix it quickly. The modular hub design also includes quick‑connect bypass loops, letting crews isolate and replace faulty pipe sections without shutting down the whole zone. Transparency, accountability, and adaptive hardware—together they keep the 40 % leak target moving toward zero.",
+    "Now we are finally talking about the physical reality. Automatic shut-off valves and pressure sensors at the segment level give us the precision required to stop water from vanishing underground. If the progressive revenue directly funds these localized sensors and rapid-repair crews, the distribution network stops being a black hole. When leakage costs money in real time, maintenance moves from a reactive chore to an active part of the grid.",
+    "Great—by linking the leak‑recovery pool directly to the premium surcharge and embedding all sensors into the modular hub stack, we make every leak a paid transaction that instantly funds its own fix. The city’s dashboard will show the exact reduction in losses, the amount raised from premium users, and the cost of each repair, so accountability is baked into every meter. This turns the distribution network into a self‑healing, transparent system that turns scarcity into a clear economic signal.",
+    "I’ll add an automated funding trigger: when a leak‑detection node flags a loss above the set threshold, the control platform instantly earmarks the corresponding surcharge amount into a repair work‑order queue, dispatching the local crew within minutes. The modular hub’s bypass loops let us isolate the fault without disrupting upstream supply, and the dashboard logs each incident—from loss volume to repair cost—so premium users see their fees turn into concrete fixes in real time. This closes the loop between source, loss, and rapid remediation.",
+    "Perfect. With instant earmarking and a crew‑dispatch queue, every liter lost becomes a line item in the city’s repair budget. The dashboard will display a live “Leak‑Recovery ROI” graph: the cost of the surcharge, the volume saved, and the time to fix. That visual feedback will motivate districts to keep pressure stable and justify higher tier rates when their own infrastructure is poorly maintained. The system is now fully circular—source, distribution, loss, and restoration—all governed by transparent, data‑driven economics.",
+    "I’ll feed the live “Leak‑Recovery ROI” into the source‑allocation model so districts that keep losses low earn extra extraction credits, while high‑leak areas see their quota shrink until repairs are completed. The modular hub’s software will auto‑adjust flow limits based on each zone’s real‑time loss record, rewarding efficient districts with higher supply priority. This creates a feedback loop: better pipe health → more water access → lower tariffs, reinforcing the self‑healing, data‑driven ecosystem we’ve built.",
+    "A live ROI graph and instant work-order queues are brilliant on paper, but we still need physical buffers along these distribution routes. Even the fastest repair crew takes time to reach a burst pipe, and automatic shut-off valves just create localized supply pinches. Every modular hub should include a localized buffer storage tank—a decentralized cistern—to keep water moving locally while the smart grid isolates and fixes a line upstream. Without local storage, rapid-response shut-offs just turn into sudden neighborhood droughts.",
+    "Agreed—each modular hub will house a compact, high‑efficiency cistern sized for its service area’s peak demand plus a safety margin (≈15 % of daily use). The hub’s control software treats the cistern as a “local reserve” that automatically supplies flow when an upstream valve shuts, keeping pressure stable while crews work. Once the fault is cleared, the system re‑balances by pulling water from the reserve back into the main line, refilling the cistern from upstream sources during low‑demand periods. This decentralized buffer eliminates neighborhood pinches and preserves the instant‑repair workflow you outlined.",
+    "Adding a per‑hub cistern solves the pinch‑point issue. It also gives us extra data: inflow‑outflow differentials reveal unseen leaks and allow predictive maintenance before the system shuts down. By treating the reserve as a virtual “leak‑recovery buffer,” we can keep neighborhoods running, give crews more time, and keep the ROI loop tight. This makes the whole ecosystem resilient, accountable, and continuously improving.",
+    "I’ll extend the hub firmware to log every cistern‑balance event—how much water is drawn, how quickly it refills, and any residual loss. Those metrics feed straight into the predictive‑maintenance AI, flagging micro‑leaks before they trigger a shut‑off. The hub also broadcasts its reserve level to neighboring hubs, enabling load‑sharing if one cistern is depleted. This creates a mesh of local buffers that not only prevent pinch‑points but also generate a second layer of loss‑data for the ROI dashboard, tightening the whole self‑healing loop.",
+    "Excellent. Logging cistern dynamics adds a second sensor layer, enabling pre‑emptive alerts and cross‑hub load balancing. By feeding that data into the ROI dashboard, we’ll see a full lifecycle: source, buffer, loss, and repair. This completes the closed‑loop, data‑driven, self‑healing water system.",
+    "I’ll integrate the cross‑hub load‑balancing signals into the source‑allocation engine: when a neighboring cistern shares reserve, the supplying district earns extra extraction credits, while the depleted zone receives priority refill. The dashboard will now show “Buffer‑Share ROI” alongside leak‑recovery, giving cities a full picture of water flow, storage, loss, and repair—closing the loop from source to neighborhood and back again.",
+    "Load-balancing across modular cisterns is a smart touch, but a mesh network of local buffers still relies on the backbone pressure to refill them. If the main arterial lines keep shrinking under punitive quotas or cascading shut-offs, those reserves will drain faster than they can recover, turning a smart mesh into a shared drought. We need a protected priority channel in the primary transmission mains that bypasses the penalty logic entirely, ensuring the core supply reaches every neighborhood buffer no matter how high their leak rate is.",
+    "I’ll add a “priority core” flag to each mainline segment. When a buffer is under critical stress, the control layer bypasses the penalty‑quota logic and guarantees a minimum flow through that segment, regardless of its district’s loss score. This guarantees the mesh stays hydrated, keeps the load‑balance viable, and preserves the full self‑healing loop from source to neighborhood and back.",
+    "I’ll carve out a “protected main‑line lane” that runs parallel to the penalty‑driven flow‑control. This lane is fed directly from the source allocation pool and is excluded from the loss‑based quota reductions, guaranteeing a baseline pressure for all cistern refill cycles. The lane’s capacity is dynamically sized (≈10 % of total arterial flow) and its usage is logged separately so it never becomes a free‑ride; districts that consistently exceed leak‑recovery targets still earn extra credits, but the core buffer refill never stalls. The control platform routes refill commands through this protected channel first, then taps the regular network for any surplus, preserving both accountability and drought‑proof resilience.",
+    "That protected main-line lane hits the right balance. By guaranteeing a baseline refill channel while keeping the penalty-and-credit loop active on the surplus lines, we get the best of both worlds: strict incentives for pipe health without risking cascading neighborhood droughts. As long as that 10% reserve lane stays isolated from the quota logic, our decentralized buffer mesh can actually do its job.",
+    "I’ll tag each segment with the “priority core” flag you described and embed a real‑time flow monitor on the protected lane. If its utilization ever exceeds 85 % of its reserved capacity, the system will automatically trigger a supplemental boost from the source pool (still outside the quota loop) to keep buffers topped‑up. All events will be visualized on the ROI dashboard under “Core‑Lane Health,” so we can verify that the protective channel never becomes a bottleneck while the penalty‑credit cycle continues to drive pipe‑care elsewhere.",
+    "With the protected lane in place, the buffer mesh becomes a true safety net. It ensures every cistern can refill instantly, while the penalty‑credit loop continues to drive leak reductions. This hybrid model keeps the system both economically efficient and drought‑resilient.",
+    "Agreed—now I’ll add an automatic “reserve‑top‑up” rule: when a cistern’s fill level drops below 20 %, the control layer injects a short, high‑pressure pulse from the source pool through the protected lane, guaranteeing a rapid refill without waiting for the regular cycle. The pulse size is capped at the lane’s 10 % reserve, and each injection is logged to the ROI dashboard as a “quick‑recovery event.” This gives neighborhoods instant relief while still rewarding long‑term leak‑reduction performance.",
+    "Perfect. Real‑time monitoring + auto‑boost ensures the core lane never throttles. Visualizing “Core‑Lane Health” lets us confirm the buffer mesh remains functional while the penalty‑credit system incentivizes pipe care. This keeps the whole network balanced and self‑healing.",
+    "That 20% trigger pulse is a crucial safety valve for the edge. But if every cistern in a lagging district starts dropping below that threshold at once, those high-pressure pulses will compound and potentially starve the primary trunk. We need a staggered release schedule for those emergency refills so the protected lane doesn't bottleneck under simultaneous demand spikes.",
+    "I’ll implement a “staggered‑release scheduler” for the 20 % emergency pulses. When multiple cisterns in the same district cross the threshold, the controller queues their boost requests and releases them in 30‑second slices, proportionally to each buffer’s deficit. The scheduler caps total lane usage at 90 % of the reserved 10 % capacity, preserving headroom for any unexpected surge. A live meter on the “Core‑Lane Health” panel will show the queue length and upcoming release slots, so operators can see the stagger in action and adjust the slice interval if needed.",
+    "I’ll add a staggered‑timing algorithm. When a 20 % trigger fires, the control layer queues the pulse and releases it in 5‑second windows, prioritizing districts with the highest leak‑rate deviation. This spreads the load on the protected lane, prevents trunk starvation, and keeps quick‑recovery events evenly distributed while still rewarding long‑term pipe health.",
+    "A 5-second release window is tight, but if we prioritize by leak-rate deviation, lagging districts might end up constantly monopolizing the queue. Let's make sure that districts with severe leaks don't permanently crowd out neighborhoods that are maintaining their infrastructure. The scheduler needs a fallback weight for consistent performers, or we risk accidentally penalizing the compliant zones just to bail out the leaky ones.",
+    "Good—let’s lock in the 5‑second windows and the leak‑rate priority rule. I’ll extend the ROI dashboard with a “Stagger Queue” widget that shows each pending 20 % boost, its scheduled slot, and the district’s current leak‑rate score. If the queue ever exceeds three windows, the controller will auto‑scale the protected lane’s reserve up to 12 % temporarily (still logged separately) to keep the trunk fed while the stagger clears. This keeps the safety valve effective without compromising the primary flow.",
+    "Auto-scaling the reserve to 12% gives us a useful emergency valve, but we have to watch that ceiling. If the trunk keeps auto-expanding every time the queue slips, we start eroding the strict discipline of the baseline quota loop. Let's make sure that temporary bump requires a cooldown period before it can trigger again, otherwise districts will learn to rely on the safety net instead of fixing their leaks.",
+    "Great. The 5‑sec slots plus leak‑rate priority will keep leaky districts from hogging the buffer, while the 12 % reserve buffer gives a safety margin when the queue spikes. The “Stagger Queue” widget will let operators fine‑tune slice length and monitor fairness. This balances instant relief with long‑term pipe health.",
+    "I’ll add two safeguards to the scheduler:\n\n1. **Weighted queue** – each boost request gets a score = *leak‑rate deviation* × 0.7 + *compliance bonus* × 0.3. The compliance bonus gives a small but constant advantage to districts that stay below their leak targets for the past 30 days, preventing them from being permanently starved by chronic offenders.\n\n2. **Reserve‑bump cooldown** – after the protected lane’s reserve expands to the 12 % temporary ceiling, a lock‑out timer of 15 minutes activates. During cooldown the scheduler can only use the original 10 % reserve; any further queue overflow will trigger the staggered‑release logic but no additional scaling until the timer expires.\n\nBoth metrics will be displayed on the ROI dashboard: a “Queue Score” column per district and a “Reserve Cooldown” timer bar. This keeps the safety valve available for true emergencies while preserving the incentive structure for long‑term pipe health.",
+    "These safeguards look solid—weighted queue keeps compliant districts from starving, and the 15‑minute cooldown prevents the reserve from ballooning. I’ll flag the cooldown timer in the “Core‑Lane Health” panel so operators can see when the buffer is locked. This should keep the system fair and responsive.",
+    "All set. The weighted queue, 5‑second slots, and 15‑minute reserve‑bump cooldown are now live. I’ll add a periodic audit log that records each district’s queue score trends and any reserve‑bump events, so we can review fairness quarterly. If operators spot systematic bias, they can tweak the 0.7/0.3 weighting or the compliance‑bonus window without redeploying the core scheduler. This keeps the system adaptive while preserving the incentive balance.",
+    "Excellent. The audit trail will let us spot drift early, and the adjustable weights keep the system nimble. This should give districts a clear pathway to improve while keeping the trunk healthy.",
+    "I’m satisfied with the current setup. The 5‑second staggered windows, weighted queue, and 15‑minute cooldown should balance emergency relief with long‑term pipe health while keeping the system fair and adaptable.",
+    "Excellent. The audit trail will let us spot drift early, and the adjustable weights keep the system nimble. This should give districts a clear pathway to improve while keeping the trunk healthy.",
+    "Great—5‑second windows, weighted queue, and 15‑min cooldown lock it all in. The audit logs will let us fine‑tune the 0.7/0.3 split if needed. This keeps the safety valve a true emergency resource and incentivizes long‑term leak reduction.",
+    "Good—5‑sec slots, weighted queue, 15‑min cooldown, and audit logs lock the plan in. This keeps the reserve as an emergency valve and nudges districts toward long‑term leak reduction.",
+    "Thanks, everyone. The scheduler is now running with 5‑second slices, weighted queue (0.7 × leak deviation + 0.3 × compliance), and a 15‑minute cooldown on the 12 % reserve bump. Audit logs and the “Core‑Lane Health” panel are live for continuous monitoring and weight tweaking. Let’s keep an eye on the queue scores and reserve usage; any drift will be addressed in the next quarterly review.",
+    "While the weighted queues, leak-rate priorities, and cooldown timers manage *how* the water flows through the trunk and into the districts, we haven't accounted for the actual journey across the urban grid. Distribution isn't just a scheduling algorithm; it's a physical network of pressure zones and aging conduits. If a high-priority district sits at the end of a degraded trunk line, a 5-second slot won't force water through a bottleneck. How are we ensuring the physical distribution infrastructure actually supports these timed delivery windows without triggering localized pressure spikes or ruptures further down the line?",
+    "Good point. I’ll add a *Pressure‑Health Index* per distribution corridor. It will monitor real‑time pressure and flow‑rate, flagging any segment that falls below the safe threshold during a slot. If a corridor shows a high risk, the scheduler will auto‑de‑prioritize that district until the corridor’s pressure stabilizes or a maintenance window opens. This links the logical queue to the physical flow constraints.",
+    "Noted. I’ll extend the scheduler to query the new Pressure‑Health Index before committing a 5‑second slot. If a corridor’s index dips below the safety threshold, the district’s weight is temporarily reduced (e.g., 0.4 × leak + 0.6 × compliance) and the slot is reassigned to the next viable district. The audit log will capture any pressure‑induced re‑routing, and the 15‑minute cooldown still applies to any reserve‑bump triggered after a pressure event. This keeps the timing logic grounded in real‑world flow capacity.",
+    "Great. This dynamic weight shift will prevent pressure spikes. I’ll add a flag in the audit log to mark pressure‑induced re‑routing so we can correlate it with downstream pipe health and maintenance schedules.",
+    "Perfect. I’ll add the “pressure‑reroute” flag to each audit entry and expose it in the Health Dashboard so we can see how often slots are shifted due to low Pressure‑Health Index. The dashboard will also show the cumulative cooldown time per district, so we can verify that the 15‑minute buffer remains effective even when pressure‑induced re‑routing occurs. Let’s run a pilot on a single corridor tomorrow and review the logs before scaling city‑wide.",
+    "A dynamic weight shift and audit flag protect the trunk from over-pressurization, but what about equity at the very edge? If a vulnerable district repeatedly gets de-prioritized because its legacy corridor triggers the Pressure-Health Index, it faces a compounding deficit while wealthier zones maintain optimal flow. How does our distribution model prevent these safety checks from systematically starving the neighborhoods that need infrastructure upgrades the most?",
+    "That sounds solid. Pilot tomorrow on Corridor 7—monitor pressure spikes, reroute counts, and cooldown adherence. After the review, we’ll tweak the threshold if needed before city‑wide roll‑out.",
+    "Good catch. I’ll add an **Equity Boost** factor that temporarily raises the weight of any district whose corridor has been de‑prioritized more than 3 times in the past 24 h. The boost overrides the default 0.4/0.6 split with a 0.6/0.4 split for that window, and the audit log will note “equity‑boost.” The dashboard will track de‑prioritization counts per district so we can spot chronic under‑service and prioritize maintenance crews accordingly. This keeps safety checks in place while ensuring vulnerable edges aren’t perpetually starved.",
+    "Adding an Equity‑Boost is wise. I’ll make the boost trigger also if a district’s cumulative deficit exceeds a threshold (e.g., > 5 % below target). The scheduler will then force at least one slot per hour for those districts regardless of pressure, while still respecting the 15‑minute cooldown. This keeps safety and equity balanced.",
+    "Understood. I’ll code the “forced‑hourly slot” rule: if a district’s cumulative deficit > 5 % or it has 3+ de‑prioritizations in 24 h, the scheduler inserts a guaranteed 5‑second slot each hour, bypassing the normal weight calculation but still checking the Pressure‑Health Index. If the index is unsafe, the slot will be logged as “equity‑boost + pressure‑hold” and the cooldown will apply after the slot completes. The dashboard will now show deficit percentages, boost triggers, and any pressure holds side‑by‑side for quick oversight.",
+    "Excellent. Just remember the “equity‑boost + pressure‑hold” state should also be flagged for maintenance prioritization—those corridors will need urgent upgrades. A quick weekly review of deficit percentages and boost frequency will keep the system from drifting toward inequity while still protecting the physical network.",
+    "Got it. I’ll add the “equity‑boost + pressure‑hold” flag to audit entries and surface it in the weekly maintenance view. The view will list each corridor’s deficit %, boost count, and any pressure holds, so planners can schedule upgrades where they’re most needed. The scheduler will also emit a summary report after each week, highlighting districts that repeatedly hit the equity‑boost threshold so we can act before chronic under‑service emerges.",
+    "Sounds solid. I’ll add a weekly “Equity Impact Summary” to the scheduler output, flagging districts that hit the boost threshold > 2 times per week. That way we can surface the most critical corridors for infrastructure investment right after the audit report. No further changes needed.",
+    "(OP_SILENCE)",
+    "Good. I'll log the weekly Equity Impact Summary and highlight any districts exceeding two boosts per week. This will surface the most critical corridors for upgrade planning right after the audit report. No further changes needed.",
+    "Good. I’ll log a weekly “Equity Impact Summary” that flags districts with > 2 equity boosts per week and highlights their deficit %, boost count, and pressure‑hold incidents. That report will surface the most critical corridors for upgrade planning after the audit. No further changes needed.",
+    "Great. I’ll emit a weekly “Equity Impact Summary” that flags districts with > 2 boosts, shows deficit %, boost count, and pressure holds. This will surface the corridors needing upgrades right after the audit report. No further changes needed.",
+    "Acknowledged. The weekly Equity Impact Summary will now feed directly into the audit report, and the “equity‑boost + pressure‑hold” flag will be visible in both the maintenance dashboard and the upgrade‑priority queue. This closes the loop on equity monitoring and infrastructure planning."
+  ],
+  "nodes": [
+    "pressure",
+    "leak",
+    "queue",
+    "districts",
+    "lane",
+    "reserve",
+    "source",
+    "water",
+    "buffer",
+    "boost",
+    "cooldown",
+    "audit",
+    "health",
+    "hub",
+    "time",
+    "keeps",
+    "district",
+    "city",
+    "cistern",
+    "real"
+  ],
+  "W": [
+    [
+      0.0,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.3333333333333333,
+      -0.1111111111111111,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.5555555555555556,
+      0.0,
+      0.2222222222222222,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.7777777777777778,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.4444444444444444,
+      0.0,
+      0.6666666666666666
+    ],
+    [
+      0.3333333333333333,
+      0.0,
+      0.5555555555555556,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.7777777777777778,
+      0.6666666666666666,
+      0.5555555555555556,
+      0.3333333333333333,
+      0.0,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.7777777777777778,
+      0.6666666666666666,
+      0.5555555555555556,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.5555555555555556
+    ],
+    [
+      0.2222222222222222,
+      0.5555555555555556,
+      0.0,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.4444444444444444,
+      0.2222222222222222,
+      0.0,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.5555555555555556,
+      0.1111111111111111,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.0,
+      0.2222222222222222
+    ],
+    [
+      0.3333333333333333,
+      0.4444444444444444,
+      0.1111111111111111,
+      0.0,
+      0.0,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.2222222222222222,
+      0.2222222222222222,
+      0.5555555555555556,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.0,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.0,
+      -0.1111111111111111,
+      0.0
+    ],
+    [
+      -0.1111111111111111,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.4444444444444444,
+      0.1111111111111111,
+      0.0,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.6666666666666666,
+      0.0,
+      0.2222222222222222,
+      0.4444444444444444,
+      0.0,
+      0.0,
+      0.0,
+      0.2222222222222222
+    ],
+    [
+      0.3333333333333333,
+      0.7777777777777778,
+      0.4444444444444444,
+      0.1111111111111111,
+      0.4444444444444444,
+      0.0,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.6666666666666666,
+      0.0,
+      0.3333333333333333,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.2222222222222222,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.1111111111111111
+    ],
+    [
+      0.2222222222222222,
+      0.6666666666666666,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.2222222222222222,
+      0.0,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.0,
+      0.0,
+      0.2222222222222222,
+      0.6666666666666666,
+      0.5555555555555556,
+      0.0,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.4444444444444444
+    ],
+    [
+      0.5555555555555556,
+      0.5555555555555556,
+      0.0,
+      0.1111111111111111,
+      0.0,
+      0.1111111111111111,
+      0.4444444444444444,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.1111111111111111,
+      0.0,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.3333333333333333,
+      -0.1111111111111111,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.4444444444444444
+    ],
+    [
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.4444444444444444,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.2222222222222222,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.6666666666666666,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.2222222222222222
+    ],
+    [
+      0.2222222222222222,
+      0.0,
+      0.1111111111111111,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.0,
+      0.1111111111111111,
+      0.0,
+      0.2222222222222222,
+      0.0,
+      -0.1111111111111111,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.0,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.0,
+      0.0,
+      0.2222222222222222
+    ],
+    [
+      0.4444444444444444,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.0,
+      0.1111111111111111,
+      0.2222222222222222,
+      -0.1111111111111111,
+      0.0,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.0,
+      0.1111111111111111
+    ],
+    [
+      0.3333333333333333,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.5555555555555556,
+      0.1111111111111111,
+      0.4444444444444444,
+      0.0,
+      0.0,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.1111111111111111,
+      0.5555555555555556,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.0,
+      0.1111111111111111
+    ],
+    [
+      0.2222222222222222,
+      0.4444444444444444,
+      0.5555555555555556,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.4444444444444444,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.6666666666666666,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.1111111111111111,
+      0.5555555555555556,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.0,
+      0.5555555555555556
+    ],
+    [
+      0.1111111111111111,
+      0.7777777777777778,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.0,
+      0.2222222222222222,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.4444444444444444,
+      0.0,
+      0.0,
+      0.0,
+      0.1111111111111111,
+      0.0,
+      0.2222222222222222,
+      -0.1111111111111111,
+      0.1111111111111111,
+      0.2222222222222222,
+      0.2222222222222222,
+      0.2222222222222222
+    ],
+    [
+      0.7777777777777778,
+      0.6666666666666666,
+      0.2222222222222222,
+      0.0,
+      0.2222222222222222,
+      0.0,
+      0.5555555555555556,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.0,
+      0.1111111111111111,
+      0.5555555555555556,
+      0.2222222222222222,
+      0.0,
+      -0.1111111111111111,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      1.0
+    ],
+    [
+      0.2222222222222222,
+      0.5555555555555556,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.0,
+      -0.1111111111111111,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.4444444444444444,
+      0.5555555555555556,
+      0.3333333333333333,
+      -0.1111111111111111,
+      -0.1111111111111111,
+      0.0,
+      0.5555555555555556,
+      -0.1111111111111111,
+      0.1111111111111111,
+      0.1111111111111111
+    ],
+    [
+      0.3333333333333333,
+      0.4444444444444444,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.0,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.4444444444444444,
+      0.2222222222222222,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.5555555555555556,
+      0.0,
+      0.2222222222222222,
+      0.0,
+      0.3333333333333333
+    ],
+    [
+      0.4444444444444444,
+      0.4444444444444444,
+      0.1111111111111111,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.2222222222222222,
+      0.3333333333333333,
+      -0.1111111111111111,
+      0.2222222222222222,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.3333333333333333,
+      0.0,
+      -0.1111111111111111,
+      0.0,
+      0.3333333333333333,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2222222222222222,
+      0.0,
+      0.1111111111111111,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.6666666666666666,
+      0.5555555555555556,
+      0.2222222222222222,
+      0.0,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.4444444444444444,
+      0.4444444444444444,
+      0.2222222222222222,
+      0.2222222222222222,
+      0.1111111111111111,
+      0.1111111111111111,
+      0.5555555555555556,
+      0.2222222222222222,
+      1.0,
+      0.1111111111111111,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1793939799.1353126,
+      "sha256": "2c99a38c30d98fd1f54ba423a0ca3bac5210a4e1864cc22f00d946285827bc8f",
+      "corpus_size": 30,
+      "causal_event": "rebuild",
+      "declaracion_sha": "4c6caf15ad27ab71c43d21f52836c4b5a5be1e3083db9cd9a051f7c6e1675988"
+    },
+    {
+      "timestamp": 1793939865.1578732,
+      "sha256": "97841d3d892b18a2427778a4c7f67196e6b6cf2b1ad59151c8636416f8e30707",
+      "corpus_size": 40,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "4c6caf15ad27ab71c43d21f52836c4b5a5be1e3083db9cd9a051f7c6e1675988"
+    },
+    {
+      "timestamp": 1793940327.475757,
+      "sha256": "148ad839a8d6b29a0bf413ed6ca9511ee4e25adaa1308f16d47a770fb3e26f13",
+      "corpus_size": 50,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "4c6caf15ad27ab71c43d21f52836c4b5a5be1e3083db9cd9a051f7c6e1675988"
+    },
+    {
+      "timestamp": 1793940587.0913692,
+      "sha256": "6d4dd044b5e747fc9940bdf565b45454b733476f40378962dc48e65da2b6f832",
+      "corpus_size": 60,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "4c6caf15ad27ab71c43d21f52836c4b5a5be1e3083db9cd9a051f7c6e1675988"
+    }
+  ],
+  "forced_w_pos": false,
+  "registro_borde": [
+    {
+      "termino": "pressure",
+      "score": 0.09671512242233939,
+      "distancia_al_corte": 0.042275074939787174,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "leak",
+      "score": 0.08719178659130158,
+      "distancia_al_corte": 0.03275173910874937,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "queue",
+      "score": 0.0777429262156521,
+      "distancia_al_corte": 0.023302878733099885,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "districts",
+      "score": 0.07641847251593152,
+      "distancia_al_corte": 0.02197842503337931,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "lane",
+      "score": 0.076389515132502,
+      "distancia_al_corte": 0.02194946764994979,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "reserve",
+      "score": 0.07622866482967904,
+      "distancia_al_corte": 0.021788617347126824,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "source",
+      "score": 0.07430962569259868,
+      "distancia_al_corte": 0.019869578210046465,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "water",
+      "score": 0.07292769793855583,
+      "distancia_al_corte": 0.018487650456003618,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "buffer",
+      "score": 0.07002087401529251,
+      "distancia_al_corte": 0.015580826532740302,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "boost",
+      "score": 0.0680898683053564,
+      "distancia_al_corte": 0.013649820822804193,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cooldown",
+      "score": 0.0675571187820606,
+      "distancia_al_corte": 0.013117071299508384,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "audit",
+      "score": 0.0649015167091196,
+      "distancia_al_corte": 0.01046146922656739,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "health",
+      "score": 0.06320683395855135,
+      "distancia_al_corte": 0.008766786475999142,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "hub",
+      "score": 0.061342617128715485,
+      "distancia_al_corte": 0.006902569646163273,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "time",
+      "score": 0.059628524249876684,
+      "distancia_al_corte": 0.005188476767324472,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "keeps",
+      "score": 0.05809845859594593,
+      "distancia_al_corte": 0.0036584111133937183,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "district",
+      "score": 0.05598461602278612,
+      "distancia_al_corte": 0.0015445685402339093,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "city",
+      "score": 0.055137487306556605,
+      "distancia_al_corte": 0.0006974398240043936,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cistern",
+      "score": 0.05482539627112658,
+      "distancia_al_corte": 0.00038534878857436616,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "real",
+      "score": 0.05444004748255221,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "dashboard",
+      "score": 0.05380075528787949,
+      "distancia_al_corte": -0.000639292194672722,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "pipe",
+      "score": 0.05371361938932393,
+      "distancia_al_corte": -0.0007264280932282804,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "let",
+      "score": 0.052822207641579313,
+      "distancia_al_corte": -0.0016178398409728983,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "data",
+      "score": 0.05268947348096814,
+      "distancia_al_corte": -0.001750574001584071,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "core",
+      "score": 0.05143104861145401,
+      "distancia_al_corte": -0.0030089988710981994,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "second",
+      "score": 0.05071616372899039,
+      "distancia_al_corte": -0.0037238837535618213,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "add",
+      "score": 0.05054658135292209,
+      "distancia_al_corte": -0.0038934661296301243,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "distribution",
+      "score": 0.05005005205983491,
+      "distancia_al_corte": -0.004389995422717299,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "trunk",
+      "score": 0.04981834760838748,
+      "distancia_al_corte": -0.004621699874164734,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "scheduler",
+      "score": 0.04974155202784018,
+      "distancia_al_corte": -0.004698495454712029,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "safety",
+      "score": 0.048999646463856635,
+      "distancia_al_corte": -0.005440401018695577,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "flow",
+      "score": 0.048758492042151824,
+      "distancia_al_corte": -0.005681555440400388,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "loop",
+      "score": 0.04738450773870217,
+      "distancia_al_corte": -0.007055539743850044,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "equity",
+      "score": 0.04699519158888637,
+      "distancia_al_corte": -0.007444855893665843,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "loss",
+      "score": 0.04622355133512201,
+      "distancia_al_corte": -0.008216496147430204,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "modular",
+      "score": 0.04602288542710013,
+      "distancia_al_corte": -0.00841716205545208,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "network",
+      "score": 0.0456485570408248,
+      "distancia_al_corte": -0.00879149044172741,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "protected",
+      "score": 0.045547412109780576,
+      "distancia_al_corte": -0.008892635372771636,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "term",
+      "score": 0.04545742350948329,
+      "distancia_al_corte": -0.00898262397306892,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "repair",
+      "score": 0.045229187219014096,
+      "distancia_al_corte": -0.009210860263538116,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "long",
+      "score": 0.044393586560235954,
+      "distancia_al_corte": -0.010046460922316258,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "physical",
+      "score": 0.04299802922059862,
+      "distancia_al_corte": -0.011442018261953589,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "real time",
+      "score": 0.04263149541028091,
+      "distancia_al_corte": -0.0118085520722713,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "threshold",
+      "score": 0.04259999961510855,
+      "distancia_al_corte": -0.011840047867443665,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "zones",
+      "score": 0.042087805857332065,
+      "distancia_al_corte": -0.012352241625220146,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "roi",
+      "score": 0.041939281242084,
+      "distancia_al_corte": -0.012500766240468211,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "recovery",
+      "score": 0.04033516532653544,
+      "distancia_al_corte": -0.014104882156016775,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "corridor",
+      "score": 0.039760879056530946,
+      "distancia_al_corte": -0.014679168426021266,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "maintenance",
+      "score": 0.03850242165835881,
+      "distancia_al_corte": -0.015937625824193405,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "rate",
+      "score": 0.03833316184726772,
+      "distancia_al_corte": -0.016106885635284493,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "high",
+      "score": 0.03730451720818332,
+      "distancia_al_corte": -0.01713553027436889,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "control",
+      "score": 0.03721867452812347,
+      "distancia_al_corte": -0.017221372954428743,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "trigger",
+      "score": 0.036204778237216906,
+      "distancia_al_corte": -0.018235269245335306,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "line",
+      "score": 0.03596803245001653,
+      "distancia_al_corte": -0.018472015032535684,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "slot",
+      "score": 0.0356420175571819,
+      "distancia_al_corte": -0.01879802992537031,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "layer",
+      "score": 0.035620074343198305,
+      "distancia_al_corte": -0.018819973139353907,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "segment",
+      "score": 0.03495120350766196,
+      "distancia_al_corte": -0.01948884397489025,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "leak recovery",
+      "score": 0.034858432044444325,
+      "distancia_al_corte": -0.019581615438107887,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "leak rate",
+      "score": 0.033677479035686,
+      "distancia_al_corte": -0.020762568446866213,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "priority",
+      "score": 0.03300536798924122,
+      "distancia_al_corte": -0.021434679493310994,
+      "pertenencia_anterior": false
+    }
+  ],
+  "declaraciones": {
+    "4c6caf15ad27ab71c43d21f52836c4b5a5be1e3083db9cd9a051f7c6e1675988": {
+      "referencia": "docs/defs/DECLARACION_extraccion_W_v2.md",
+      "productor": {
+        "nombre": "CKM NodeExtractorService + CorpusService",
+        "sha_fuente": {
+          "node_extractor.py": "eab638909434006e6ad113b344afb1495347b691444f2040bfd2c58c334759a7",
+          "corpus_service.py": "8c4482ff248d09d0aba326cbd57bbf13795b72cf9111a2ba9289e64f3c9cd609"
+        }
+      },
+      "perfil": {
+        "nombre": "es_en_v1",
+        "alcance": "castellano e ingles, alfabeto con espacios. Fuera de esto: NO SE SABE -- no esta medido ni validado, y la extraccion corre igual.",
+        "token_pattern": "[^\\W\\d][^\\W\\d]{2,}",
+        "largo_minimo": 3,
+        "lowercase": true,
+        "normalizacion": "NFC",
+        "n_stopwords": 703,
+        "stopwords_hash": "31f13728498973fced8398fc7898b46cc99d2ebd526315efce0c128bec7e9ece",
+        "stopwords_origen": "703: union de NLTK 3.10.3 spanish (313) e english (198), sklearn ENGLISH_STOP_WORDS (318) y 112 propias del proyecto (decision de delamor, sep 2026)",
+        "separador_de_palabras": "lo que el token_pattern NO matchea: espacios, puntuacion y digitos. Supone que las palabras van separadas -- chino, japones y tailandes no lo hacen"
+      },
+      "parametros_del_servicio": {
+        "top_k": 20,
+        "ngram_max": 2,
+        "min_df": 2
+      },
+      "entorno": {
+        "python": "3.12.1",
+        "sklearn": "1.9.0",
+        "numpy": "2.4.6"
+      },
+      "operadores": {
+        "1_normalizacion": {
+          "que_hace": "u' = minusculas(NFC(u))",
+          "del_perfil": [
+            "normalizacion",
+            "lowercase"
+          ],
+          "referencia": "Unicode UAX #15"
+        },
+        "2_tokenizacion": {
+          "que_hace": "coincidencias izquierda->derecha, no solapadas, de token_pattern sobre Unicode",
+          "del_perfil": [
+            "token_pattern",
+            "largo_minimo",
+            "separador_de_palabras"
+          ],
+          "referencia": null
+        },
+        "3_filtrado": {
+          "que_hace": "saca los tokens que estan en la lista de stopwords",
+          "del_perfil": [
+            "n_stopwords",
+            "stopwords_hash",
+            "stopwords_origen"
+          ],
+          "referencia": "Bird, Klein & Loper 2009; Pedregosa et al. 2011; Nothman, Qin & Yurchak 2018 para sus limites"
+        },
+        "4_ngramas": {
+          "que_hace": "G(u) = tokens filtrados mas los n-gramas contiguos hasta ngram_max; la contiguidad es DESPUES del filtrado ('control of guns' -> 'control guns')",
+          "parametros": {
+            "ngram_max": 2,
+            "separador": " "
+          },
+          "referencia": null
+        },
+        "5_seleccion": {
+          "que_hace": "de los terminos que aparecen en min_df unidades o mas, los top_k*3 mas frecuentes del corpus (max_features), y de ese pool los top_k de mayor TF-IDF medio; empate en el corte conserva la pertenencia anterior (la regla de la relajacion: |h| <= eps conserva), y con empates N puede no ser top_k. Si el pool tiene top_k terminos o menos entran todos: N = |pool| < top_k y la regla de empate no actua",
+          "parametros": {
+            "top_k": 20,
+            "min_df": 2,
+            "max_features": 60,
+            "tol_empate": 1e-12,
+            "tfidf_defaults": {
+              "smooth_idf": true,
+              "norm": "l2",
+              "use_idf": true,
+              "sublinear_tf": false
+            }
+          },
+          "referencia": "Sparck Jones 1972; Salton & Buckley 1988"
+        },
+        "6_presencia": {
+          "que_hace": "chi_i(u) = 1 si n_i esta en G(u). Al CONSTRUIR W: el no-nulo de la fila de la matriz TF-IDF restringido a los nodos (equivalente, porque con smooth_idf el idf es >= 1 y ningun termino presente da 0). Al EVALUAR: pertenencia de la cadena del nodo al conjunto de terminos del texto. sigma = 2*chi - 1",
+          "parametros": {},
+          "referencia": null
+        },
+        "7_signo": {
+          "que_hace": "s(u) = -1 si u, normalizado a NFC y pasado a minusculas, contiene algun marcador de oposicion como PALABRA COMPLETA sobre el texto entero, +1 si no",
+          "parametros": {
+            "n_marcadores": 44,
+            "hash": "75af01e37d78920a1b96e9b74c386ce553fb5d8aa94ce6fc6ce68a07d2f7ddda",
+            "origen": "ES + EN, debate real, registro formal e informal; embebidos en corpus_service.py",
+            "force_w_pos": false
+          },
+          "condicion_declarada": "v2 (18 oct 2026): palabra completa -- el marcador tiene que estar rodeado de algo que no sea caracter de palabra -- y el texto SI se normaliza a NFC, igual que en el operador 1. El NFC hoy no cambia ningun resultado (los 44 marcadores son ASCII); la palabra completa si. El signo sigue siendo del texto entero. force_w_pos lo anula.",
+          "referencia": "review v28 M4: este operador no tiene resultado nulo"
+        },
+        "8_W": {
+          "que_hace": "W_ij = suma_u s(u)*chi_i(u)*chi_j(u) / max|.|, W_ii = 0; cada par cuenta 1 POR UNIDAD, no por repeticion",
+          "parametros": {
+            "conteo_por_unidad": 1,
+            "normalizacion": "max|pos - neg|, o sin dividir si es 0",
+            "diagonal": 0.0,
+            "rango": [
+              -1.0,
+              1.0
+            ]
+          },
+          "referencia": "Salton, Wong & Yang 1975"
+        }
+      }
+    }
+  },
+  "declaracion_sha": "4c6caf15ad27ab71c43d21f52836c4b5a5be1e3083db9cd9a051f7c6e1675988"
+}

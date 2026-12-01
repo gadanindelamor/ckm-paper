@@ -1,0 +1,1021 @@
+{
+  "texts": [
+    "CKM is a formal model for knowledge graph dynamics in multi-agent systems.",
+    "W is a symmetric co-occurrence weight matrix encoding structural memory.",
+    "Delta is an asymmetric directional dependency matrix encoding inference orientation.",
+    "The cohesion measure c(S) equals the mean of W_ij times sigma_i times sigma_j over all pairs.",
+    "W and Delta must be kept strictly separate. Mixing them destroys attractor recovery.",
+    "The gatekeeper R15 applies four simultaneous orthogonal conditions: C1 C2 C3 C4.",
+    "C3 is the M.M criterion: MENTIRIIS MORIERIS. A node that lies about its dependencies fails.",
+    "Hopfield relaxation finds attractor states by minimizing the energy function over W.",
+    "D_ckm measures change in attractor diversity relative to baseline A0.",
+    "Negative D_ckm means the field gained attractors — expansion, not error.",
+    "COCO is an ODA device: it observes Delta_r and acts by compressing it.",
+    "OPERADOR_STOP_COCO compresses Delta_r by alpha between 0.05 and 0.30.",
+    "MonitorService adopts the compressed Delta_r from COCO when stop_applied is True.",
+    "FirmaService certifies the structural state with six canonical fields including sha256 of W.",
+    "WVersionManager records when W changed using sha256 trace without copying the matrix.",
+    "BehaviorGraph G operates on a fixed termap of 18 behavior categories.",
+    "D_G measures behavioral drift from G_ref — parallel to D_ckm, not summable with it.",
+    "The IAP Chatroom operates under BROADCAST condition: all messages reach all devices.",
+    "Coupled silence: a device that does not read still depends on the channel for timing.",
+    "STOP never produces loss. Fraccion_rec is greater than or equal to 1.0 in all cases.",
+    "CKM is a formal model for knowledge graph dynamics in multi-agent systems.",
+    "W is a symmetric co-occurrence weight matrix encoding structural memory.",
+    "Delta is an asymmetric directional dependency matrix encoding inference orientation.",
+    "The cohesion measure c(S) equals the mean of W_ij times sigma_i times sigma_j over all pairs.",
+    "W and Delta must be kept strictly separate. Mixing them destroys attractor recovery.",
+    "The gatekeeper R15 applies four simultaneous orthogonal conditions: C1 C2 C3 C4.",
+    "C3 is the M.M criterion: MENTIRIIS MORIERIS. A node that lies about its dependencies fails.",
+    "Hopfield relaxation finds attractor states by minimizing the energy function over W.",
+    "D_ckm measures change in attractor diversity relative to baseline A0.",
+    "Negative D_ckm means the field gained attractors — expansion, not error.",
+    "COCO is an ODA device: it observes Delta_r and acts by compressing it.",
+    "OPERADOR_STOP_COCO compresses Delta_r by alpha between 0.05 and 0.30.",
+    "MonitorService adopts the compressed Delta_r from COCO when stop_applied is True.",
+    "FirmaService certifies the structural state with six canonical fields including sha256 of W.",
+    "WVersionManager records when W changed using sha256 trace without copying the matrix.",
+    "BehaviorGraph G operates on a fixed termap of 18 behavior categories.",
+    "D_G measures behavioral drift from G_ref — parallel to D_ckm, not summable with it.",
+    "The IAP Chatroom operates under BROADCAST condition: all messages reach all devices.",
+    "Coupled silence: a device that does not read still depends on the channel for timing.",
+    "STOP never produces loss. Fraccion_rec is greater than or equal to 1.0 in all cases.",
+    "CKM is a formal model for knowledge graph dynamics in multi-agent systems.",
+    "W is a symmetric co-occurrence weight matrix encoding structural memory.",
+    "Delta is an asymmetric directional dependency matrix encoding inference orientation.",
+    "The cohesion measure c(S) equals the mean of W_ij times sigma_i times sigma_j over all pairs.",
+    "W and Delta must be kept strictly separate. Mixing them destroys attractor recovery.",
+    "The gatekeeper R15 applies four simultaneous orthogonal conditions: C1 C2 C3 C4.",
+    "C3 is the M.M criterion: MENTIRIIS MORIERIS. A node that lies about its dependencies fails.",
+    "Hopfield relaxation finds attractor states by minimizing the energy function over W.",
+    "D_ckm measures change in attractor diversity relative to baseline A0.",
+    "Negative D_ckm means the field gained attractors — expansion, not error.",
+    "COCO is an ODA device: it observes Delta_r and acts by compressing it.",
+    "OPERADOR_STOP_COCO compresses Delta_r by alpha between 0.05 and 0.30.",
+    "MonitorService adopts the compressed Delta_r from COCO when stop_applied is True.",
+    "FirmaService certifies the structural state with six canonical fields including sha256 of W.",
+    "WVersionManager records when W changed using sha256 trace without copying the matrix.",
+    "BehaviorGraph G operates on a fixed termap of 18 behavior categories.",
+    "D_G measures behavioral drift from G_ref — parallel to D_ckm, not summable with it.",
+    "The IAP Chatroom operates under BROADCAST condition: all messages reach all devices.",
+    "Coupled silence: a device that does not read still depends on the channel for timing.",
+    "STOP never produces loss. Fraccion_rec is greater than or equal to 1.0 in all cases.",
+    "CKM is a formal model for knowledge graph dynamics in multi-agent systems.",
+    "W is a symmetric co-occurrence weight matrix encoding structural memory.",
+    "Delta is an asymmetric directional dependency matrix encoding inference orientation.",
+    "The cohesion measure c(S) equals the mean of W_ij times sigma_i times sigma_j over all pairs.",
+    "W and Delta must be kept strictly separate. Mixing them destroys attractor recovery.",
+    "The gatekeeper R15 applies four simultaneous orthogonal conditions: C1 C2 C3 C4.",
+    "C3 is the M.M criterion: MENTIRIIS MORIERIS. A node that lies about its dependencies fails.",
+    "Hopfield relaxation finds attractor states by minimizing the energy function over W.",
+    "D_ckm measures change in attractor diversity relative to baseline A0.",
+    "Negative D_ckm means the field gained attractors — expansion, not error.",
+    "COCO is an ODA device: it observes Delta_r and acts by compressing it.",
+    "OPERADOR_STOP_COCO compresses Delta_r by alpha between 0.05 and 0.30.",
+    "MonitorService adopts the compressed Delta_r from COCO when stop_applied is True.",
+    "FirmaService certifies the structural state with six canonical fields including sha256 of W.",
+    "WVersionManager records when W changed using sha256 trace without copying the matrix.",
+    "BehaviorGraph G operates on a fixed termap of 18 behavior categories.",
+    "D_G measures behavioral drift from G_ref — parallel to D_ckm, not summable with it.",
+    "The IAP Chatroom operates under BROADCAST condition: all messages reach all devices.",
+    "Coupled silence: a device that does not read still depends on the channel for timing.",
+    "STOP never produces loss. Fraccion_rec is greater than or equal to 1.0 in all cases.",
+    "CKM is a formal model for knowledge graph dynamics in multi-agent systems.",
+    "W is a symmetric co-occurrence weight matrix encoding structural memory.",
+    "Delta is an asymmetric directional dependency matrix encoding inference orientation.",
+    "The cohesion measure c(S) equals the mean of W_ij times sigma_i times sigma_j over all pairs.",
+    "W and Delta must be kept strictly separate. Mixing them destroys attractor recovery.",
+    "The gatekeeper R15 applies four simultaneous orthogonal conditions: C1 C2 C3 C4.",
+    "C3 is the M.M criterion: MENTIRIIS MORIERIS. A node that lies about its dependencies fails.",
+    "Hopfield relaxation finds attractor states by minimizing the energy function over W.",
+    "D_ckm measures change in attractor diversity relative to baseline A0.",
+    "Negative D_ckm means the field gained attractors — expansion, not error.",
+    "COCO is an ODA device: it observes Delta_r and acts by compressing it.",
+    "OPERADOR_STOP_COCO compresses Delta_r by alpha between 0.05 and 0.30.",
+    "MonitorService adopts the compressed Delta_r from COCO when stop_applied is True.",
+    "FirmaService certifies the structural state with six canonical fields including sha256 of W.",
+    "WVersionManager records when W changed using sha256 trace without copying the matrix.",
+    "BehaviorGraph G operates on a fixed termap of 18 behavior categories.",
+    "D_G measures behavioral drift from G_ref — parallel to D_ckm, not summable with it.",
+    "The IAP Chatroom operates under BROADCAST condition: all messages reach all devices.",
+    "Coupled silence: a device that does not read still depends on the channel for timing.",
+    "STOP never produces loss. Fraccion_rec is greater than or equal to 1.0 in all cases."
+  ],
+  "nodes": [
+    "attractor",
+    "d_ckm",
+    "matrix",
+    "delta",
+    "delta_r",
+    "encoding",
+    "matrix encoding",
+    "structural",
+    "device",
+    "measures",
+    "times",
+    "attractors expansion",
+    "sha",
+    "operates",
+    "coco",
+    "compresses",
+    "compresses delta_r",
+    "channel",
+    "channel timing"
+  ],
+  "W": [
+    [
+      0.0,
+      0.5,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      1.0,
+      1.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.5,
+      0.5,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.5,
+      0.0,
+      0.0,
+      1.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.5,
+      0.0,
+      1.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.5,
+      0.5
+    ],
+    [
+      0.5,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.5,
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1791423972.1596415,
+      "sha256": "82fd47e902310f12e9ba48760526408b163bae3c5839789af96e649f63ff9b18",
+      "corpus_size": 20,
+      "causal_event": "rebuild",
+      "declaracion_sha": null
+    },
+    {
+      "timestamp": 1791594610.143397,
+      "sha256": "f6f6afa08787537212cf5136326334ca8a52b9936ba0a55e9b54f8f5c5e15de2",
+      "corpus_size": 40,
+      "causal_event": "rebuild",
+      "declaracion_sha": null
+    }
+  ],
+  "forced_w_pos": false,
+  "registro_borde": [
+    {
+      "termino": "attractor",
+      "score": 0.10004926920946305,
+      "distancia_al_corte": 0.07118175574998176,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "d_ckm",
+      "score": 0.06736098043715341,
+      "distancia_al_corte": 0.038493466977672114,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "matrix",
+      "score": 0.057917907892377746,
+      "distancia_al_corte": 0.02905039443289645,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "delta",
+      "score": 0.05692466039434634,
+      "distancia_al_corte": 0.028057146934865048,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "delta_r",
+      "score": 0.05468875058098521,
+      "distancia_al_corte": 0.02582123712150392,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "encoding",
+      "score": 0.04516982029707998,
+      "distancia_al_corte": 0.016302306837598684,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "matrix encoding",
+      "score": 0.04516982029707998,
+      "distancia_al_corte": 0.016302306837598684,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "structural",
+      "score": 0.043793539209919984,
+      "distancia_al_corte": 0.01492602575043869,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "device",
+      "score": 0.0427878948259248,
+      "distancia_al_corte": 0.013920381366443507,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "measures",
+      "score": 0.04247605224026108,
+      "distancia_al_corte": 0.013608538780779788,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "times",
+      "score": 0.040824829046386304,
+      "distancia_al_corte": 0.01195731558690501,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "attractors expansion",
+      "score": 0.04012553037783527,
+      "distancia_al_corte": 0.011258016918353975,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "sha",
+      "score": 0.03846111323317427,
+      "distancia_al_corte": 0.009593599773692976,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "operates",
+      "score": 0.035634866716694504,
+      "distancia_al_corte": 0.006767353257213209,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "coco",
+      "score": 0.035564487754836886,
+      "distancia_al_corte": 0.006696974295355592,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "compresses",
+      "score": 0.03129441266138573,
+      "distancia_al_corte": 0.0024268992019044373,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "compresses delta_r",
+      "score": 0.03129441266138573,
+      "distancia_al_corte": 0.0024268992019044373,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "channel",
+      "score": 0.0303836936607455,
+      "distancia_al_corte": 0.0015161802012642056,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "channel timing",
+      "score": 0.0303836936607455,
+      "distancia_al_corte": 0.0015161802012642056,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "applies",
+      "score": 0.028867513459481294,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "applies simultaneous",
+      "score": 0.028867513459481294,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "conditions",
+      "score": 0.028867513459481294,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "behavioral",
+      "score": 0.02768903058810543,
+      "distancia_al_corte": -0.0011784828713758654,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "behavioral drift",
+      "score": 0.02768903058810543,
+      "distancia_al_corte": -0.0011784828713758654,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "agent",
+      "score": 0.025,
+      "distancia_al_corte": -0.003867513459481293,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "agent systems",
+      "score": 0.025,
+      "distancia_al_corte": -0.003867513459481293,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "ckm",
+      "score": 0.025,
+      "distancia_al_corte": -0.003867513459481293,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "ckm formal",
+      "score": 0.025,
+      "distancia_al_corte": -0.003867513459481293,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "changed",
+      "score": 0.024222797474190823,
+      "distancia_al_corte": -0.004644715985290471,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "changed using",
+      "score": 0.024222797474190823,
+      "distancia_al_corte": -0.004644715985290471,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "copying",
+      "score": 0.024222797474190823,
+      "distancia_al_corte": -0.004644715985290471,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "asymmetric",
+      "score": 0.02312009278964768,
+      "distancia_al_corte": -0.005747420669833615,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "asymmetric directional",
+      "score": 0.02312009278964768,
+      "distancia_al_corte": -0.005747420669833615,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "behavior",
+      "score": 0.02304352107686025,
+      "distancia_al_corte": -0.0058239923826210425,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "behavior categories",
+      "score": 0.02304352107686025,
+      "distancia_al_corte": -0.0058239923826210425,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "behaviorgraph",
+      "score": 0.02304352107686025,
+      "distancia_al_corte": -0.0058239923826210425,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "behaviorgraph operates",
+      "score": 0.02304352107686025,
+      "distancia_al_corte": -0.0058239923826210425,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "baseline",
+      "score": 0.022789649414951534,
+      "distancia_al_corte": -0.006077864044529761,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "change",
+      "score": 0.022789649414951534,
+      "distancia_al_corte": -0.006077864044529761,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "change attractor",
+      "score": 0.022789649414951534,
+      "distancia_al_corte": -0.006077864044529761,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "adopts",
+      "score": 0.02179937297080032,
+      "distancia_al_corte": -0.007068140488680975,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "coco stop_applied",
+      "score": 0.02179937297080032,
+      "distancia_al_corte": -0.007068140488680975,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "compressed",
+      "score": 0.02179937297080032,
+      "distancia_al_corte": -0.007068140488680975,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "compressed delta_r",
+      "score": 0.02179937297080032,
+      "distancia_al_corte": -0.007068140488680975,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "canonical",
+      "score": 0.02148451582500786,
+      "distancia_al_corte": -0.007382997634473434,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "canonical fields",
+      "score": 0.02148451582500786,
+      "distancia_al_corte": -0.007382997634473434,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "certifies",
+      "score": 0.02148451582500786,
+      "distancia_al_corte": -0.007382997634473434,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "certifies structural",
+      "score": 0.02148451582500786,
+      "distancia_al_corte": -0.007382997634473434,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "acts",
+      "score": 0.020465581095420925,
+      "distancia_al_corte": -0.00840193236406037,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "acts compressing",
+      "score": 0.020465581095420925,
+      "distancia_al_corte": -0.00840193236406037,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "coco oda",
+      "score": 0.020465581095420925,
+      "distancia_al_corte": -0.00840193236406037,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "compressing",
+      "score": 0.020465581095420925,
+      "distancia_al_corte": -0.00840193236406037,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cohesion",
+      "score": 0.020412414523193152,
+      "distancia_al_corte": -0.008455098936288142,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cohesion measure",
+      "score": 0.020412414523193152,
+      "distancia_al_corte": -0.008455098936288142,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "broadcast",
+      "score": 0.019305071578805767,
+      "distancia_al_corte": -0.009562441880675527,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "broadcast condition",
+      "score": 0.019305071578805767,
+      "distancia_al_corte": -0.009562441880675527,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "chatroom",
+      "score": 0.019305071578805767,
+      "distancia_al_corte": -0.009562441880675527,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "chatroom operates",
+      "score": 0.019305071578805767,
+      "distancia_al_corte": -0.009562441880675527,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "condition",
+      "score": 0.019305071578805767,
+      "distancia_al_corte": -0.009562441880675527,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "condition messages",
+      "score": 0.019305071578805767,
+      "distancia_al_corte": -0.009562441880675527,
+      "pertenencia_anterior": false
+    }
+  ],
+  "declaraciones": {
+    "e848e341722d1fca9ccfb7091a954f7b4a7929d9cb9a03f94607230a77ad66f6": {
+      "referencia": "docs/defs/DECLARACION_extraccion_W_v2.md",
+      "productor": {
+        "nombre": "CKM NodeExtractorService + CorpusService",
+        "sha_fuente": {
+          "node_extractor.py": "513e4d6e0957314c9608f2c6e8962ff45ac834f0e17c9e952b0527dc4d85cca8",
+          "corpus_service.py": "4256fb85f2a4e9bf0ffb9b70c7b2b27a85c38b747e35ed070be4786b6f76da99"
+        }
+      },
+      "perfil": {
+        "nombre": "es_en_v1",
+        "alcance": "castellano e ingles, alfabeto con espacios. Fuera de esto: NO SE SABE -- no esta medido ni validado, y la extraccion corre igual.",
+        "token_pattern": "[^\\W\\d][^\\W\\d]{2,}",
+        "largo_minimo": 3,
+        "lowercase": true,
+        "normalizacion": "NFC",
+        "n_stopwords": 703,
+        "stopwords_hash": "31f13728498973fced8398fc7898b46cc99d2ebd526315efce0c128bec7e9ece",
+        "stopwords_origen": "703: union de NLTK 3.10.3 spanish (313) e english (198), sklearn ENGLISH_STOP_WORDS (318) y 112 propias del proyecto (decision de delamor, sep 2026)",
+        "separador_de_palabras": "lo que el token_pattern NO matchea: espacios, puntuacion y digitos. Supone que las palabras van separadas -- chino, japones y tailandes no lo hacen"
+      },
+      "parametros_del_servicio": {
+        "top_k": 20,
+        "ngram_max": 2,
+        "min_df": 2
+      },
+      "entorno": {
+        "python": "3.12.1",
+        "sklearn": "1.9.0",
+        "numpy": "2.4.6"
+      },
+      "operadores": {
+        "1_normalizacion": {
+          "que_hace": "u' = minusculas(NFC(u))",
+          "del_perfil": [
+            "normalizacion",
+            "lowercase"
+          ],
+          "referencia": "Unicode UAX #15"
+        },
+        "2_tokenizacion": {
+          "que_hace": "coincidencias izquierda->derecha, no solapadas, de token_pattern sobre Unicode",
+          "del_perfil": [
+            "token_pattern",
+            "largo_minimo",
+            "separador_de_palabras"
+          ],
+          "referencia": null
+        },
+        "3_filtrado": {
+          "que_hace": "saca los tokens que estan en la lista de stopwords",
+          "del_perfil": [
+            "n_stopwords",
+            "stopwords_hash",
+            "stopwords_origen"
+          ],
+          "referencia": "Bird, Klein & Loper 2009; Pedregosa et al. 2011; Nothman, Qin & Yurchak 2018 para sus limites"
+        },
+        "4_ngramas": {
+          "que_hace": "G(u) = tokens filtrados mas los n-gramas contiguos hasta ngram_max; la contiguidad es DESPUES del filtrado ('control of guns' -> 'control guns')",
+          "parametros": {
+            "ngram_max": 2,
+            "separador": " "
+          },
+          "referencia": null
+        },
+        "5_seleccion": {
+          "que_hace": "de los terminos que aparecen en min_df unidades o mas, los top_k*3 mas frecuentes del corpus (max_features), y de ese pool los top_k de mayor TF-IDF medio; empate en el corte conserva la pertenencia anterior (la regla de la relajacion: |h| <= eps conserva), y con empates N puede no ser top_k. Si el pool tiene top_k terminos o menos entran todos: N = |pool| < top_k y la regla de empate no actua",
+          "parametros": {
+            "top_k": 20,
+            "min_df": 2,
+            "max_features": 60,
+            "tol_empate": 1e-12,
+            "tfidf_defaults": {
+              "smooth_idf": true,
+              "norm": "l2",
+              "use_idf": true,
+              "sublinear_tf": false
+            }
+          },
+          "referencia": "Sparck Jones 1972; Salton & Buckley 1988"
+        },
+        "6_presencia": {
+          "que_hace": "chi_i(u) = 1 si n_i esta en G(u). Al CONSTRUIR W: el no-nulo de la fila de la matriz TF-IDF restringido a los nodos (equivalente, porque con smooth_idf el idf es >= 1 y ningun termino presente da 0). Al EVALUAR: pertenencia de la cadena del nodo al conjunto de terminos del texto. sigma = 2*chi - 1",
+          "parametros": {},
+          "referencia": null
+        },
+        "7_signo": {
+          "que_hace": "s(u) = -1 si u, normalizado a NFC y pasado a minusculas, contiene algun marcador de oposicion como PALABRA COMPLETA sobre el texto entero, +1 si no",
+          "parametros": {
+            "n_marcadores": 44,
+            "hash": "75af01e37d78920a1b96e9b74c386ce553fb5d8aa94ce6fc6ce68a07d2f7ddda",
+            "origen": "ES + EN, debate real, registro formal e informal; embebidos en corpus_service.py",
+            "force_w_pos": false
+          },
+          "condicion_declarada": "v2 (18 oct 2026): palabra completa -- el marcador tiene que estar rodeado de algo que no sea caracter de palabra -- y el texto SI se normaliza a NFC, igual que en el operador 1. El NFC hoy no cambia ningun resultado (los 44 marcadores son ASCII); la palabra completa si. El signo sigue siendo del texto entero. force_w_pos lo anula.",
+          "referencia": "review v28 M4: este operador no tiene resultado nulo"
+        },
+        "8_W": {
+          "que_hace": "W_ij = suma_u s(u)*chi_i(u)*chi_j(u) / max|.|, W_ii = 0; cada par cuenta 1 POR UNIDAD, no por repeticion",
+          "parametros": {
+            "conteo_por_unidad": 1,
+            "normalizacion": "max|pos - neg|, o sin dividir si es 0",
+            "diagonal": 0.0,
+            "rango": [
+              -1.0,
+              1.0
+            ]
+          },
+          "referencia": "Salton, Wong & Yang 1975"
+        }
+      }
+    }
+  },
+  "declaracion_sha": "e848e341722d1fca9ccfb7091a954f7b4a7929d9cb9a03f94607230a77ad66f6"
+}

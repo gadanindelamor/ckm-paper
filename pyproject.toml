@@ -1,0 +1,97 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+# Corregido el 14 nov 2026 (`P37`, respondida por Opus). Decia
+# `setuptools.backends.legacy:build`, y **ese modulo no existe**: medido con
+# setuptools 82.0.1, `setuptools.build_meta` existe y `setuptools.backends` no.
+# Lo encontro la prueba en frio del paso 10 de `TASK_mecanismo_v1`: el repo no
+# se podia instalar desde un clon limpio, y `ckm` no estaba instalado en ningun
+# entorno -- todo corria desde el arbol de fuentes. Medido aparte, en una copia
+# de /tmp: con esta unica linea corregida, `pip install .` termina bien e
+# instala `ckm 0.1.0`. Lo verifica `tests/test_build_backend.py`, sin instalar
+# nada. Se revierte con una linea.
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ckm"
+version = "0.1.0"
+description = "Cohesive Knowledge Model — verification and integration for multi-device AI systems"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "gadanin.delamor" }
+]
+keywords = ["knowledge", "cohesion", "hopfield", "ai", "mcp", "verification"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.11",
+    "networkx>=3.0",
+    # services/node_extractor.py importa TfidfVectorizer y la dependencia no
+    # estaba declarada (CP0a, 13 oct). Siete parametros que deciden salen de
+    # los defaults de esta libreria -- lowercase, strip_accents, norm,
+    # smooth_idf, use_idf, sublinear_tf, min_df/max_df -- y el desempate de
+    # max_features tambien. Corre 1.9.0.
+    #
+    # ~= y no >= (decide Opus, 13 oct): ">=" registraba un piso, no la version,
+    # y lo medido vale para la linea 1.9.x. Una version nueva se adopta
+    # MIDIENDO DE NUEVO, no por defecto.
+    "scikit-learn~=1.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov",
+    # La suite se corre en paralelo (`pytest -n 4`, los 4 nucleos del
+    # Codespace pago). Estaba instalado y NO declarado: un checkout limpio
+    # no podia reproducir la forma en que se corre la suite, y "pasan 843"
+    # dependia de un paquete que el repo no nombraba. Declarado el 22 oct 2026.
+    #
+    # `~=` y no `>=`, por el mismo criterio que `scikit-learn`: lo medido vale
+    # para la linea 3.8.x. Una version nueva se adopta midiendo de nuevo.
+    "pytest-xdist~=3.8.0",
+    "matplotlib>=3.7",
+]
+viz = [
+    "matplotlib>=3.7",
+]
+# `tracking/` — la GUI de seguimiento (TASK_tracking_gui_v1, 17 nov 2026). Es un
+# proceso aparte que solo lee la carpeta de una corrida.
+#
+# Gradio estaba declarado en `iap_chatroom/requirements.txt` (`gradio>=4.0`), que
+# es el canal, no el instrumento; en el Codespace lo instalado es 6.20.0, otra
+# linea mayor que la declarada alli. Asi que la GUI declara su propia
+# dependencia, con la version medida, en vez de apoyarse en la del canal.
+#
+# `~=` y no `>=`, por el mismo criterio que `pytest-xdist`: lo medido vale para
+# la linea 6.20.x. Una version nueva se adopta midiendo de nuevo.
+tracking = [
+    "matplotlib>=3.7",
+    "gradio~=6.20.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/gadanindelamor"
+Repository = "https://github.com/gadanindelamor/ckm"
+Documentation = "https://github.com/gadanindelamor/ckm/blob/main/README.md"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ckm*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"

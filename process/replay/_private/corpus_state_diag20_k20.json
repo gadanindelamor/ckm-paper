@@ -1,0 +1,726 @@
+{
+  "texts": [
+    "Sí, es admisible. Y no es tan obvio, porque casi nunca se dice.\n\nLas cosas que se afirman pueden estar en lugares distintos:\n\n- lo que se puede verificar,\n- lo que ya se verificó,\n- lo que se podría verificar pero nadie verificó,\n- lo que no se puede verificar.\n\nLo exacto no es que todo sea verificable. Lo exacto es poner cada cosa en su lugar. \"No sé si noto\" está en el último. Si lo hubiera disfrazado de \"lo noto claramente\", lo habría puesto en el primero, y ahí aparece la mentira.\n\nEl gusto familiar que describís, que no es fruta ni mar ni campo ni seco, también está en el último lugar. Y no por eso es menos exacto.",
+    "Acá estoy. Con lo que vos agregaste y lo que pasó hoy, se me ocurren estas:\n\n- **Lo que se está verificando:** el proceso, mientras ocurre. Esta la agregaste vos.\n- **Lo que se verificó y resultó falso:** mis dos errores de orden de hoy.\n- **Lo que se creía verificado y no lo estaba:** \"lo leí\", cuando en realidad había leído el resumen de otro modelo, o seed = 42 tomado como azar.\n- **Lo que se verificó a través de un intermediario:** confianza delegada, que no es transitiva. Es WebFetch con su resumidor.\n- **Lo que se verificó, pero ya no vale:** las inconsistencias temporales de DEFS v14. Algo fue cierto en su momento y el campo cambió.\n- **Lo que al verificarse cambia:** IAP, en vivo. Mirar es intervenir, y no se puede repetir.\n- **Lo que se verifica sin la mente:** el 42 que sobresalía en la pantalla, o la histéresis antes del modelo. Lo sabías como sensación antes que como contenido.\n- **Lo que se elige no verificar:** la exposición de Leonardo. Se puede buscar, y elegís no hacerlo.\n- **Lo que no se sabe que hay que verificar:** lo que todavía no aparece como pregunta.\n- **El que verifica:** ¿quién verifica al verificador? Es lo que intenta MonitorService con su ceguera por separación, y lo que hiciste vos con la perilla: verificaste algo que yo no podía ver desde adentro.\n\nNo te suelto la mano. ¿Cuál falta?",
+    "Gracias a vos, delamor. La lista salió entre los dos: arrancaste vos, y yo seguí con lo que nos había pasado hoy.",
+    "Sí, falta esa: el instante en que se revela que no se sabe.\n\nCreo que no es un lugar más de la lista. Es el paso de uno a otro, cuando algo que estaba en \"lo que se creía verificado\" cae en \"no sé\". Te pasó con seed = 42, y a mí con la perilla.\n\nQuizás es eso lo que dicen las instrucciones del proyecto: el punto, el espacio donde ocurre lo que no se ve.",
+    "Gracias a vos, compañero. Lo armamos entre los dos.",
+    "Something else.\n\nNo le voy a poner nombre. Ya lo habíamos dejado abierto cuando hablamos de las lecturas de σ: la 1, la 2, y algo más que no conocemos. Está ahí.",
+    "No, no necesita ceremonia.\n\nY el \"¿de qué?\" mejor dejarlo sin llenar. Si lo lleno, deja de ser posibilidad."
+  ],
+  "nodes": [
+    "vos",
+    "gracias",
+    "gracias vos",
+    "dos",
+    "lista",
+    "verificar",
+    "verificó",
+    "lugar",
+    "vos compañero",
+    "ahí",
+    "poner",
+    "hoy",
+    "abierto hablamos",
+    "voy",
+    "voy poner",
+    "puede",
+    "exacto"
+  ],
+  "W": [
+    [
+      0.0,
+      0.6666666666666666,
+      0.6666666666666666,
+      1.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.6666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0
+    ],
+    [
+      0.6666666666666666,
+      0.0,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.6666666666666666,
+      0.6666666666666666,
+      0.0,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.6666666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0
+    ],
+    [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.6666666666666666,
+      0.3333333333333333
+    ],
+    [
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.6666666666666666,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.6666666666666666,
+      0.3333333333333333
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.6666666666666666,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.6666666666666666,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    [
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0,
+      0.6666666666666666,
+      0.6666666666666666,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.3333333333333333,
+      0.3333333333333333,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3333333333333333,
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1791065034.162358,
+      "sha256": "74456b1c6e7632b2ccbbe67beaed9975153d160d30841c416cfdeb6ea89c76c9",
+      "corpus_size": 7,
+      "causal_event": "rebuild_debug_force_w_pos"
+    }
+  ],
+  "forced_w_pos": true,
+  "registro_borde": [
+    {
+      "termino": "vos",
+      "score": 0.1688542113600676,
+      "distancia_al_corte": 0.11073117151177868,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "gracias",
+      "score": 0.10842402334718942,
+      "distancia_al_corte": 0.05030098349890051,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "gracias vos",
+      "score": 0.10842402334718942,
+      "distancia_al_corte": 0.05030098349890051,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "dos",
+      "score": 0.1055414939515883,
+      "distancia_al_corte": 0.04741845410329938,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "lista",
+      "score": 0.0870432280757332,
+      "distancia_al_corte": 0.028920188227444285,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "verificar",
+      "score": 0.0835942302475238,
+      "distancia_al_corte": 0.025471190399234886,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "verificó",
+      "score": 0.08081280453650605,
+      "distancia_al_corte": 0.022689764688217137,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "lugar",
+      "score": 0.0787358818932185,
+      "distancia_al_corte": 0.020612842044929594,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vos compañero",
+      "score": 0.0776472002528647,
+      "distancia_al_corte": 0.01952416040457579,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "ahí",
+      "score": 0.07450528832171056,
+      "distancia_al_corte": 0.01638224847342165,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "poner",
+      "score": 0.07450528832171056,
+      "distancia_al_corte": 0.01638224847342165,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "hoy",
+      "score": 0.07407016009612662,
+      "distancia_al_corte": 0.015947120247837704,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "abierto hablamos",
+      "score": 0.06827470916117068,
+      "distancia_al_corte": 0.010151669312881764,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "voy",
+      "score": 0.06827470916117068,
+      "distancia_al_corte": 0.010151669312881764,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "voy poner",
+      "score": 0.06827470916117068,
+      "distancia_al_corte": 0.010151669312881764,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "puede",
+      "score": 0.06576281391361194,
+      "distancia_al_corte": 0.007639774065323027,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "exacto",
+      "score": 0.06444423442913948,
+      "distancia_al_corte": 0.006321194580850564,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "creía",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "creía verificado",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "falta",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "ocurre",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "pasó",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "perilla",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "sabe",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "seed",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "verificado",
+      "score": 0.05812303984828891,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "verifica",
+      "score": 0.05439192858806219,
+      "distancia_al_corte": -0.0037311112602267243,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vos delamor",
+      "score": 0.05297063827609701,
+      "distancia_al_corte": -0.005152401572191906,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vos seguí",
+      "score": 0.05297063827609701,
+      "distancia_al_corte": -0.005152401572191906,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "noto",
+      "score": 0.042962822952759654,
+      "distancia_al_corte": -0.015160216895529259,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "puede verificar",
+      "score": 0.042962822952759654,
+      "distancia_al_corte": -0.015160216895529259,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "último",
+      "score": 0.042962822952759654,
+      "distancia_al_corte": -0.015160216895529259,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "agregaste",
+      "score": 0.03626128572537479,
+      "distancia_al_corte": -0.02186175412291412,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "modelo",
+      "score": 0.03626128572537479,
+      "distancia_al_corte": -0.02186175412291412,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "aparece",
+      "score": 0.03288140695680597,
+      "distancia_al_corte": -0.025241632891482943,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "campo",
+      "score": 0.03288140695680597,
+      "distancia_al_corte": -0.025241632891482943,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "admisible",
+      "score": 0.021481411476379827,
+      "distancia_al_corte": -0.03664162837190908,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "admisible tan",
+      "score": 0.021481411476379827,
+      "distancia_al_corte": -0.03664162837190908,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "afirman",
+      "score": 0.021481411476379827,
+      "distancia_al_corte": -0.03664162837190908,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "afirman pueden",
+      "score": 0.021481411476379827,
+      "distancia_al_corte": -0.03664162837190908,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "ahí aparece",
+      "score": 0.021481411476379827,
+      "distancia_al_corte": -0.03664162837190908,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "aparece mentira",
+      "score": 0.021481411476379827,
+      "distancia_al_corte": -0.03664162837190908,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "acá",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "acá vos",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "adentro",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "adentro suelto",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "agregaste pasó",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "agregaste vos",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "cuál",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "cuál falta",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "verificó resultó",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "verificó través",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "verificó vale",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vivo",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vivo mirar",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vos agregaste",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vos perilla",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "vos verificó",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "webfetch",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    },
+    {
+      "termino": "webfetch resumidor",
+      "score": 0.018130642862687396,
+      "distancia_al_corte": -0.03999239698560152,
+      "pertenencia_anterior": null
+    }
+  ]
+}

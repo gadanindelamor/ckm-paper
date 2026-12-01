@@ -1,0 +1,342 @@
+{
+ "2c99a38c30d98fd1f54ba423a0ca3bac5210a4e1864cc22f00d946285827bc8f": {
+  "cod": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "codigo",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 527248,
+    "denominador_comun_q": 8,
+    "estados_con_algun_empate": 383900,
+    "estados_con_sucesor_distinto_del_exacto": 0
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 433,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 2,
+     "masa": 0.9966994306003709
+    },
+    "2": {
+     "orbitas": 431,
+     "masa": 0.0033005693996289373
+    }
+   },
+   "simpson": 0.4967049917143256,
+   "n_eff_exacto": 2.0132674659632555,
+   "n_orbitas_autoconjugadas": 363,
+   "masa_autoconjugada": 0.0023233345601684505,
+   "masa_maxima": 0.49834971530090566,
+   "max_dif_masa_O_vs_menosO": 1.440403352148678e-12
+  },
+  "art": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "exacto",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 527248,
+    "denominador_comun_q": 8,
+    "estados_con_algun_empate": null
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 433,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 2,
+     "masa": 0.9966994306003709
+    },
+    "2": {
+     "orbitas": 431,
+     "masa": 0.0033005693996289373
+    }
+   },
+   "simpson": 0.4967049917143256,
+   "n_eff_exacto": 2.0132674659632555,
+   "n_orbitas_autoconjugadas": 363,
+   "masa_autoconjugada": 0.0023233345601684505,
+   "masa_maxima": 0.49834971530090566,
+   "max_dif_masa_O_vs_menosO": 1.440403352148678e-12
+  },
+  "hueco": {
+   "N": 20,
+   "estados": 1048576,
+   "q": 8,
+   "min_abs_h_exacto_no_nulo_en_1_sobre_q": 1,
+   "min_abs_h_exacto_no_nulo": 0.125,
+   "max_abs_h_float_menos_h_exacto": 0.0,
+   "estado_del_max_error": null,
+   "empates_exactos_estado_nodo": 527248,
+   "estados_con_algun_empate_exacto": 383900
+  },
+  "paso": {
+   "estados": 1048576,
+   "estados_con_sucesor_distinto_del_exacto_sin_epsilon": 0,
+   "estados_con_sucesor_distinto_del_exacto_con_epsilon": 0,
+   "coincide_con_epsilon": true
+  },
+  "relax": {
+   "revisados": 500,
+   "discrepancias": [],
+   "coincide": true
+  }
+ },
+ "97841d3d892b18a2427778a4c7f67196e6b6cf2b1ad59151c8636416f8e30707": {
+  "cod": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "codigo",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 959116,
+    "denominador_comun_q": 8,
+    "estados_con_algun_empate": 592374,
+    "estados_con_sucesor_distinto_del_exacto": 0
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 199,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 2,
+     "masa": 0.9946472419479571
+    },
+    "2": {
+     "orbitas": 197,
+     "masa": 0.005352758052042833
+    }
+   },
+   "simpson": 0.4946629957620652,
+   "n_eff_exacto": 2.021578344382574,
+   "n_orbitas_autoconjugadas": 97,
+   "masa_autoconjugada": 0.0022309379217196217,
+   "masa_maxima": 0.4973236209746754,
+   "max_dif_masa_O_vs_menosO": 1.3937184739631903e-12
+  },
+  "art": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "exacto",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 959116,
+    "denominador_comun_q": 8,
+    "estados_con_algun_empate": null
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 199,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 2,
+     "masa": 0.9946472419479571
+    },
+    "2": {
+     "orbitas": 197,
+     "masa": 0.005352758052042833
+    }
+   },
+   "simpson": 0.4946629957620652,
+   "n_eff_exacto": 2.021578344382574,
+   "n_orbitas_autoconjugadas": 97,
+   "masa_autoconjugada": 0.0022309379217196217,
+   "masa_maxima": 0.4973236209746754,
+   "max_dif_masa_O_vs_menosO": 1.3937184739631903e-12
+  },
+  "hueco": {
+   "N": 20,
+   "estados": 1048576,
+   "q": 8,
+   "min_abs_h_exacto_no_nulo_en_1_sobre_q": 1,
+   "min_abs_h_exacto_no_nulo": 0.125,
+   "max_abs_h_float_menos_h_exacto": 0.0,
+   "estado_del_max_error": null,
+   "empates_exactos_estado_nodo": 959116,
+   "estados_con_algun_empate_exacto": 592374
+  },
+  "paso": {
+   "estados": 1048576,
+   "estados_con_sucesor_distinto_del_exacto_sin_epsilon": 0,
+   "estados_con_sucesor_distinto_del_exacto_con_epsilon": 0,
+   "coincide_con_epsilon": true
+  },
+  "relax": {
+   "revisados": 500,
+   "discrepancias": [],
+   "coincide": true
+  }
+ },
+ "148ad839a8d6b29a0bf413ed6ca9511ee4e25adaa1308f16d47a770fb3e26f13": {
+  "cod": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "codigo",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 658636,
+    "denominador_comun_q": 9,
+    "estados_con_algun_empate": 476582,
+    "estados_con_sucesor_distinto_del_exacto": 0
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 269,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 6,
+     "masa": 0.9936633992942262
+    },
+    "2": {
+     "orbitas": 263,
+     "masa": 0.006336600705773506
+    }
+   },
+   "simpson": 0.46869955715691886,
+   "n_eff_exacto": 2.133562929024069,
+   "n_orbitas_autoconjugadas": 213,
+   "masa_autoconjugada": 0.001518714773353394,
+   "masa_maxima": 0.48398340243404536,
+   "max_dif_masa_O_vs_menosO": 1.022903983738388e-12
+  },
+  "art": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "exacto",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 658636,
+    "denominador_comun_q": 9,
+    "estados_con_algun_empate": null
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 269,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 6,
+     "masa": 0.9936633992942262
+    },
+    "2": {
+     "orbitas": 263,
+     "masa": 0.006336600705773506
+    }
+   },
+   "simpson": 0.46869955715691886,
+   "n_eff_exacto": 2.133562929024069,
+   "n_orbitas_autoconjugadas": 213,
+   "masa_autoconjugada": 0.001518714773353394,
+   "masa_maxima": 0.48398340243404536,
+   "max_dif_masa_O_vs_menosO": 1.022903983738388e-12
+  },
+  "hueco": {
+   "N": 20,
+   "estados": 1048576,
+   "q": 9,
+   "min_abs_h_exacto_no_nulo_en_1_sobre_q": 1,
+   "min_abs_h_exacto_no_nulo": 0.1111111111111111,
+   "max_abs_h_float_menos_h_exacto": 1.7763568394002505e-15,
+   "estado_del_max_error": 256,
+   "empates_exactos_estado_nodo": 658636,
+   "estados_con_algun_empate_exacto": 476582
+  },
+  "paso": {
+   "estados": 1048576,
+   "estados_con_sucesor_distinto_del_exacto_sin_epsilon": 202294,
+   "estados_con_sucesor_distinto_del_exacto_con_epsilon": 0,
+   "coincide_con_epsilon": true
+  },
+  "relax": {
+   "revisados": 500,
+   "discrepancias": [],
+   "coincide": true
+  }
+ },
+ "6d4dd044b5e747fc9940bdf565b45454b733476f40378962dc48e65da2b6f832": {
+  "cod": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "codigo",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 822896,
+    "denominador_comun_q": 9,
+    "estados_con_algun_empate": 540442,
+    "estados_con_sucesor_distinto_del_exacto": 0
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 186,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 2,
+     "masa": 0.9956077655574714
+    },
+    "2": {
+     "orbitas": 184,
+     "masa": 0.004392234442528526
+    }
+   },
+   "simpson": 0.4956188400164727,
+   "n_eff_exacto": 2.017679553841745,
+   "n_orbitas_autoconjugadas": 128,
+   "masa_autoconjugada": 0.0020396721441541003,
+   "masa_maxima": 0.4978038827792561,
+   "max_dif_masa_O_vs_menosO": 1.0407230632836217e-12
+  },
+  "art": {
+   "N": 20,
+   "paridad_N": "par",
+   "modo_del_paso": "exacto",
+   "estados_enumerados": 1048576,
+   "empates": {
+    "empates_exactos_estado_nodo": 822896,
+    "denominador_comun_q": 9,
+    "estados_con_algun_empate": null
+   },
+   "pesos_suman": 1.0,
+   "n_orbitas_con_masa": 186,
+   "periodo_max": 2,
+   "periodos": {
+    "1": {
+     "orbitas": 2,
+     "masa": 0.9956077655574714
+    },
+    "2": {
+     "orbitas": 184,
+     "masa": 0.004392234442528526
+    }
+   },
+   "simpson": 0.4956188400164727,
+   "n_eff_exacto": 2.017679553841745,
+   "n_orbitas_autoconjugadas": 128,
+   "masa_autoconjugada": 0.0020396721441541003,
+   "masa_maxima": 0.4978038827792561,
+   "max_dif_masa_O_vs_menosO": 1.0407230632836217e-12
+  },
+  "hueco": {
+   "N": 20,
+   "estados": 1048576,
+   "q": 9,
+   "min_abs_h_exacto_no_nulo_en_1_sobre_q": 1,
+   "min_abs_h_exacto_no_nulo": 0.1111111111111111,
+   "max_abs_h_float_menos_h_exacto": 9.992007221626409e-16,
+   "estado_del_max_error": 476261,
+   "empates_exactos_estado_nodo": 822896,
+   "estados_con_algun_empate_exacto": 540442
+  },
+  "paso": {
+   "estados": 1048576,
+   "estados_con_sucesor_distinto_del_exacto_sin_epsilon": 193396,
+   "estados_con_sucesor_distinto_del_exacto_con_epsilon": 0,
+   "coincide_con_epsilon": true
+  },
+  "relax": {
+   "revisados": 500,
+   "discrepancias": [],
+   "coincide": true
+  }
+ }
+}

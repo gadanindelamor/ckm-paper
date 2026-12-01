@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//workspaces/**)",
+      "Bash(python -)",
+      "Bash(/usr/local/py-utils/bin/pytest tests/test_basin_distance.py -q)",
+      "Bash(/usr/local/py-utils/bin/pytest tests *)",
+      "Bash(PYTHONPATH=. python3 -c ' *)",
+      "Bash(touch process/replay/_private/.probe)",
+      "Bash(git check-ignore *)",
+      "Bash(rm process/replay/_private/.probe)",
+      "Bash(python3 experiments/replay_sesion_trust.py --paso A)",
+      "Bash(python3 experiments/replay_sesion_trust.py --paso C1 --top-k 32)",
+      "Bash(git fetch *)",
+      "Bash(git pull *)"
+    ],
+    "additionalDirectories": [
+      "/workspaces/ckm/iap_chatroom"
+    ]
+  }
+}

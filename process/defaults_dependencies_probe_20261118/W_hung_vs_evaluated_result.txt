@@ -1,0 +1,12 @@
+=== serie2_caso0_20261116T034400Z
+    W colgadas en CorpusService: 5  |  W que Monitor evaluo: 5
+    ultima colgada: 43cbe447ab40  evaluada: True
+    colgadas que Monitor NUNCA evaluo: 0  []
+=== serie2_caso0_20261117T230350Z
+    W colgadas en CorpusService: 12  |  W que Monitor evaluo: 11
+    ultima colgada: 2dfd8125a2f0  evaluada: False
+    colgadas que Monitor NUNCA evaluo: 1  ['2dfd8125a2f0']
+=== serie2_caso0_20261118T061730Z
+    W colgadas en CorpusService: 7  |  W que Monitor evaluo: 7
+    ultima colgada: 942bc94558f2  evaluada: True
+    colgadas que Monitor NUNCA evaluo: 0  []

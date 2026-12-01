@@ -1,0 +1,161 @@
+# BORRADOR de Code — 14 nov 2026, paso 7 de TASK_mecanismo_v1.
+# NO es fuente/afirmaciones.toml: la fuente la escribe Opus (MECANISMO §4).
+# Esto es la propuesta, entregada como borrador fuera de fuente/, igual que
+# un REG nuevo se entrega fuera de registers/.
+# Corrido hoy con tools/verify/verificar_afirmaciones.py --fuente <este dir>:
+# 22 afirmaciones, 22 VERIFICADAS, 0 DIVERGENTES, 0 SIN_COMANDO, 0 NO_PUDE.
+
+
+[[afirmacion]]
+id = "fuente_experiments_cpe_0e042ac_vs_head_py"
+afirmacion = "el paper cita experiments/cpe_0e042ac_vs_head.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/cpe_0e042ac_vs_head.py"
+esperado = "experiments/cpe_0e042ac_vs_head.py"
+
+[[afirmacion]]
+id = "fuente_experiments_curva_exacta_calibrate_16W_py"
+afirmacion = "el paper cita experiments/curva_exacta_calibrate_16W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/curva_exacta_calibrate_16W.py"
+esperado = "experiments/curva_exacta_calibrate_16W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_driver_cpe_rango_neff_py"
+afirmacion = "el paper cita experiments/driver_cpe_rango_neff.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/driver_cpe_rango_neff.py"
+esperado = "experiments/driver_cpe_rango_neff.py"
+
+[[afirmacion]]
+id = "fuente_experiments_driver_cpe_rango_neff_salida_0e042ac_txt"
+afirmacion = "el paper cita experiments/driver_cpe_rango_neff_salida_0e042ac.txt como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/driver_cpe_rango_neff_salida_0e042ac.txt"
+esperado = "experiments/driver_cpe_rango_neff_salida_0e042ac.txt"
+
+[[afirmacion]]
+id = "fuente_experiments_driver_cpe_rango_neff_salida_HEAD_txt"
+afirmacion = "el paper cita experiments/driver_cpe_rango_neff_salida_HEAD.txt como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/driver_cpe_rango_neff_salida_HEAD.txt"
+esperado = "experiments/driver_cpe_rango_neff_salida_HEAD.txt"
+
+[[afirmacion]]
+id = "fuente_experiments_epsilon_del_empate_16W_py"
+afirmacion = "el paper cita experiments/epsilon_del_empate_16W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/epsilon_del_empate_16W.py"
+esperado = "experiments/epsilon_del_empate_16W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_espacio_hasta_el_piso_16W_py"
+afirmacion = "el paper cita experiments/espacio_hasta_el_piso_16W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/espacio_hasta_el_piso_16W.py"
+esperado = "experiments/espacio_hasta_el_piso_16W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_margen_exacto_14W_py"
+afirmacion = "el paper cita experiments/margen_exacto_14W.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/margen_exacto_14W.py"
+esperado = "experiments/margen_exacto_14W.py"
+
+[[afirmacion]]
+id = "fuente_experiments_piso_del_colapso_py"
+afirmacion = "el paper cita experiments/piso_del_colapso.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/piso_del_colapso.py"
+esperado = "experiments/piso_del_colapso.py"
+
+[[afirmacion]]
+id = "fuente_experiments_registro_intento5_py"
+afirmacion = "el paper cita experiments/registro_intento5.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/registro_intento5.py"
+esperado = "experiments/registro_intento5.py"
+
+[[afirmacion]]
+id = "fuente_experiments_registro_intento6_py"
+afirmacion = "el paper cita experiments/registro_intento6.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/registro_intento6.py"
+esperado = "experiments/registro_intento6.py"
+
+[[afirmacion]]
+id = "fuente_experiments_serie2_caso0_intento5_log_json"
+afirmacion = "el paper cita experiments/serie2_caso0_intento5_log.json como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/serie2_caso0_intento5_log.json"
+esperado = "experiments/serie2_caso0_intento5_log.json"
+
+[[afirmacion]]
+id = "fuente_experiments_serie2_caso0_intento6_log_json"
+afirmacion = "el paper cita experiments/serie2_caso0_intento6_log.json como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/serie2_caso0_intento6_log.json"
+esperado = "experiments/serie2_caso0_intento6_log.json"
+
+[[afirmacion]]
+id = "fuente_experiments_simetria_neff_dos_py"
+afirmacion = "el paper cita experiments/simetria_neff_dos.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/simetria_neff_dos.py"
+esperado = "experiments/simetria_neff_dos.py"
+
+[[afirmacion]]
+id = "fuente_experiments_simpson_en_las_curvas_py"
+afirmacion = "el paper cita experiments/simpson_en_las_curvas.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/simpson_en_las_curvas.py"
+esperado = "experiments/simpson_en_las_curvas.py"
+
+[[afirmacion]]
+id = "fuente_experiments_torsion_lo_que_queda_afuera_py"
+afirmacion = "el paper cita experiments/torsion_lo_que_queda_afuera.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/torsion_lo_que_queda_afuera.py"
+esperado = "experiments/torsion_lo_que_queda_afuera.py"
+
+[[afirmacion]]
+id = "fuente_experiments_validacion_bajo_la_medida_de_referencia_py"
+afirmacion = "el paper cita experiments/validacion_bajo_la_medida_de_referencia.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch experiments/validacion_bajo_la_medida_de_referencia.py"
+esperado = "experiments/validacion_bajo_la_medida_de_referencia.py"
+
+[[afirmacion]]
+id = "fuente_registers_REG_calibrate_no_corre_en_el_build_v1_md"
+afirmacion = "el paper cita registers/REG_calibrate_no_corre_en_el_build_v1.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_calibrate_no_corre_en_el_build_v1.md"
+esperado = "registers/REG_calibrate_no_corre_en_el_build_v1.md"
+
+[[afirmacion]]
+id = "fuente_registers_REG_ckm_W_fourforums_v8n_2026-10-23_md"
+afirmacion = "el paper cita registers/REG_ckm_W_fourforums_v8n_2026-10-23.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_ckm_W_fourforums_v8n_2026-10-23.md"
+esperado = "registers/REG_ckm_W_fourforums_v8n_2026-10-23.md"
+
+[[afirmacion]]
+id = "fuente_registers_REG_iap_serie2_caso0_intento2_v1_md"
+afirmacion = "el paper cita registers/REG_iap_serie2_caso0_intento2_v1.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_iap_serie2_caso0_intento2_v1.md"
+esperado = "registers/REG_iap_serie2_caso0_intento2_v1.md"
+
+[[afirmacion]]
+id = "fuente_registers_REG_iap_serie2_caso0_intento6_v1_md"
+afirmacion = "el paper cita registers/REG_iap_serie2_caso0_intento6_v1.md como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch registers/REG_iap_serie2_caso0_intento6_v1.md"
+esperado = "registers/REG_iap_serie2_caso0_intento6_v1.md"
+
+[[afirmacion]]
+id = "fuente_tests_test_epsilon_del_empate_py"
+afirmacion = "el paper cita tests/test_epsilon_del_empate.py como fuente, y esta en el repo"
+donde = "paper v41.7, [Source] / §6.9"
+comando = "git ls-files --error-unmatch tests/test_epsilon_del_empate.py"
+esperado = "tests/test_epsilon_del_empate.py"

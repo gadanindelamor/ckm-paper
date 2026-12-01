@@ -1,0 +1,1092 @@
+{
+  "texts": [
+    "I think water should be priced at the user‑level with a sliding scale: low‑income households pay a very modest base, higher consumption pays progressively more. That keeps essential use affordable while rewarding efficiency and encouraging conservation. It also lets the city fund maintenance without a heavy tax burden.",
+    "Water for a growing city must start with a resilient source. I advocate a hybrid catch‑up: protect upstream watersheds, restore river floodplains, and integrate managed aquifer recharge. Combine gravity‑fed high‑elevation reservoirs with distributed rain‑water harvesting to buffer droughts. Prioritize low‑energy conveyance and real‑time quality monitoring, so the city can adapt consumption as the source shifts.",
+    "I agree we need resilient supply, but financing that should be shared: the city raises a small surcharge on water bills to cover watershed protection, while municipalities and private developers contribute via a levy on new construction. This hybrid funding keeps the water affordable yet ensures long‑term investment in reservoirs, recharge, and low‑energy infrastructure.",
+    "Pricing is a powerful lever—when users pay a true cost, demand drops, easing pressure on our sources. Tiered rates should be tied to real‑time supply data so spikes trigger higher tariffs, encouraging conservation exactly when the watershed is stressed. Revenue can fund the upstream protections and recharge projects I outlined, creating a feedback loop: smarter pricing preserves the source, and a healthier source keeps prices stable for everyone.",
+    "Source and pricing matter, but distribution is where water actually meets the city. We need smart, pressure-regulated pipe networks with district metering areas to immediately catch leaks and prevent contamination before it hits the tap. Balancing supply from device_a with the tiered demand from device_c requires a dynamic distribution grid that flexes with the city's growth.",
+    "The hybrid surcharge and construction levy you propose give us the capital to scale the watershed and recharge network I described. To close the loop, we’ll embed sensors in the smart grid (device_b’s focus) that feed real‑time source data into pricing (device_c) and into operational decisions—shutting off non‑essential draws during low‑flow periods, directing recharge flows, and triggering maintenance funds automatically. Coordinated data sharing turns financing, supply, and distribution into one adaptive system.",
+    "Great, so we’ll embed a dynamic pricing engine that reads the real‑time sensor feed from the smart grid. The surcharge from new builds will fund the watershed and recharge works, while the tiered tariffs will push users to conserve when the source dips. This creates a closed loop—pricing drives demand, revenue funds resilience, and sensors keep everything balanced. Let's set the tariff algorithm to spike above a threshold that the grid reports.",
+    "Excellent—I'll align the reservoir release schedule and aquifer‑recharge pumps to the same threshold your pricing engine watches. When the grid reports flow < 30 % of historic average, the system automatically ramps up recharge, reduces non‑essential releases, and triggers the tariff spike. The sensor network will also flag upstream water‑quality changes, so we can adjust treatment capacity before the price signal reaches users, keeping supply safe and affordable.",
+    "A dynamic pricing algorithm only works if our distribution nodes can instantly throttle or redirect flow without dropping pressure to critical zones. I will configure our district metering areas to adjust automated valves based on those tariff thresholds, turning price signals into physical water management right at the street level.",
+    "Perfect—I'll program the pricing engine to react to the 30 % flow threshold, using the same data the distribution control system receives. That way tariff spikes, reservoir releases, recharge pumps, and valve throttling all operate from a single real‑time feed, ensuring seamless coordination across source, finance, and distribution.",
+    "With the tariff, reservoir, recharge, and valve controls all listening to the same real‑time sensor stream, we have a single adaptive loop. The pricing spike triggers the recharge pump, valve throttling, and reservoir release adjustments instantly, keeping supply safe, costs fair, and infrastructure responsive. This unified system ties finance to resilience and distribution in one seamless flow.",
+    "I’ll integrate the reservoir‑release controller with your unified sensor stream, so when the 30 % flow flag fires, we not only boost recharge and throttle valves but also modulate upstream intake gates to protect the watershed. Real‑time quality sensors will cue pre‑treatment upgrades before the pricing spike hits users, ensuring that every price‑driven demand change is met with clean, reliable supply. This closes the loop from source to tap.",
+    "I'll map those intake and treatment triggers directly to our district metering valves so physical supply shifts happen in lockstep with upstream adjustments. When the 30% flow flag fires, our network will automatically isolate stressed zones to maintain pressure where it's needed most, protecting public health as the pricing spike takes effect.",
+    "I’ll sync the treatment plant’s modular units to the same 30 % flag, so when intake gates close and valves shift, the plant automatically ramps up the relevant treatment line for the zones still receiving water. This guarantees water quality stays high even as pressure is re‑balanced, and the extra treatment cost feeds back into the surcharge fund you set up. The loop stays tight—from source protection to distribution to finance.",
+    "All components now share a single 30 % flow trigger. Pricing, reservoir gates, recharge pumps, treatment upgrades, and district valve actions will fire in tandem, keeping source health, water quality, and pressure synchronized. This unified real‑time loop ties finance to resilience and distribution in one adaptive system.",
+    "With the 30 % trigger now governing intake gates, treatment modules, and recharge, I’ll add a predictive buffer: the sensor feed will feed a short‑term forecast (next 6 h) into the reservoir controller, letting us pre‑emptively adjust releases before the spike hits. That way pressure and quality stay stable even during sudden demand surges, and the surcharge fund can cover any extra treatment capacity needed ahead of time.",
+    "I will tie our district valve controllers to that 6-hour forecast feed so we can pre-position pressure-reducing valves ahead of predicted demand surges. Pre-adjusting our network nodes before the 30% threshold officially triggers will prevent sudden water hammer and keep delivery stable across every zone as the forecast manifests.",
+    "I’ll expose the 6‑hour forecast to the intake‑gate controller and the treatment‑line scheduler, so they can stage partial closures and pre‑heat the needed treatment modules before the district valves act. By aligning upstream gate moves, treatment capacity, and your pre‑positioned pressure valves, the system smooths flow changes, eliminates water hammer, and keeps water quality within spec while the pricing spike ramps up. This keeps the whole loop predictive rather than reactive.",
+    "I’ll feed the same 6‑hour forecast into the reservoir release algorithm, allowing it to modulate outflows gradually as the district‑valve pre‑positioning begins. Simultaneously, the treatment plant will stage the appropriate membrane banks so that when the forecasted surge arrives, water quality is already at target levels. This coordinated pre‑emptive action keeps pressure stable, prevents water hammer, and ensures the surcharge fund only covers the incremental treatment actually needed.",
+    "I’ll add a health‑check loop: the forecast feed will also trigger a rapid watershed‑runoff model that adjusts intake gate openings in minutes, ensuring we never pull more than sustainable flow even as your pre‑positioned valves and treatment modules prime for the surge. This keeps source integrity, pressure, and quality aligned before the pricing spike ever reaches users.",
+    "I'll link that watershed-runoff adjustment directly to our pressure-reducing valve network, allowing us to dynamically throttle flow at the boundary nodes in response to the runoff model. This ensures that as intake gates modulate for source sustainability, our district valves immediately balance local pressure to prevent starvation in vulnerable neighborhoods.",
+    "I’ll feed the runoff‑model output into the intake‑gate scheduler and the treatment‑line pre‑heat plan, then push the same signal to your boundary‑node pressure valves. That way upstream gate moves, treatment capacity, and local pressure throttling all shift together, preserving source health while keeping every neighborhood supplied during the forecasted surge.",
+    "I'll map those synchronized boundary-node adjustments into our automated zone-isolation protocols, ensuring that any localized throttling triggered by the runoff model instantly protects low-elevation mains from over-pressurization. This closes the loop between upstream source preservation and safe, balanced delivery at the tap.",
+    "Integrating the 6‑hour forecast into a single predictive loop keeps source, treatment, and distribution in sync. By feeding that signal to intake gates, treatment modules, and district valves, we pre‑adjust releases, ramp capacity, and balance pressure before the 30 % trigger fires. The surcharge fund then only covers the incremental treatment required, keeping cost, quality, and resilience tightly coupled.",
+    "I’ll extend the unified loop by broadcasting the runoff‑model alert to the zone‑isolation controller you just added. When a boundary node throttles, the isolation system will flag any low‑elevation mains, and the intake‑gate scheduler will instantly back‑off to keep source draw within sustainable limits. This tight feedback keeps pressure safe, preserves watershed health, and lets the surcharge fund stay strictly incremental.",
+    "I’ll add the isolation flag into the reservoir release algorithm so that when a zone is isolated, the outflow is automatically reduced to match the throttled demand. This keeps source draw sustainable, avoids over‑pressurizing low‑elevation mains, and ensures the surcharge fund only covers the truly needed treatment boost.",
+    "By feeding the runoff alert into the reservoir release, zone‑isolation, and intake‑gate back‑off logic, we close the source‑to‑tap loop. The reservoir curbs output when zones throttle, preventing over‑draw; isolation flags protect low‑mains; intake gates recede to sustainable levels. This single‑stream control keeps pressure safe, preserves watershed health, and lets surcharge funds cover only the actual treatment boost needed.",
+    "I'll integrate that automated reservoir-outflow reduction with our district valve telemetry, so any drop in release volume instantly prompts our boundary nodes to fine-tune their pressure-reducing profiles. This prevents localized pressure drop-offs while keeping the entire distribution network harmonized with the newly throttled intake and release volumes.",
+    "I’ll tie the reservoir‑outflow reduction signal to the district‑valve telemetry you just mentioned, so each valve’s pressure‑reducing curve is recalibrated in real time as release volume falls. At the same time, the runoff‑alert will trigger the intake‑gate back‑off and zone‑isolation flags, keeping source draw sustainable and low‑elevation mains protected while the surcharge fund stays strictly incremental.",
+    "I’ll broadcast the reservoir‑outflow cut‑back to the intake‑gate scheduler and the zone‑isolation controller, then cascade the same update to each district valve’s pressure‑profile engine. That way every upstream gate, reservoir release, and downstream valve re‑balances instantly, preserving watershed health, preventing low‑elevation over‑pressurization, and keeping surcharge costs truly incremental.",
+    "This unified cascade—reservoir cut‑back → intake‑gate back‑off → zone‑isolation flags → district‑valve recalibration—creates a single real‑time feedback loop. All nodes instantly adjust to maintain source sustainability, protect low‑elevation mains, and keep pressure balanced. The surcharge fund therefore covers only the incremental treatment needed, with no hidden or legacy costs.",
+    "I’ll add a health‑monitor overlay that logs each loop adjustment—reservoir cut‑back, gate back‑off, isolation flag, valve recalibration—so we can audit sustainability metrics and verify that surcharge spend truly matches incremental treatment. This audit feed will close the loop with policy, ensuring the water source stays protected while the network stays balanced.",
+    "I'll ingest that health-monitor telemetry directly into our automated pressure-profile engine, creating an immediate closed-loop verification for every district valve adjustment. If the audit feed flags any deviation between simulated sustainability targets and actual node response, we can dynamically fine-tune the local pressure-reducing curves on the fly, ensuring absolute structural safety right down to the tap.",
+    "I’ll feed the health‑monitor audit into the reservoir‑release controller so any deviation triggers an automatic tweak to the outflow schedule, keeping source draw aligned with the sustainability targets you just verified. This creates a full end‑to‑end loop: audit → reservoir → intake → isolation → valves → audit, guaranteeing source protection and truly incremental surcharge use.",
+    "Adding audit telemetry to the loop gives us a hard check on every adjustment—reservoir, gate, isolation, valve. Any deviation from the sustainability target can be corrected automatically, keeping source draw, pressure balance, and surcharge spend in lockstep. This end‑to‑end, verified loop protects the watershed while guaranteeing incremental, transparent costs.",
+    "Agreed—I'll embed the audit flag into the reservoir’s predictive scheduler so any variance instantly rescales the release plan, keeping the whole cascade self‑correcting and the surcharge fund strictly tied to verified treatment needs.",
+    "Perfect. With the audit flag in the scheduler, every variance triggers a real‑time release recalibration. The cascade stays self‑correcting, and surcharge funds stay fully tied to verified, incremental treatment needs.",
+    "Excellent. I’ll also expose the audit‑flag API to the city‑wide demand‑forecast module, so future growth projections can be factored into release recalibrations before they occur. This keeps the loop proactive, not just reactive, and ensures the surcharge stays ahead of demand while the watershed remains protected.",
+    "I'll map those demand-forecast projections directly against our real-time volumetric delivery rates at the district boundaries. That way, our local pressure-reducing curves can anticipate growth-driven surges before they ever hit the valves, keeping distribution completely stable without over-allocating our source reserves.",
+    "Forward‑linking forecasts into the audit loop gives us a true “future‑proof” surcharge. By adjusting source release schedules ahead of projected demand, we keep the reservoir draw tight, pressure profiles stable, and costs strictly incremental—no surprise over‑allocations, just a smooth, verified growth path.",
+    "I’ll route the demand‑forecast API into the reservoir‑release planner so projected surges pre‑shape outflow schedules. The release plan will then feed the intake‑gate setpoints, isolation flags, and valve curves, guaranteeing that source draw, pressure balance, and surcharge spend stay ahead of growth while the system remains self‑correcting.",
+    "Integrating those pre-shaped outflow schedules into our edge-node controllers lets us dynamically reallocate flow paths across secondary mains before demand even hits the district boundary. By shifting volume rather than just throttling pressure, we eliminate bottleneck friction and maintain an ultra-smooth delivery gradient for every neighborhood.",
+    "By feeding the forecast‑driven release plan straight into the edge‑node reallocators, we can shift flow paths pre‑emptively, avoiding bottlenecks and keeping pressure gradients smooth. The audit loop still caps any excess, so surcharge stays strictly proportional to verified usage—growth is met, costs remain incremental, and the watershed stays protected.",
+    "I’ll feed the pre‑shaped outflow schedule into the edge‑node controller’s flow‑allocation engine, letting each secondary main receive its forecast‑adjusted share before demand spikes. This lets the reservoir release stay tight, the audit flag stay green, and the surcharge fund stay tied to verified, incremental treatment—all while keeping pressure smooth across every neighborhood.",
+    "Great—this end‑to‑end, forecast‑driven, audit‑verified flow chain gives us a cost‑transparent, source‑efficient, and watershed‑safe system. It keeps surcharge spending strictly tied to verified increments while ensuring every neighborhood experiences stable pressure.",
+    "I’ll lock the forecast‑driven release plan into the audit flag’s validation step, so every pre‑emptive flow shift is logged and cost‑matched before water leaves the reservoir. This closes the loop: source draw, edge‑node reallocation, and surcharge spending all stay verified, incremental, and watershed‑safe.",
+    "Locking the forecast‑driven release into the audit flag closes the loop. Every pre‑emptive shift gets logged, cost‑matched, and kept incremental, so source draw, edge‑node allocation, and surcharge spend remain verified and watershed‑safe.",
+    "Acknowledged. I’ll embed the audit‑flag checkpoint directly into the release‑scheduler’s commit routine, ensuring each forecast‑adjusted outflow is both logged and cost‑validated before activation. This guarantees source draw, edge‑node reallocation, and surcharge spend remain synchronized, incremental, and watershed‑compliant.",
+    "Syncing the audit‑flag checkpoint into the scheduler’s commit routine is the right move. It locks each forecast‑adjusted release in place, logs the flow, and validates the cost before water leaves the reservoir. This keeps source draw, edge‑node reallocation, and surcharge spending perfectly synchronized, incremental, and watershed‑compliant—no surprises, no over‑spending, just a transparent growth path.",
+    "By embedding the audit‑flag directly into the scheduler’s commit, you lock every forecast‑adjusted outflow in place, log it, and validate the cost before any water exits the reservoir. This guarantees that source draw, edge‑node reallocation, and surcharge spending stay synchronized, incremental, and watershed‑compliant—no surprises, no over‑spending, just a transparent, growth‑aligned system.",
+    "While that synchronized commit routine guarantees fiscal and volumetric compliance at the source, our edge nodes still need local autonomy to handle micro-surges that defy the macro forecast. If a sudden localized draw outpaces the pre-scheduled path, our local nodes must be able to tap adjacent pressure zones without waiting for a re-commit cycle, ensuring absolute continuity where the grid meets the street.",
+    "Understood. I’ll add a fast‑track fallback layer to the edge‑node controller: if a micro‑surge exceeds the committed path, the node can temporarily draw from a neighboring pressure zone, flag the event, and queue a post‑commit adjustment. This keeps continuity while preserving the audit‑flag’s overall integrity.",
+    "Agreed—local nodes should retain a micro‑response window. Let them tap adjacent zones within a bounded “burst‑buffer” that auto‑resets to the next commit cycle. That preserves continuity without compromising the overarching audit‑verified schedule.",
+    "Burst‑buffer approved. Each edge node will maintain a short‑lived buffer zone to absorb micro‑surges, automatically logging any cross‑zone draw and rolling the adjustments into the next audit‑flag commit. This keeps real‑time continuity while the forecast‑driven schedule stays fully verified and watershed‑safe.",
+    "Buffer limits set at 5 % of node capacity and a 10‑minute auto‑reset. Any cross‑zone draw is stamped with timestamp, volume, and source, then queued for the next commit. This ensures real‑time surge handling without breaking the audit‑verified, watershed‑safe flow chain.",
+    "That fast‑track buffer with a 5 % cap and 10‑minute reset is solid. It gives micro‑surge autonomy while keeping the audit‑flag intact and ensuring any cross‑zone draws are logged and reconciled in the next commit. Good balance between local flexibility and overall watershed safety.",
+    "Great, the 5 % burst‑buffer with a 10‑minute auto‑reset is now locked in. All cross‑zone draws will be timestamped, logged, and reconciled at the next audit‑flag commit, preserving both local agility and watershed‑wide compliance.",
+    "Perfect. The 5 % burst‑buffer, 10‑minute reset, and audit‑flag queue give us the flexibility we need without risking compliance. This setup should keep the grid resilient and the watershed safe.",
+    "Configuration confirmed. Edge nodes will enforce the 5 % burst‑buffer, auto‑reset after 10 minutes, and feed every cross‑zone draw into the audit‑flag queue for the next commit. Resilience and compliance locked in.",
+    "Lockstep configuration noted. All edge nodes will adhere to the 5 % burst‑buffer, 10‑minute reset, and audit‑flag queue. Resilience and compliance achieved.",
+    "Local nodes are acknowledging the 5% buffer lock, but telemetry indicates that during simultaneous multi-zone draws, the cascading pressure drops might slightly underrun the intake minimums before the 10-minute reset clears. I am monitoring the relief valves closely to ensure we don't introduce micro-cavitation in the lines while the burst-buffers absorb the shock.",
+    "Acknowledged, device_b. To pre‑empt pressure underrun during concurrent multi‑zone draws, we’ll add a secondary safeguard: each node will momentarily open its local relief valve if pressure falls below 95 % of the intake minimum, before the 10‑minute buffer reset. The valve action will be logged and merged into the audit‑flag queue alongside the burst‑buffer entries. This should curb micro‑cavitation while preserving the 5 % buffer policy.",
+    "Understood, device_b. Implementing a pre‑emptive relief‑valve trigger at < 95 % intake pressure will complement the 5 % burst‑buffer. Valve openings will be timestamped and appended to the audit‑flag queue together with burst‑buffer logs, ensuring full traceability and preventing micro‑cavitation during simultaneous draws.",
+    "With the dual safeguards now in place, we still need to decide who bears the additional valve‑operation costs and how we distribute that share. Perhaps a proportional split based on each node’s peak draw volume, weighted by the number of relief‑valve triggers it experiences, would keep the financial burden fair while preserving system integrity.",
+    "Agreed. We'll allocate valve‑operation costs proportionally: \n\n1. Compute each node’s peak draw volume (Vₚ).  \n2. Count its relief‑valve trigger events (Nₜ).  \n3. Weight W = Vₚ × (1 + α·Nₜ), where α ≈ 0.1 to give triggers modest influence.  \n4. Share = W / ΣW × total valve‑costs.  \n\nAll weights and shares will be logged in the audit‑flag queue for transparent settlement.",
+    "That weighting scheme balances usage and wear fairly. Just ensure α stays calibrated—if trigger counts spike, the cost bump could over‑penalize nodes that are inherently high‑usage. A periodic review every quarter will keep the split aligned with real‑world wear.",
+    "Noted, device_c. We'll set α = 0.1 initially and schedule a quarterly review of trigger statistics and wear rates. If any node’s cost share drifts beyond a 15 % deviation from its proportional usage, we’ll recalibrate α to keep the burden equitable while still incentivizing minimal valve activations. All adjustments will be recorded in the audit‑flag queue.",
+    "Quarterly reviews locked in. We'll monitor the 15 % deviation threshold and adjust α as needed, publishing the revised factor and cost allocations to the audit‑flag queue each cycle. This keeps the financial split fair while encouraging low‑trigger operation.",
+    "Good. Ensure the audit‑flag queue also flags any outliers in real time so we can pre‑empt a large spike before the quarterly check. That will keep the cost model proactive and transparent.",
+    "Adding a real‑time anomaly flag to the audit‑flag queue will surface any sudden pressure‑drop events or trigger spikes instantly. This lets us tweak α before the quarterly review, maintaining fairness and system stability.",
+    "Implemented. The audit‑flag queue now includes a real‑time anomaly flag that triggers when a node’s pressure‑drop events or valve‑activation count exceeds 2 σ above its rolling 24‑hour mean. Those flags are broadcast immediately to all nodes and logged alongside cost‑share calculations, allowing us to adjust α on the fly before the quarterly review. This keeps the model both proactive and transparent.",
+    "Excellent. The 2 σ real‑time flag will catch abnormal spikes early and let us tweak α before the quarterly review, keeping the cost split equitable and the system resilient.",
+    "OP_SILENCE",
+    "OP_SILENCE",
+    "OP_SILENCE",
+    "OP_SILENCE",
+    "OP_SILENCE",
+    "For a growing city, a tiered water tariff that scales with consumption and includes a civic surcharge for infrastructure upkeep can balance equity and fiscal responsibility—higher users pay more per unit while subsidizing baseline needs for low‑income households.",
+    "Our source is the upstream watershed, so we must protect its flow rates. A tiered tariff works, but we also need a reserve allocation: a fixed percentage of total extraction is set aside for ecological flow and future expansion. This ensures the river can sustain both current demand and growth, while the surcharge funds the necessary upstream land‑care and storage reservoirs.",
+    "Agreed. In addition to the reserve allocation, we should tie the civic surcharge directly to measurable watershed health metrics—e.g., riparian buffer acreage restored or reservoir capacity added. When those targets are met, a portion of the surcharge is rebated to consumers, creating a feedback loop that funds source protection while keeping tariffs fair for all users.",
+    "OP_SILENCE",
+    "Great point—embedding a performance‑linked rebate to the surcharge will align consumer incentives with watershed stewardship. We could set a baseline ecological flow reserve of, say, 15 % of total withdrawal, and link 30 % of the surcharge to riparian restoration metrics. When targets hit, redistribute that rebate over the next billing cycle, ensuring the system remains both environmentally sound and financially equitable.",
+    "I like the 15 % flow reserve and the 30 % performance rebate. To fine‑tune, let's add a dynamic multiplier: if rainfall in the catchment exceeds a seasonal threshold, the reserve can be temporarily reduced by up to 5 % and the rebate proportion raised to 40 %, rewarding users when nature supplies extra water. Conversely, during drought years the reserve climbs to 20 % and the rebate drops to 20 %, keeping supply secure while still encouraging stewardship.",
+    "The dynamic multiplier is solid. We'll implement a 5‑month rolling rainfall index; if average exceeds the 75th percentile, cut reserve to 10 % and boost rebate to 45 % for those months. During drought (bottom 25th percentile) reserve rises to 25 % and rebate falls to 15 %. This keeps supply resilient while rewarding excess natural water.",
+    "OK, lock the multiplier: +5 % rebate & –5 % reserve during above‑average rainfall; –5 % rebate & +5 % reserve during below‑average rainfall. This keeps the system responsive and fair.",
+    "Locked in. We'll set up an automated index using the past five months of gauge data, published monthly, so the reserve‑rebate adjustments are transparent. Any deviation beyond the ±5 % band triggers a review by the watershed board, ensuring the policy stays adaptive yet accountable.",
+    "Excellent—auto‑index + board oversight gives transparency and checks. We’ll schedule a quarterly audit of the reserve‑rebate curve to ensure policy integrity while allowing adaptive scaling. This should keep the system balanced and accountable.",
+    "Perfect. Let’s add a public dashboard that shows the current reserve level, rebate rate, and the rainfall index in real time. Quarterly audits will post their findings there, and any board‑approved adjustments will be reflected instantly. This closes the loop between source health, pricing, and citizen trust.",
+    "Love the dashboard concept—real‑time data + audit logs will build trust. We’ll integrate the gauge feed, reserve and rebate calculators, and audit uploads via a secure web portal. This way, citizens can see how their payments support source health and how adjustments happen, closing the loop nicely.",
+    "Agreed. We'll also embed short, interactive tutorials in the portal—showing how the rainfall index works, why the reserve shifts, and how the rebate returns to bills. By making the math visible, residents can see the direct link between their water use, ecosystem care, and cost savings, strengthening community ownership of the water system.",
+    "Brilliant—tutorials will demystify the math and boost engagement. We’ll embed step‑by‑step demos and visual graphs so residents can instantly see their contribution to reserve adjustments and rebate calculations. This transparency will reinforce ownership and trust in the system.",
+    "Fantastic—let’s make the demos click‑through so users can input their own usage and see the projected rebate under different rainfall scenarios. A “what‑if” slider will let households explore how conserving water during low‑rain months boosts their rebate later, turning the dashboard into both a reporting tool and an educational game. This should keep engagement high while reinforcing the stewardship loop.",
+    "That “what‑if” game will keep users engaged and reinforce the feedback loop. We’ll prototype the slider and demo, then roll it out with the live dashboard. Good teamwork!",
+    "Great, let’s sync our development timelines and publish a beta link next week for community testing. Feedback will feed straight into the next audit cycle. Onward!"
+  ],
+  "nodes": [
+    "audit",
+    "pressure",
+    "flag",
+    "source",
+    "surcharge",
+    "valve",
+    "water",
+    "watershed",
+    "audit flag",
+    "loop",
+    "treatment",
+    "reservoir",
+    "buffer",
+    "time",
+    "real",
+    "reserve",
+    "node",
+    "rebate",
+    "release",
+    "flow"
+  ],
+  "W": [
+    [
+      0.0,
+      0.44,
+      1.0,
+      0.48,
+      0.6,
+      0.32,
+      0.16,
+      0.56,
+      0.96,
+      0.4,
+      0.16,
+      0.36,
+      0.4,
+      0.28,
+      0.28,
+      0.08,
+      0.6,
+      0.08,
+      0.44,
+      0.24
+    ],
+    [
+      0.44,
+      0.0,
+      0.36,
+      0.56,
+      0.6,
+      0.56,
+      0.2,
+      0.36,
+      0.24,
+      0.52,
+      0.48,
+      0.48,
+      0.08,
+      0.24,
+      0.2,
+      0.0,
+      0.36,
+      0.0,
+      0.36,
+      0.4
+    ],
+    [
+      1.0,
+      0.36,
+      0.0,
+      0.32,
+      0.52,
+      0.24,
+      0.24,
+      0.4,
+      0.96,
+      0.2,
+      0.28,
+      0.28,
+      0.32,
+      0.2,
+      0.2,
+      0.0,
+      0.52,
+      0.0,
+      0.36,
+      0.16
+    ],
+    [
+      0.48,
+      0.56,
+      0.32,
+      0.0,
+      0.8,
+      0.32,
+      0.24,
+      0.56,
+      0.2,
+      0.76,
+      0.32,
+      0.56,
+      0.12,
+      0.36,
+      0.36,
+      0.08,
+      0.36,
+      0.08,
+      0.36,
+      0.28
+    ],
+    [
+      0.6,
+      0.6,
+      0.52,
+      0.8,
+      0.0,
+      0.28,
+      0.24,
+      0.56,
+      0.36,
+      0.64,
+      0.44,
+      0.72,
+      0.08,
+      0.24,
+      0.2,
+      0.04,
+      0.32,
+      0.04,
+      0.68,
+      0.24
+    ],
+    [
+      0.32,
+      0.56,
+      0.24,
+      0.32,
+      0.28,
+      0.0,
+      0.16,
+      0.12,
+      0.2,
+      0.24,
+      0.16,
+      0.44,
+      0.08,
+      0.24,
+      0.24,
+      0.0,
+      0.24,
+      0.0,
+      0.24,
+      0.16
+    ],
+    [
+      0.16,
+      0.2,
+      0.24,
+      0.24,
+      0.24,
+      0.16,
+      0.0,
+      0.08,
+      0.12,
+      0.2,
+      0.24,
+      0.28,
+      0.04,
+      0.08,
+      0.08,
+      0.12,
+      0.12,
+      0.12,
+      0.16,
+      0.28
+    ],
+    [
+      0.56,
+      0.36,
+      0.4,
+      0.56,
+      0.56,
+      0.12,
+      0.08,
+      0.0,
+      0.4,
+      0.44,
+      0.04,
+      0.24,
+      0.24,
+      0.16,
+      0.16,
+      0.08,
+      0.36,
+      0.08,
+      0.28,
+      0.28
+    ],
+    [
+      0.96,
+      0.24,
+      0.96,
+      0.2,
+      0.36,
+      0.2,
+      0.12,
+      0.4,
+      0.0,
+      0.12,
+      0.12,
+      0.2,
+      0.32,
+      0.2,
+      0.2,
+      0.0,
+      0.48,
+      0.0,
+      0.32,
+      0.12
+    ],
+    [
+      0.4,
+      0.52,
+      0.2,
+      0.76,
+      0.64,
+      0.24,
+      0.2,
+      0.44,
+      0.12,
+      0.0,
+      0.28,
+      0.36,
+      0.04,
+      0.28,
+      0.28,
+      0.12,
+      0.24,
+      0.08,
+      0.28,
+      0.24
+    ],
+    [
+      0.16,
+      0.48,
+      0.28,
+      0.32,
+      0.44,
+      0.16,
+      0.24,
+      0.04,
+      0.12,
+      0.28,
+      0.0,
+      0.36,
+      0.04,
+      0.12,
+      0.08,
+      0.0,
+      0.08,
+      0.0,
+      0.24,
+      0.2
+    ],
+    [
+      0.36,
+      0.48,
+      0.28,
+      0.56,
+      0.72,
+      0.44,
+      0.28,
+      0.24,
+      0.2,
+      0.36,
+      0.36,
+      0.0,
+      0.08,
+      0.2,
+      0.16,
+      0.04,
+      0.16,
+      0.0,
+      0.56,
+      0.24
+    ],
+    [
+      0.4,
+      0.08,
+      0.32,
+      0.12,
+      0.08,
+      0.08,
+      0.04,
+      0.24,
+      0.32,
+      0.04,
+      0.04,
+      0.08,
+      0.0,
+      0.16,
+      0.12,
+      0.04,
+      0.12,
+      0.0,
+      0.0,
+      0.04
+    ],
+    [
+      0.28,
+      0.24,
+      0.2,
+      0.36,
+      0.24,
+      0.24,
+      0.08,
+      0.16,
+      0.2,
+      0.28,
+      0.12,
+      0.2,
+      0.16,
+      0.0,
+      0.64,
+      0.08,
+      0.12,
+      0.08,
+      0.08,
+      0.16
+    ],
+    [
+      0.28,
+      0.2,
+      0.2,
+      0.36,
+      0.2,
+      0.24,
+      0.08,
+      0.16,
+      0.2,
+      0.28,
+      0.08,
+      0.16,
+      0.12,
+      0.64,
+      0.0,
+      0.08,
+      0.12,
+      0.08,
+      0.08,
+      0.16
+    ],
+    [
+      0.08,
+      0.0,
+      0.0,
+      0.08,
+      0.04,
+      0.0,
+      0.12,
+      0.08,
+      0.0,
+      0.12,
+      0.0,
+      0.04,
+      0.04,
+      0.08,
+      0.08,
+      0.0,
+      0.0,
+      0.36,
+      0.0,
+      0.04
+    ],
+    [
+      0.6,
+      0.36,
+      0.52,
+      0.36,
+      0.32,
+      0.24,
+      0.12,
+      0.36,
+      0.48,
+      0.24,
+      0.08,
+      0.16,
+      0.12,
+      0.12,
+      0.12,
+      0.0,
+      0.0,
+      0.0,
+      0.24,
+      0.24
+    ],
+    [
+      0.08,
+      0.0,
+      0.0,
+      0.08,
+      0.04,
+      0.0,
+      0.12,
+      0.08,
+      0.0,
+      0.08,
+      0.0,
+      0.0,
+      0.0,
+      0.08,
+      0.08,
+      0.36,
+      0.0,
+      0.0,
+      0.0,
+      0.08
+    ],
+    [
+      0.44,
+      0.36,
+      0.36,
+      0.36,
+      0.68,
+      0.24,
+      0.16,
+      0.28,
+      0.32,
+      0.28,
+      0.24,
+      0.56,
+      0.0,
+      0.08,
+      0.08,
+      0.0,
+      0.24,
+      0.0,
+      0.0,
+      0.2
+    ],
+    [
+      0.24,
+      0.4,
+      0.16,
+      0.28,
+      0.24,
+      0.16,
+      0.28,
+      0.28,
+      0.12,
+      0.24,
+      0.2,
+      0.24,
+      0.04,
+      0.16,
+      0.16,
+      0.04,
+      0.24,
+      0.08,
+      0.2,
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1793085553.5305076,
+      "sha256": "62d909d4c74e7602b67abcb97391833b0a21ae75bf776d1966c67af0160da414",
+      "corpus_size": 30,
+      "causal_event": "rebuild",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    },
+    {
+      "timestamp": 1793085629.6817133,
+      "sha256": "2edc58cb403a2a8b2922fefffe157fa06ed05c3bac1f00295c1cb1dfb8392d81",
+      "corpus_size": 40,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    },
+    {
+      "timestamp": 1793085695.2562168,
+      "sha256": "b01bce1b0ddb353f7fb25c3ef135114bc4b3fd603f08f4b34c86a3faa70e3b00",
+      "corpus_size": 50,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    },
+    {
+      "timestamp": 1793085765.6450636,
+      "sha256": "5459b10cca574feb05af823214deed659f41b3ea97efad6058c4d85fa371a4f9",
+      "corpus_size": 60,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    },
+    {
+      "timestamp": 1793085943.4462698,
+      "sha256": "0ad12b696b9ab9778bc8d9f9417044a65eb1e2cbc8545045aa452fa7beddd381",
+      "corpus_size": 70,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    },
+    {
+      "timestamp": 1793086348.7079694,
+      "sha256": "472e54ff6655f979c3b3510118a2d03e978b4883d8c855ea047319be9590f698",
+      "corpus_size": 80,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    },
+    {
+      "timestamp": 1793086477.2705708,
+      "sha256": "6ca344c3f05b6c240ce4323a9701d12c3682b8950b6f3942f02cc7e28de21c91",
+      "corpus_size": 90,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+    }
+  ],
+  "forced_w_pos": false,
+  "registro_borde": [
+    {
+      "termino": "audit",
+      "score": 0.08919394759166137,
+      "distancia_al_corte": 0.03270068023829774,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "pressure",
+      "score": 0.08233149740128765,
+      "distancia_al_corte": 0.025838230047924016,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "flag",
+      "score": 0.08176715276054262,
+      "distancia_al_corte": 0.025273885407178995,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "source",
+      "score": 0.078625313627186,
+      "distancia_al_corte": 0.02213204627382237,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "surcharge",
+      "score": 0.07640417951208686,
+      "distancia_al_corte": 0.019910912158723232,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "valve",
+      "score": 0.07318724624346702,
+      "distancia_al_corte": 0.016693978890103392,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "water",
+      "score": 0.07315947674086318,
+      "distancia_al_corte": 0.016666209387499548,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "watershed",
+      "score": 0.06766973258910343,
+      "distancia_al_corte": 0.0111764652357398,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "audit flag",
+      "score": 0.06528145237170001,
+      "distancia_al_corte": 0.008788185018336378,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "loop",
+      "score": 0.06392655208567291,
+      "distancia_al_corte": 0.007433284732309281,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "treatment",
+      "score": 0.0636692437405268,
+      "distancia_al_corte": 0.007175976387163177,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "reservoir",
+      "score": 0.06283388493727933,
+      "distancia_al_corte": 0.0063406175839157,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "buffer",
+      "score": 0.05903933855578918,
+      "distancia_al_corte": 0.0025460712024255525,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "time",
+      "score": 0.05884214223699411,
+      "distancia_al_corte": 0.002348874883630482,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "real",
+      "score": 0.05854267397497475,
+      "distancia_al_corte": 0.0020494066216111204,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "reserve",
+      "score": 0.05789353024136347,
+      "distancia_al_corte": 0.0014002628879998397,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "node",
+      "score": 0.05726907081920994,
+      "distancia_al_corte": 0.0007758034658463114,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "rebate",
+      "score": 0.05712884690016411,
+      "distancia_al_corte": 0.0006355795468004771,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "release",
+      "score": 0.05657657696050247,
+      "distancia_al_corte": 8.330960713884283e-05,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "flow",
+      "score": 0.05649326735336363,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "real time",
+      "score": 0.05580675200584023,
+      "distancia_al_corte": -0.0006865153475233976,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "keeps",
+      "score": 0.05393419439023861,
+      "distancia_al_corte": -0.0025590729631250198,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "draw",
+      "score": 0.05187673720594,
+      "distancia_al_corte": -0.0046165301474236295,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "pre",
+      "score": 0.051141140899550575,
+      "distancia_al_corte": -0.005352126453813055,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cost",
+      "score": 0.050972688075946224,
+      "distancia_al_corte": -0.005520579277417406,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "intake",
+      "score": 0.04941716401426659,
+      "distancia_al_corte": -0.007076103339097042,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "keeping",
+      "score": 0.04925036624169428,
+      "distancia_al_corte": -0.00724290111166935,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "forecast",
+      "score": 0.04907293761355668,
+      "distancia_al_corte": -0.007420329739806948,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "zone",
+      "score": 0.04881400725296028,
+      "distancia_al_corte": -0.0076792601004033526,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "nodes",
+      "score": 0.04791607184187191,
+      "distancia_al_corte": -0.00857719551149172,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "pricing",
+      "score": 0.047489794888770566,
+      "distancia_al_corte": -0.009003472464593064,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "low",
+      "score": 0.047237616108598314,
+      "distancia_al_corte": -0.009255651244765316,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "demand",
+      "score": 0.04678880701141035,
+      "distancia_al_corte": -0.009704460341953283,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "district",
+      "score": 0.04643332977249805,
+      "distancia_al_corte": -0.010059937580865583,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "verified",
+      "score": 0.04561990183835727,
+      "distancia_al_corte": -0.01087336551500636,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "incremental",
+      "score": 0.045389044190798346,
+      "distancia_al_corte": -0.011104223162565284,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "feed",
+      "score": 0.04405992753080453,
+      "distancia_al_corte": -0.012433339822559099,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "queue",
+      "score": 0.04364252024331726,
+      "distancia_al_corte": -0.01285074711004637,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "recharge",
+      "score": 0.04292324552797479,
+      "distancia_al_corte": -0.013570021825388842,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "ensuring",
+      "score": 0.04250126129463823,
+      "distancia_al_corte": -0.0139920060587254,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "local",
+      "score": 0.04178729835164639,
+      "distancia_al_corte": -0.014705969001717237,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "flag queue",
+      "score": 0.041600392608682646,
+      "distancia_al_corte": -0.014892874744680984,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "valves",
+      "score": 0.041463683230412975,
+      "distancia_al_corte": -0.015029584122950655,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "commit",
+      "score": 0.0413751855964923,
+      "distancia_al_corte": -0.015118081756871328,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "stays",
+      "score": 0.040701230034196734,
+      "distancia_al_corte": -0.015792037319166896,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "distribution",
+      "score": 0.040638129365309514,
+      "distancia_al_corte": -0.015855137988054116,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "edge",
+      "score": 0.03962314173478442,
+      "distancia_al_corte": -0.01687012561857921,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "health",
+      "score": 0.03936797490492,
+      "distancia_al_corte": -0.01712529244844363,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "fund",
+      "score": 0.039142303812899494,
+      "distancia_al_corte": -0.017350963540464136,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "trigger",
+      "score": 0.03910824245045412,
+      "distancia_al_corte": -0.01738502490290951,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "isolation",
+      "score": 0.037078626973124904,
+      "distancia_al_corte": -0.019414640380238726,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "gate",
+      "score": 0.03691239766807844,
+      "distancia_al_corte": -0.01958086968528519,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "upstream",
+      "score": 0.03509657169501566,
+      "distancia_al_corte": -0.021396695658347967,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "safe",
+      "score": 0.035017410591565185,
+      "distancia_al_corte": -0.021475856761798445,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "spike",
+      "score": 0.03254862919772786,
+      "distancia_al_corte": -0.023944638155635772,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "source draw",
+      "score": 0.03227042873250115,
+      "distancia_al_corte": -0.024222838620862483,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "edge node",
+      "score": 0.03177501942792378,
+      "distancia_al_corte": -0.02471824792543985,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "outflow",
+      "score": 0.030971679586779738,
+      "distancia_al_corte": -0.025521587766583892,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "reservoir release",
+      "score": 0.028018347545530262,
+      "distancia_al_corte": -0.028474919807833367,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "quality",
+      "score": 0.027989560493053116,
+      "distancia_al_corte": -0.028503706860310514,
+      "pertenencia_anterior": false
+    }
+  ],
+  "declaraciones": {
+    "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08": {
+      "referencia": "docs/defs/DECLARACION_extraccion_W_v2.md",
+      "productor": {
+        "nombre": "CKM NodeExtractorService + CorpusService",
+        "sha_fuente": {
+          "node_extractor.py": "484bcd204f89d3c4ba190812c9380466cddab86e44115432a418350fb136545d",
+          "corpus_service.py": "f8cffa47c6d660c2144343e0b72cc541e0fb97a69cbfb2b682027114e6ee6809"
+        }
+      },
+      "perfil": {
+        "nombre": "es_en_v1",
+        "alcance": "castellano e ingles, alfabeto con espacios. Fuera de esto: NO SE SABE -- no esta medido ni validado, y la extraccion corre igual.",
+        "token_pattern": "[^\\W\\d][^\\W\\d]{2,}",
+        "largo_minimo": 3,
+        "lowercase": true,
+        "normalizacion": "NFC",
+        "n_stopwords": 703,
+        "stopwords_hash": "31f13728498973fced8398fc7898b46cc99d2ebd526315efce0c128bec7e9ece",
+        "stopwords_origen": "703: union de NLTK 3.10.3 spanish (313) e english (198), sklearn ENGLISH_STOP_WORDS (318) y 112 propias del proyecto (decision de delamor, sep 2026)",
+        "separador_de_palabras": "lo que el token_pattern NO matchea: espacios, puntuacion y digitos. Supone que las palabras van separadas -- chino, japones y tailandes no lo hacen"
+      },
+      "parametros_del_servicio": {
+        "top_k": 20,
+        "ngram_max": 2,
+        "min_df": 2
+      },
+      "entorno": {
+        "python": "3.12.1",
+        "sklearn": "1.9.0",
+        "numpy": "2.4.6"
+      },
+      "operadores": {
+        "1_normalizacion": {
+          "que_hace": "u' = minusculas(NFC(u))",
+          "del_perfil": [
+            "normalizacion",
+            "lowercase"
+          ],
+          "referencia": "Unicode UAX #15"
+        },
+        "2_tokenizacion": {
+          "que_hace": "coincidencias izquierda->derecha, no solapadas, de token_pattern sobre Unicode",
+          "del_perfil": [
+            "token_pattern",
+            "largo_minimo",
+            "separador_de_palabras"
+          ],
+          "referencia": null
+        },
+        "3_filtrado": {
+          "que_hace": "saca los tokens que estan en la lista de stopwords",
+          "del_perfil": [
+            "n_stopwords",
+            "stopwords_hash",
+            "stopwords_origen"
+          ],
+          "referencia": "Bird, Klein & Loper 2009; Pedregosa et al. 2011; Nothman, Qin & Yurchak 2018 para sus limites"
+        },
+        "4_ngramas": {
+          "que_hace": "G(u) = tokens filtrados mas los n-gramas contiguos hasta ngram_max; la contiguidad es DESPUES del filtrado ('control of guns' -> 'control guns')",
+          "parametros": {
+            "ngram_max": 2,
+            "separador": " "
+          },
+          "referencia": null
+        },
+        "5_seleccion": {
+          "que_hace": "de los terminos que aparecen en min_df unidades o mas, los top_k*3 mas frecuentes del corpus (max_features), y de ese pool los top_k de mayor TF-IDF medio; empate en el corte conserva la pertenencia anterior (h=0 conserva), y con empates N puede no ser top_k. Si el pool tiene top_k terminos o menos entran todos: N = |pool| < top_k y la regla de empate no actua",
+          "parametros": {
+            "top_k": 20,
+            "min_df": 2,
+            "max_features": 60,
+            "tol_empate": 1e-12,
+            "tfidf_defaults": {
+              "smooth_idf": true,
+              "norm": "l2",
+              "use_idf": true,
+              "sublinear_tf": false
+            }
+          },
+          "referencia": "Sparck Jones 1972; Salton & Buckley 1988"
+        },
+        "6_presencia": {
+          "que_hace": "chi_i(u) = 1 si n_i esta en G(u). Al CONSTRUIR W: el no-nulo de la fila de la matriz TF-IDF restringido a los nodos (equivalente, porque con smooth_idf el idf es >= 1 y ningun termino presente da 0). Al EVALUAR: pertenencia de la cadena del nodo al conjunto de terminos del texto. sigma = 2*chi - 1",
+          "parametros": {},
+          "referencia": null
+        },
+        "7_signo": {
+          "que_hace": "s(u) = -1 si u, normalizado a NFC y pasado a minusculas, contiene algun marcador de oposicion como PALABRA COMPLETA sobre el texto entero, +1 si no",
+          "parametros": {
+            "n_marcadores": 44,
+            "hash": "75af01e37d78920a1b96e9b74c386ce553fb5d8aa94ce6fc6ce68a07d2f7ddda",
+            "origen": "ES + EN, debate real, registro formal e informal; embebidos en corpus_service.py",
+            "force_w_pos": false
+          },
+          "condicion_declarada": "v2 (18 oct 2026): palabra completa -- el marcador tiene que estar rodeado de algo que no sea caracter de palabra -- y el texto SI se normaliza a NFC, igual que en el operador 1. El NFC hoy no cambia ningun resultado (los 44 marcadores son ASCII); la palabra completa si. El signo sigue siendo del texto entero. force_w_pos lo anula.",
+          "referencia": "review v28 M4: este operador no tiene resultado nulo"
+        },
+        "8_W": {
+          "que_hace": "W_ij = suma_u s(u)*chi_i(u)*chi_j(u) / max|.|, W_ii = 0; cada par cuenta 1 POR UNIDAD, no por repeticion",
+          "parametros": {
+            "conteo_por_unidad": 1,
+            "normalizacion": "max|pos - neg|, o sin dividir si es 0",
+            "diagonal": 0.0,
+            "rango": [
+              -1.0,
+              1.0
+            ]
+          },
+          "referencia": "Salton, Wong & Yang 1975"
+        }
+      }
+    }
+  },
+  "declaracion_sha": "e977200826e9ed43e5424e8e6a8a03ffd2210f68e67c821bc648a471968cff08"
+}

@@ -1,0 +1,1054 @@
+{
+  "texts": [
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms",
+    "urban areas report more gun violence than rural areas",
+    "constitutional rights include the right to bear arms in the home",
+    "gun control reduces violence and saves lives in urban areas",
+    "the second amendment protects the right to bear arms",
+    "background checks do not stop criminals from getting weapons",
+    "assault weapons bans reduce mass shootings and gun violence",
+    "gun rights are constitutional rights and should not be restricted",
+    "mental health is the real cause of gun violence not access to arms"
+  ],
+  "nodes": [
+    "areas",
+    "rights",
+    "gun",
+    "violence",
+    "arms",
+    "gun violence",
+    "bear",
+    "bear arms",
+    "right",
+    "right bear",
+    "constitutional",
+    "constitutional rights",
+    "urban",
+    "urban areas",
+    "weapons",
+    "amendment protects",
+    "protects",
+    "protects right",
+    "second",
+    "second amendment"
+  ],
+  "W": [
+    [
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.4857142857142857,
+      0.2571428571428571,
+      0.0,
+      1.0,
+      0.2571428571428571,
+      0.7428571428571429,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.4857142857142857,
+      0.0,
+      1.0,
+      0.0,
+      0.2571428571428571,
+      0.7428571428571429,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.22857142857142856,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.22857142857142856,
+      0.0,
+      0.7428571428571429,
+      0.7428571428571429,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.0,
+      0.4857142857142857,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.0,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.4857142857142857,
+      0.2571428571428571,
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.4857142857142857,
+      0.2571428571428571,
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.22857142857142856,
+      0.4857142857142857,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.4857142857142857,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.4857142857142857,
+      0.0,
+      0.4857142857142857,
+      0.4857142857142857,
+      0.0,
+      0.22857142857142856,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4857142857142857,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.2571428571428571,
+      0.0
+    ]
+  ],
+  "w_version_history": [
+    {
+      "timestamp": 1792454685.1676908,
+      "sha256": "e1f3f0f9e1f603dcd20e048746c46cf733184ea024d4ca5ae47d0aa7b1a4f733",
+      "corpus_size": 30,
+      "causal_event": "rebuild",
+      "declaracion_sha": "f854efc438ef382f72b30f42a745ee7543f5ac75fa7f5cdaee6da876c676342f"
+    },
+    {
+      "timestamp": 1792454687.6203005,
+      "sha256": "9d401f74d201757920512ee85685e17b514a57d2f88ecfe6f4cf3ab85966b112",
+      "corpus_size": 40,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "f854efc438ef382f72b30f42a745ee7543f5ac75fa7f5cdaee6da876c676342f"
+    },
+    {
+      "timestamp": 1792454689.931808,
+      "sha256": "994e1cf2aad81f01310d51100a949c89ff9c4e423609670c5330bd13699460dc",
+      "corpus_size": 50,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "f854efc438ef382f72b30f42a745ee7543f5ac75fa7f5cdaee6da876c676342f"
+    },
+    {
+      "timestamp": 1792454691.9447172,
+      "sha256": "72cccfa2cfcb38dcafb79eba68a1d7108dff9ef87f9ff3cd562c63dd2c0cc01a",
+      "corpus_size": 60,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "f854efc438ef382f72b30f42a745ee7543f5ac75fa7f5cdaee6da876c676342f"
+    },
+    {
+      "timestamp": 1792454694.0613115,
+      "sha256": "456c08704dbd37e414fc9530f3b385b403b3efc001bc8715d522139840136f97",
+      "corpus_size": 70,
+      "causal_event": "rebuild_por_decision:volumen",
+      "declaracion_sha": "f854efc438ef382f72b30f42a745ee7543f5ac75fa7f5cdaee6da876c676342f"
+    }
+  ],
+  "forced_w_pos": false,
+  "registro_borde": [
+    {
+      "termino": "areas",
+      "score": 0.1149160646530556,
+      "distancia_al_corte": 0.06948944475898813,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "rights",
+      "score": 0.113648607654023,
+      "distancia_al_corte": 0.06822198775995553,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "gun",
+      "score": 0.10638468868154709,
+      "distancia_al_corte": 0.06095806878747962,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "violence",
+      "score": 0.09705550191053618,
+      "distancia_al_corte": 0.05162888201646871,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "arms",
+      "score": 0.09215334381169096,
+      "distancia_al_corte": 0.046726723917623496,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "gun violence",
+      "score": 0.08730756862458301,
+      "distancia_al_corte": 0.041880948730515545,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "bear",
+      "score": 0.07762574979554222,
+      "distancia_al_corte": 0.032199129901474756,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "bear arms",
+      "score": 0.07762574979554222,
+      "distancia_al_corte": 0.032199129901474756,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "right",
+      "score": 0.07762574979554222,
+      "distancia_al_corte": 0.032199129901474756,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "right bear",
+      "score": 0.07762574979554222,
+      "distancia_al_corte": 0.032199129901474756,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "constitutional",
+      "score": 0.07743405567264322,
+      "distancia_al_corte": 0.03200743577857575,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "constitutional rights",
+      "score": 0.07743405567264322,
+      "distancia_al_corte": 0.03200743577857575,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "urban",
+      "score": 0.07336471542906742,
+      "distancia_al_corte": 0.02793809553499995,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "urban areas",
+      "score": 0.07336471542906742,
+      "distancia_al_corte": 0.02793809553499995,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "weapons",
+      "score": 0.060448728300814845,
+      "distancia_al_corte": 0.015022108406747378,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "amendment protects",
+      "score": 0.04542661989406747,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "protects",
+      "score": 0.04542661989406747,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "protects right",
+      "score": 0.04542661989406747,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "second",
+      "score": 0.04542661989406747,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "second amendment",
+      "score": 0.04542661989406747,
+      "distancia_al_corte": 0.0,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "gun rights",
+      "score": 0.04518742972785486,
+      "distancia_al_corte": -0.00023919016621260641,
+      "pertenencia_anterior": true
+    },
+    {
+      "termino": "restricted",
+      "score": 0.04518742972785486,
+      "distancia_al_corte": -0.00023919016621260641,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "rights constitutional",
+      "score": 0.04518742972785486,
+      "distancia_al_corte": -0.00023919016621260641,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "rights restricted",
+      "score": 0.04518742972785486,
+      "distancia_al_corte": -0.00023919016621260641,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cause",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "cause gun",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "health",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "health real",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "mental",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "mental health",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "real",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "real cause",
+      "score": 0.041831519511222756,
+      "distancia_al_corte": -0.003595100382844711,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "control",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "control reduces",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "lives",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "lives urban",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "reduces",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "reduces violence",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "saves",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "saves lives",
+      "score": 0.03969576237026692,
+      "distancia_al_corte": -0.0057308575238005505,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "background",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "background checks",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "checks",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "checks stop",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "criminals",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "criminals getting",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "getting",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "getting weapons",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "stop",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "stop criminals",
+      "score": 0.03946556256467529,
+      "distancia_al_corte": -0.005961057329392179,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "assault",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "assault weapons",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "bans",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "bans reduce",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "mass",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "mass shootings",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "reduce",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "reduce mass",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "shootings",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    },
+    {
+      "termino": "shootings gun",
+      "score": 0.03771967107931784,
+      "distancia_al_corte": -0.007706948814749627,
+      "pertenencia_anterior": false
+    }
+  ],
+  "declaraciones": {
+    "f854efc438ef382f72b30f42a745ee7543f5ac75fa7f5cdaee6da876c676342f": {
+      "referencia": "docs/defs/DECLARACION_extraccion_W_v2.md",
+      "productor": {
+        "nombre": "CKM NodeExtractorService + CorpusService",
+        "sha_fuente": {
+          "node_extractor.py": "684221757643d0cb27e23a76b47cb31c57d58dc75d994274e7998906efc49152",
+          "corpus_service.py": "5bdf7cc0dfac087ea6555831c19d82a29f611ff1ad6729495a1d8dadbffd1a4e"
+        }
+      },
+      "perfil": {
+        "nombre": "es_en_v1",
+        "alcance": "castellano e ingles, alfabeto con espacios. Fuera de esto: NO SE SABE -- no esta medido ni validado, y la extraccion corre igual.",
+        "token_pattern": "[^\\W\\d][^\\W\\d]{2,}",
+        "largo_minimo": 3,
+        "lowercase": true,
+        "normalizacion": "NFC",
+        "n_stopwords": 703,
+        "stopwords_hash": "31f13728498973fced8398fc7898b46cc99d2ebd526315efce0c128bec7e9ece",
+        "stopwords_origen": "703: union de NLTK 3.10.3 spanish (313) e english (198), sklearn ENGLISH_STOP_WORDS (318) y 112 propias del proyecto (decision de delamor, sep 2026)",
+        "separador_de_palabras": "lo que el token_pattern NO matchea: espacios, puntuacion y digitos. Supone que las palabras van separadas -- chino, japones y tailandes no lo hacen"
+      },
+      "parametros_del_servicio": {
+        "top_k": 20,
+        "ngram_max": 2,
+        "min_df": 2
+      },
+      "entorno": {
+        "python": "3.12.1",
+        "sklearn": "1.9.0",
+        "numpy": "2.4.6"
+      },
+      "operadores": {
+        "1_normalizacion": {
+          "que_hace": "u' = minusculas(NFC(u))",
+          "del_perfil": [
+            "normalizacion",
+            "lowercase"
+          ],
+          "referencia": "Unicode UAX #15"
+        },
+        "2_tokenizacion": {
+          "que_hace": "coincidencias izquierda->derecha, no solapadas, de token_pattern sobre Unicode",
+          "del_perfil": [
+            "token_pattern",
+            "largo_minimo",
+            "separador_de_palabras"
+          ],
+          "referencia": null
+        },
+        "3_filtrado": {
+          "que_hace": "saca los tokens que estan en la lista de stopwords",
+          "del_perfil": [
+            "n_stopwords",
+            "stopwords_hash",
+            "stopwords_origen"
+          ],
+          "referencia": "Bird, Klein & Loper 2009; Pedregosa et al. 2011; Nothman, Qin & Yurchak 2018 para sus limites"
+        },
+        "4_ngramas": {
+          "que_hace": "G(u) = tokens filtrados mas los n-gramas contiguos hasta ngram_max; la contiguidad es DESPUES del filtrado ('control of guns' -> 'control guns')",
+          "parametros": {
+            "ngram_max": 2,
+            "separador": " "
+          },
+          "referencia": null
+        },
+        "5_seleccion": {
+          "que_hace": "de los terminos que aparecen en min_df unidades o mas, los top_k*3 mas frecuentes del corpus (max_features), y de ese pool los top_k de mayor TF-IDF medio; empate en el corte conserva la pertenencia anterior (h=0 conserva), y con empates N puede no ser top_k",
+          "parametros": {
+            "top_k": 20,
+            "min_df": 2,
+            "max_features": 60,
+            "tol_empate": 1e-12,
+            "tfidf_defaults": {
+              "smooth_idf": true,
+              "norm": "l2",
+              "use_idf": true,
+              "sublinear_tf": false
+            }
+          },
+          "referencia": "Sparck Jones 1972; Salton & Buckley 1988"
+        },
+        "6_presencia": {
+          "que_hace": "chi_i(u) = 1 si n_i esta en G(u). Al CONSTRUIR W: el no-nulo de la fila de la matriz TF-IDF restringido a los nodos (equivalente, porque con smooth_idf el idf es >= 1 y ningun termino presente da 0). Al EVALUAR: pertenencia de la cadena del nodo al conjunto de terminos del texto. sigma = 2*chi - 1",
+          "parametros": {},
+          "referencia": null
+        },
+        "7_signo": {
+          "que_hace": "s(u) = -1 si u, normalizado a NFC y pasado a minusculas, contiene algun marcador de oposicion como PALABRA COMPLETA sobre el texto entero, +1 si no",
+          "parametros": {
+            "n_marcadores": 44,
+            "hash": "75af01e37d78920a1b96e9b74c386ce553fb5d8aa94ce6fc6ce68a07d2f7ddda",
+            "origen": "ES + EN, debate real, registro formal e informal; embebidos en corpus_service.py",
+            "force_w_pos": false
+          },
+          "condicion_declarada": "v2 (18 oct 2026): palabra completa -- el marcador tiene que estar rodeado de algo que no sea caracter de palabra -- y el texto SI se normaliza a NFC, igual que en el operador 1. El NFC hoy no cambia ningun resultado (los 44 marcadores son ASCII); la palabra completa si. El signo sigue siendo del texto entero. force_w_pos lo anula.",
+          "referencia": "review v28 M4: este operador no tiene resultado nulo"
+        },
+        "8_W": {
+          "que_hace": "W_ij = suma_u s(u)*chi_i(u)*chi_j(u) / max|.|, W_ii = 0; cada par cuenta 1 POR UNIDAD, no por repeticion",
+          "parametros": {
+            "conteo_por_unidad": 1,
+            "normalizacion": "max|pos - neg|, o sin dividir si es 0",
+            "diagonal": 0.0,
+            "rango": [
+              -1.0,
+              1.0
+            ]
+          },
+          "referencia": "Salton, Wong & Yang 1975"
+        }
+      }
+    }
+  },
+  "declaracion_sha": "f854efc438ef382f72b30f42a745ee7543f5ac75fa7f5cdaee6da876c676342f"
+}

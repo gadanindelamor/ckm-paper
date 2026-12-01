@@ -1,0 +1,21 @@
+[09:57:27] Leyendo: trace/fourforums_no_parse_2016_05_18.sql
+  L0 | post=0 quote=0 qr=0 votes=0  L50 | post=0 quote=0 qr=0 votes=0  L100 | post=0 quote=0 qr=0 votes=0  L150 | post=0 quote=0 qr=0 votes=0  L200 | post=0 quote=0 qr=0 votes=0  L250 | post=0 quote=0 qr=0 votes=0  L300 | post=0 quote=0 qr=0 votes=0  L350 | post=0 quote=0 qr=0 votes=0  L400 | post=0 quote=0 qr=9,975 votes=0  L450 | post=0 quote=0 qr=9,975 votes=0  L500 | post=0 quote=0 qr=9,975 votes=54,005  L550 | post=0 quote=0 qr=9,975 votes=54,005  L600 | post=0 quote=0 qr=9,975 votes=54,005  L650 | post=35,966 quote=0 qr=9,975 votes=54,005  L700 | post=35,966 quote=3,570 qr=9,975 votes=54,005  L750 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L800 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L850 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L900 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L950 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L1000 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L1050 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L1100 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L1150 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L1200 | post=35,966 quote=42,395 qr=9,975 votes=54,005  L1250 | post=35,966 quote=42,395 qr=9,975 votes=54,005
+[09:57:28] Lectura completa.
+[09:57:28]   gun_dids=905  stanced=304
+[09:57:28]   post_auth(gun)=35,966  quote_src(gun)=42,395
+[09:57:28]   qr_map=9,975  votes=54,005
+[09:57:28] Construyendo W_asim...
+[09:57:28]   resueltos=7,876  no_qr=143  no_post=43,493  no_quote=1,035  no_stance=1,458
+[09:57:28] Guardado: W_asim_v8h.json
+
+============================================================
+STANCE ASYMMETRY
+============================================================
+  T0_quotes_T0: n=543  mean_da=-1.035  disagree=57.3%  agree=23.8%
+  T0_quotes_T1: n=3,947  mean_da=-1.613  disagree=64.7%  agree=16.1%
+  T1_quotes_T0: n=1,809  mean_da=-1.473  disagree=62.7%  agree=17.1%
+  T1_quotes_T1: n=1,577  mean_da=-0.339  disagree=43.1%  agree=31.4%
+
+  Pares autor N≥2: 513
+
+Listo.
