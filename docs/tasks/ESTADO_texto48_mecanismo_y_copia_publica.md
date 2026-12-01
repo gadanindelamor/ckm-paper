@@ -79,3 +79,41 @@ estado de esos CP, para la sesión que arranque después del reinicio.*
   aprobada es la v46); hacerlo público; Zenodo; el release; y con el DOI, *Code Availability*.
 - **La copia de hoy (`c0c8532`, desde `3c20915`) queda obsoleta** en cuanto se haga el CP3: se rehace
   desde el HEAD de ese momento, para que el repo público no arranque con un árbol viejo.
+
+---
+
+## CP3 cerrado — 1 dic 2026, 07:07 UTC / 04:07 GMT−3
+
+- **La copia está arriba.** `gadanindelamor/ckm-paper`, privado, rama `main`, **un solo commit
+  `36cab7b`**, desde `ac9beb8`. Medida antes de pushear: suite 1203 passed / 0 failed, gitleaks sin
+  hallazgos, 91 MB, 0 archivos > 50 MB, los dos archivos de metadatos válidos y coincidentes.
+  Verificado arriba: 0 PDF y 0 HTML en `docs/`.
+- **La copia local de trabajo** es `/workspaces/ckm-paper` (su remote `origin` apunta al repo nuevo).
+  La anterior quedó en `/workspaces/ckm-paper_obsoleta_c0c8532`, sin borrar.
+- **Para pushear desde este Codespace a un repo que no sea `ckm`** hay que vaciar la lista de
+  credential helpers primero: `git -c credential.helper= -c credential.helper='…' push`. Si no, el
+  helper global del Codespace contesta antes con su propio token y devuelve un **403 que parece
+  falta de permiso y no lo es**.
+- **Espera a delamor: el CP4**, cuál versión del paper se publica (la última aprobada es la v46).
+
+---
+
+## Release publicado — 1 dic 2026, 07:41 UTC / 04:41 GMT−3
+
+**`gadanindelamor/ckm-paper` es público, con release `v1.0.0` sobre `36cab7b` y DOI.** Registro:
+`docs/tasks/DRAFT_REG_release_publico_ckm-paper_v1.md`.
+
+- **DOI de la versión:** `10.5281/zenodo.24709992`
+- **concept DOI:** `10.5281/zenodo.24709991` ← **es el que cita el paper**
+- CP1–CP7 de `TASK_delamor_crear_ckm-paper_GUI_v1.md`, **cerrados**.
+
+**Qué espera, y de quién:**
+
+- **De Opus (delamor se lo lleva el 1 dic):** la §`Code Availability` del paper, que hoy nombra el
+  repo privado `gadanindelamor/ckm` y no tiene DOI. Opus edita el paper; **Code no toca
+  `docs/opus/`**. Detalle y los cuatro puntos verificados, en la entrada del 1 dic 07:41 de
+  `BANDEJA_code.md`.
+- **De Code, después:** rehacer la copia desde el HEAD de ese momento, medirla igual que hoy y
+  pushear. Los dos archivos de metadatos se regeneran solos desde el paper: no se editan a mano.
+- **De delamor, al final:** publicar el release **`v1.0.1`** (los publicados no se editan:
+  *release immutability* está activo).

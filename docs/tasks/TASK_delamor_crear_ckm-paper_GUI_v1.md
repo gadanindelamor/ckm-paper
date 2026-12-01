@@ -163,3 +163,15 @@ Con el DOI: la sección **Code Availability** del paper y el PDF. Es la Fase D d
 - No vuelve a revisar qué archivos entran: **eso está cerrado** desde el 29 nov.
 - No toca el repo privado `ckm`: ahí no se mueve nada.
 - No borra la copia de la PC (`ckm___source\ckm-paper`): queda como traza del 29 nov.
+
+---
+
+## Dónde quedó — 1 dic 2026, 07:41 UTC / 04:41 GMT−3
+
+**CP1 a CP7: cerrados.** El repo es público, el release `v1.0.0` está publicado sobre `36cab7b`, y
+Zenodo emitió el DOI `10.5281/zenodo.24709992` con concept DOI `10.5281/zenodo.24709991`.
+Registro: `DRAFT_REG_release_publico_ckm-paper_v1.md`.
+
+**El CP8 cambió de manos** (delamor, 1 dic): el paper lo corrige **Opus**, no Code, porque
+`docs/opus/` es de Opus. Code rehace la copia y la mide después, y delamor publica el `v1.0.1`.
+Lo que Opus necesita saber está en la entrada del 1 dic 07:41 de `BANDEJA_code.md`.

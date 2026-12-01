@@ -1,7 +1,7 @@
 # CKM — Cohesive Knowledge Model
 
-**Status:** research · paper **v46** (27 Nov 2026) · README revised 1 Dec 2026
-**Paper:** `docs/opus/PAPER_Landscape_Driven_Device_v46_print_opus.md` (print) and `..._v46_borrador_opus.md` (draft). Earlier versions are history, in `docs/opus/_historico/` and in `docs/opus/`.
+**Status:** research · paper **v47** (1 Dec 2026) · README revised 1 Dec 2026
+**Paper:** `docs/opus/PAPER_Landscape_Driven_Device_v47_print_opus.md` (print), `..._v47_borrador_opus.md` (draft) and `..._v47_print_opus.pdf` (PDF). Earlier versions are history, in `docs/opus/_historico/` and in `docs/opus/`.
 **Author:** gadanin.delamor (Pablo E. Gadano)
 **License:** MIT for the code (`LICENSE`); CC BY 4.0 for the paper and documents (`LICENSE-CC-BY-4.0`)
 

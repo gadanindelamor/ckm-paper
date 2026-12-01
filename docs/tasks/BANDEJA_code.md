@@ -5376,3 +5376,141 @@ gitleaks sobre ella, y pusheo un solo commit a `main` de `ckm-paper`.
 **Decidido, y es operativo:** la copia vieja **no se borra**, se mueve a
 `/workspaces/ckm-paper_obsoleta_c0c8532` (MOVER NO BORRAR). Reversible: la nueva se rehace en
 minutos desde cualquier HEAD.
+
+---
+
+## REPORTE CP3 — la copia, arriba en `gadanindelamor/ckm-paper` — 1 dic 2026, 07:07 UTC / 04:07 GMT−3
+
+*CP3 de `docs/tasks/TASK_delamor_crear_ckm-paper_GUI_v1.md`. delamor: "dale. de acuerdo".*
+
+**La copia:** `/workspaces/ckm-paper`, rehecha desde **`ac9beb8`** (la de la mañana salió de
+`3c20915` y quedó atrás). Commit único **`36cab7b`** — *"ckm-paper: copia inicial desde
+gadanindelamor/ckm ac9beb8"*. **Pusheada a `main`** de `gadanindelamor/ckm-paper`, 07:06:04Z.
+La copia anterior **no se borró**: está en `/workspaces/ckm-paper_obsoleta_c0c8532`.
+
+**Medido antes de pushear:**
+
+| qué | resultado |
+|---|---|
+| archivos | **1.633** (−5 de terceros, +3 nuevos), verificado contra `git ls-tree -r HEAD` |
+| distinto del original | **sólo `README.md`**, y sólo sus tres líneas (byte a byte el resto) |
+| suite en la copia | **1203 passed, 6 skipped, 7 xfailed, 0 failed**, 87 s |
+| gitleaks 8.30.1 `--redact` | **no leaks found**, en `git` (79,59 MB) y en `dir` (83,90 MB) |
+| tamaño | **91 MB**; **0 archivos > 50 MB** (el mayor, 1,89 MB) |
+| `.zenodo.json` | JSON válido |
+| `CITATION.cff` | **válido** según `cffconvert` (esquema 1.2.0) |
+| los dos coinciden | título, ORCID, abstract y las ocho palabras clave |
+| `LICENSE-CC-BY-4.0` | mismo **sha256** que el de la mañana (`9ba9550a…429411`): el mismo legalcode |
+
+**Verificado arriba, contra la API:** un solo commit `36cab7b`, rama `main`, repo **privado**, y en
+`docs/` **0 PDF y 0 HTML**. Los cinco de terceros no llegaron.
+
+### El 403, y el error fue mío (A3)
+
+El primer push dio **403 *Write access to repository not granted***, y **diagnostiqué mal**: dije que
+el PAT tenía *Contents: Read* y le pedí a delamor que lo cambiara. Él mandó la pantalla del token:
+**ya decía *Read and Write access to code***.
+
+**La causa real:** el Codespace trae un credential helper global,
+`/.codespaces/bin/gitcredential_github.sh`, que contesta **primero** con el token del Codespace —el
+que sólo puede escribir en `ckm`—. Mi `-c credential.helper=…` **se sumó a la lista en vez de
+reemplazarla**, así que el token de delamor nunca se usó. Se arregla vaciando la lista antes:
+`git -c credential.helper= -c credential.helper='…' push`. Con eso, el push entró a la primera.
+
+**Lo que aprendí, y vale para cualquier push a un repo que no sea `ckm` desde este Codespace:** un
+403 acá **no prueba** que falte un permiso en el token; primero hay que ver **qué credencial se
+usó**. Mis dos evidencias (el `409 Git Repository is empty` y la cabecera
+`X-Accepted-Github-Permissions: metadata=read`) eran compatibles con las dos explicaciones, y elegí
+la que le daba trabajo a delamor sin verificar la otra, que estaba a un `git config --get-all` de
+distancia.
+
+### Lo que sigue, y es de delamor: CP4
+
+Mirá el repo privado con calma y decime **cuál versión del paper se publica**. La última aprobada es
+la **v46**, y el README y los dos archivos de metadatos ya apuntan a ella. Si elegís otra, cambio
+tres líneas del README más el título y el abstract de los dos archivos, y pusheo de nuevo.
+Después vienen el CP5 (hacerlo público), el CP6 (Zenodo), el CP7 (el release y el DOI) y el CP8
+(*Code Availability*, que es mío).
+
+---
+
+## CP4 cerrado — la versión del release es la v46 — 1 dic 2026, 07:12 UTC / 04:12 GMT−3
+
+**delamor, 1 dic: "CP4 confirmo".** La versión que se publica es la **v46**, que es la última
+aprobada (29 nov: *"paper v46 aprobado"*). **No hubo que tocar nada:** el `README.md`, el
+`.zenodo.json` y el `CITATION.cff` de la copia ya salen de
+`docs/opus/PAPER_Landscape_Driven_Device_v46_print_opus.md` — el título y el abstract están leídos
+de ese archivo, no escritos a mano.
+
+Con esto se cierra lo último que estaba abierto del release desde el 27 nov (*"la versión que se
+publique se elige y se aprueba cuando el release esté listo"*).
+
+### Una mecánica de Zenodo que cambia el orden del CP7 y el CP8
+
+Verificado hoy en la ayuda de Zenodo (artículo publicado el 30 nov 2026, leído el 1 dic):
+**con la integración de GitHub no se puede reservar el DOI por adelantado.** Sólo se puede con una
+subida manual a Zenodo, que es otro camino y pierde la automatización.
+
+Entonces el DOI existe **después** del release, y el paper lo necesita **antes** para su
+*Code Availability*. **Decidido** (es mecánica, no cambia qué se mide ni qué se afirma):
+
+1. **CP7:** release `v1.0.0` → Zenodo emite **dos DOI**: el de esa versión y el **concept DOI**, que
+   siempre resuelve a la última.
+2. **CP8:** el paper cita el **concept DOI**, no el de la versión. Así no caduca cuando haya un
+   `v1.0.1`.
+3. Después, un segundo release (`v1.0.1`) con el paper ya citando el DOI. Zenodo lo archiva como
+   versión nueva bajo el mismo concept DOI.
+
+**Cómo se revierte:** es el orden de dos pasos, no un cambio en ningún archivo.
+
+**Lo próximo es tuyo: el CP5**, hacer el repo público. De ahí para atrás todo es reversible; de ahí
+para adelante, menos.
+
+---
+
+## CP5, CP6 y CP7 cerrados — el release público y su DOI — 1 dic 2026, 07:41 UTC / 04:41 GMT−3
+
+**Es el primer release público del proyecto.** El registro completo está en
+`docs/tasks/DRAFT_REG_release_publico_ckm-paper_v1.md` (borrador, fuera de `registers/`).
+
+- **CP5, delamor:** el repo pasó a público. **Verificado sin autenticar** (que es como lo ve
+  cualquiera): `private: false`, `visibility: public`, licencia detectada **MIT**, **1.633 archivos**
+  en el árbol, **0 de los cinco de terceros**, 0 PDF y 0 HTML sueltos en `docs/`, 0 archivos > 50 MB,
+  y están `README.md`, `LICENSE`, `LICENSE-CC-BY-4.0`, `.zenodo.json` y `CITATION.cff`.
+- **CP6, delamor:** prendió `ckm-paper` en el panel de GitHub de Zenodo. No pude verificar el webhook
+  desde acá (el PAT tiene sólo `Contents`: **403**); **lo verificó el release mismo**.
+- **CP7, delamor:** release **`v1.0.0`** sobre **`36cab7b`**, `draft: false`, `prerelease: false`,
+  2026-12-01T07:35:12Z. El tag apunta al commit exacto que medí.
+- **Zenodo respondió en 7 segundos:**
+  - **DOI de la versión: `10.5281/zenodo.24709992`**
+  - **concept DOI: `10.5281/zenodo.24709991`** (siempre apunta a la última)
+  - tipo **Preprint**, `Gadano, Pablo E.` con ORCID y sin afiliación, **`cc-by-4.0`**, **open**,
+    las ocho palabras clave en orden, y la descripción = primer párrafo del Abstract de la v46 sin
+    asteriscos. **Todo leído del `.zenodo.json`**, nada tipeado en Zenodo.
+
+### El CP8 pasa a Opus (delamor, 1 dic)
+
+delamor: *"vos por favor generás todos los registros según el plan. Yo voy a Opus a Cowork, hacer los
+pulls del clon local, así Opus modifica el PAPER y pone el json y lo que vaya a hacer."*
+**Yo no toco el paper:** `docs/opus/` es de Opus. Lo que Opus necesita saber, medido y verificado:
+
+1. **La §`Code Availability` de la v46 está vencida en dos cosas:** nombra
+   *"the release of the repository `gadanindelamor/ckm`"* —el repo **privado**— y **no tiene DOI**.
+   El repo del release es **`gadanindelamor/ckm-paper`**.
+2. **El DOI que conviene citar es el concept DOI, `10.5281/zenodo.24709991`**, no el de la versión:
+   el concept resuelve siempre a la última y no caduca con el `v1.0.1`.
+3. **El `.zenodo.json` NO debe llevar el DOI en el campo `doi`.** La documentación de Zenodo dice
+   *"we register a DOI in DataCite for your upload, **unless you manually provided us with one**"*:
+   escribirlo ahí **le impide emitirlo** y rompe el versionado. Si se quiere referenciar, va en
+   `related_identifiers`. (Verificado hoy en developers.zenodo.org.)
+4. **El `.zenodo.json` y el `CITATION.cff` viven sólo en la copia**, no en este repo. Los genera un
+   script que **lee el título y el abstract del archivo del paper**. Si Opus cambia el paper, yo
+   rehago los dos y queda todo alineado solo: **no hay que editarlos a mano**.
+5. **El release publicado no se edita:** delamor activó *release immutability*. El paper con el DOI
+   sale en un **`v1.0.1`** nuevo, que Zenodo archiva bajo el mismo concept DOI.
+
+**Cuando Opus deje la v47 (o la v46 corregida) en `docs/opus/` y esté pusheada, yo hago el resto:**
+rehago la copia desde el HEAD de ese momento, la mido igual que hoy (suite, gitleaks, tamaños,
+validación de los dos archivos), pusheo y queda lista para que delamor publique el `v1.0.1`.
+
+**A1.PAUSA.**
